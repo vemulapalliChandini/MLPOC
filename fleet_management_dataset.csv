@@ -1,0 +1,1001 @@
+Vehicle_ID,Vehicle_Model,Vehicle_Age,Fuel_Type,Transmission_Type,Engine_Size,Route_Type,Avg_Daily_Distance,Trips_Per_Day,Avg_Load_Weight,Avg_Speed,Idle_Time_Hours,Traffic_Condition,Vehicle_Utilization_Percentage,Fuel_Consumed_Per_Day,Fuel_Cost_Per_Trip,Fuel_Efficiency,Fuel_Efficiency_Trend,Maintenance_Type,Maintenance_Cost,Days_Since_Last_Service,Breakdown_Count_Last_Year,Downtime_Hours,Tire_Condition,Brake_Condition,Battery_Health_Percentage,Engine_Temperature,Tire_Pressure,Brake_Wear_Level,Fleet_Stress_Level,Maintenance_Burden_Level,Predicted_Fuel_Consumption,Route_Efficiency_Score,Predicted_Downtime_Risk
+V101,Ashok Leyland,5,CNG,Automatic,3.7,Highway,236,4,1994,56,2.9,Low,88,48,4502,10,-2,Minor,51771,36,2,11,Medium,Poor,85,89,31,High,High,High,High,51,Medium
+V102,Tata Ultra,9,Petrol,Manual,2.1,Mixed,268,3,2945,30,3.3,Low,88,29,4240,16,-4,Minor,40926,83,4,13,Good,Poor,69,86,33,Low,Medium,High,Medium,78,Medium
+V103,Eicher Pro,4,Diesel,Manual,2.3,Urban,291,6,2111,31,2.5,Low,64,26,3667,19,1,Minor,26395,119,1,20,Good,Medium,94,83,32,Medium,Low,Medium,Medium,65,High
+V104,Eicher Pro,4,CNG,Automatic,4.8,Highway,470,7,1175,70,1.7,Low,60,47,2391,18,-3,Minor,12327,131,4,8,Poor,Medium,80,91,27,Low,High,High,High,88,Low
+V105,BharatBenz,6,Petrol,Automatic,2.6,Mixed,469,7,1435,40,3.0,Medium,65,33,4565,19,-9,Minor,40195,42,1,12,Good,Poor,72,105,27,High,Medium,High,Medium,60,Medium
+V106,Tata Ultra,8,Petrol,Automatic,2.9,Urban,418,3,2396,53,3.4,Medium,72,46,4457,9,-14,Minor,55905,93,5,30,Poor,Poor,71,104,35,High,High,High,High,74,High
+V107,BharatBenz,8,CNG,Manual,2.6,Urban,420,8,1539,33,1.6,Medium,75,44,4188,8,-6,Minor,27477,80,5,1,Good,Medium,90,100,35,Medium,High,High,High,64,Low
+V108,Eicher Pro,9,Diesel,Manual,3.0,Urban,196,5,1518,69,0.7,Low,60,27,5570,13,-7,Major,14464,108,1,3,Poor,Medium,64,100,36,Low,High,Low,Medium,62,Low
+V109,BharatBenz,5,CNG,Manual,4.7,Mixed,116,7,1881,62,0.9,Low,74,39,4196,10,5,Minor,36709,13,1,23,Medium,Poor,100,87,33,Low,Low,Medium,High,55,High
+V110,Ashok Leyland,2,Diesel,Automatic,3.7,Highway,152,7,1677,31,3.7,Heavy,60,33,5039,11,-8,Major,19288,64,4,10,Medium,Good,75,97,32,Medium,Medium,High,Medium,69,Medium
+V111,Ashok Leyland,1,Diesel,Manual,2.7,Urban,323,3,2935,45,4.0,Low,79,22,3238,13,-3,Minor,34745,82,0,13,Poor,Medium,100,96,26,Low,Low,Medium,Low,67,Medium
+V112,BharatBenz,2,Petrol,Manual,4.5,Highway,165,6,1442,50,1.0,Medium,80,50,3759,14,-6,Major,54855,97,3,22,Medium,Medium,65,108,30,Medium,High,High,High,72,High
+V113,Mahindra Blazo,4,CNG,Manual,4.1,Mixed,427,4,1338,64,1.6,Heavy,92,27,3587,10,4,Major,55754,57,5,1,Poor,Good,65,105,35,Medium,High,High,Medium,86,Low
+V114,Mahindra Blazo,7,Diesel,Manual,2.9,Urban,259,10,1209,61,3.6,Medium,81,46,2766,17,-2,Major,20633,71,4,16,Poor,Good,91,104,31,Medium,Medium,High,High,72,Medium
+V115,Ashok Leyland,8,CNG,Automatic,2.2,Mixed,327,9,2631,49,1.5,Low,71,49,4470,19,-2,Major,13387,145,5,2,Medium,Poor,77,85,26,Low,Low,High,High,70,Low
+V116,Mahindra Blazo,8,CNG,Automatic,2.1,Highway,430,4,1179,51,3.3,Low,89,39,2491,8,-12,Minor,39291,128,3,4,Medium,Good,76,109,36,High,High,High,High,93,Low
+V117,Eicher Pro,7,Diesel,Automatic,2.2,Highway,418,9,3078,43,1.8,Heavy,64,46,5477,14,-4,Minor,12148,12,1,18,Poor,Good,57,104,35,Low,Medium,Low,High,68,Medium
+V118,Eicher Pro,1,CNG,Manual,2.3,Urban,169,8,3370,51,3.4,Medium,85,32,3011,13,-5,Major,33603,133,2,17,Medium,Medium,61,106,31,High,Low,Medium,Medium,58,Medium
+V119,BharatBenz,7,Petrol,Manual,3.6,Highway,345,7,2520,58,2.9,Low,87,38,4870,11,-7,Minor,42632,31,4,22,Medium,Poor,77,110,33,High,Low,High,Medium,69,High
+V120,Ashok Leyland,8,CNG,Manual,2.5,Highway,312,4,2488,34,2.6,Medium,61,27,2227,12,3,Minor,50759,114,2,16,Medium,Good,85,85,32,Medium,High,High,Medium,80,Medium
+V121,Ashok Leyland,8,CNG,Manual,2.3,Urban,403,6,2391,47,2.2,Heavy,86,35,5131,9,-11,Minor,38926,131,3,30,Good,Good,95,94,34,Low,High,High,Medium,57,High
+V122,Tata Ultra,4,CNG,Automatic,4.5,Urban,494,8,2990,43,1.2,Heavy,82,46,3444,16,-8,Minor,27045,107,2,20,Poor,Good,88,110,26,Low,High,Medium,High,52,High
+V123,BharatBenz,3,Diesel,Manual,3.3,Highway,315,4,3141,54,2.7,Medium,87,39,5520,20,-3,Major,20611,27,5,29,Good,Medium,99,95,29,High,High,High,High,81,High
+V124,Mahindra Blazo,7,CNG,Manual,2.8,Urban,402,3,2646,50,3.5,Heavy,82,24,2559,13,-13,Major,47274,13,2,13,Medium,Poor,75,98,32,High,Medium,High,Low,61,Medium
+V125,BharatBenz,2,Petrol,Manual,3.2,Urban,332,5,3030,43,3.5,Heavy,61,32,5650,13,-4,Minor,10816,110,2,5,Medium,Good,93,92,27,Medium,Medium,Low,Medium,66,Low
+V126,Tata Ultra,10,Petrol,Automatic,2.1,Urban,438,9,2500,53,3.4,Heavy,84,38,3248,8,-7,Major,23960,131,4,22,Poor,Poor,67,93,32,High,High,High,Medium,78,High
+V127,BharatBenz,5,CNG,Manual,3.8,Urban,191,7,2160,68,0.9,Heavy,95,29,2074,14,-11,Minor,50195,135,0,14,Medium,Good,81,97,32,Medium,High,High,Medium,95,Medium
+V128,Eicher Pro,3,CNG,Manual,2.3,Highway,199,9,2926,43,2.8,Medium,89,48,5342,10,-5,Minor,49152,108,2,1,Medium,Poor,70,100,31,Medium,High,High,High,93,Low
+V129,Mahindra Blazo,1,CNG,Manual,4.8,Urban,299,5,1641,31,3.6,Heavy,83,27,3208,17,-15,Major,47169,148,1,26,Poor,Good,58,93,35,Medium,Low,High,Medium,92,High
+V130,Eicher Pro,5,Diesel,Manual,4.5,Mixed,254,4,2854,36,1.3,Medium,81,49,4975,9,-7,Major,30387,54,0,13,Poor,Poor,98,86,28,High,High,Medium,High,76,Medium
+V131,Eicher Pro,10,Diesel,Automatic,3.9,Mixed,126,5,2134,44,2.4,Medium,69,21,3863,16,3,Major,42962,128,0,10,Good,Medium,100,88,31,High,Low,High,Low,91,Medium
+V132,Mahindra Blazo,9,CNG,Automatic,2.1,Highway,207,4,3311,70,0.6,Low,72,29,3720,20,0,Minor,58715,27,2,2,Poor,Poor,71,93,34,Low,Medium,High,Medium,59,Low
+V133,BharatBenz,6,Diesel,Manual,2.8,Highway,469,7,2011,65,3.0,Low,76,37,4118,19,-2,Major,26660,91,4,8,Poor,Poor,82,110,33,Medium,Medium,High,Medium,67,Low
+V134,Eicher Pro,10,Diesel,Automatic,3.9,Highway,367,6,3291,42,4.0,Heavy,95,40,4989,10,1,Major,51082,129,5,10,Good,Poor,100,100,32,Low,Low,High,High,65,Medium
+V135,Ashok Leyland,4,Diesel,Manual,3.3,Urban,254,4,2983,48,2.2,Low,69,41,5382,11,0,Minor,40177,117,0,29,Good,Poor,91,90,34,High,High,High,High,68,High
+V136,BharatBenz,5,Diesel,Automatic,2.4,Highway,483,6,2729,37,0.7,Low,60,37,3486,8,-3,Minor,51285,121,4,25,Poor,Good,82,104,28,High,Medium,High,Medium,79,High
+V137,BharatBenz,7,Petrol,Manual,2.1,Urban,394,7,1245,49,1.8,Low,73,29,4692,19,-6,Major,52489,143,4,28,Medium,Medium,100,91,36,Medium,Low,High,Medium,88,High
+V138,Eicher Pro,8,Petrol,Automatic,4.5,Urban,344,4,2295,49,2.0,Medium,71,20,4939,16,-1,Major,19647,19,5,3,Medium,Medium,80,96,31,Medium,Medium,High,Low,87,Low
+V139,Mahindra Blazo,9,Diesel,Manual,2.0,Highway,447,6,2451,57,3.0,Medium,91,43,3517,10,-3,Major,44920,144,1,13,Poor,Medium,67,92,32,Low,High,High,High,95,Medium
+V140,Mahindra Blazo,3,Diesel,Automatic,4.5,Mixed,238,6,2388,65,2.9,Low,60,47,4210,16,-4,Major,34872,127,4,29,Poor,Poor,69,97,32,High,Medium,High,High,61,High
+V141,BharatBenz,4,CNG,Automatic,3.4,Highway,135,6,1785,59,2.2,Heavy,69,38,2883,20,-8,Minor,8396,39,2,27,Poor,Medium,96,102,28,Low,High,Low,Medium,53,High
+V142,Eicher Pro,10,CNG,Manual,2.6,Urban,263,3,3002,66,2.2,Low,89,40,3658,9,-14,Major,39596,119,1,21,Poor,Good,71,93,29,High,Medium,Medium,High,67,High
+V143,Ashok Leyland,5,Diesel,Manual,4.2,Mixed,136,9,1054,56,3.9,Medium,67,25,5795,8,5,Minor,37413,19,1,28,Medium,Medium,59,93,28,Medium,Medium,Medium,Low,67,High
+V144,Tata Ultra,6,Diesel,Manual,3.5,Urban,278,3,1313,43,0.6,Medium,87,23,3519,17,4,Minor,29723,40,4,20,Medium,Medium,66,86,28,Low,High,High,Low,65,High
+V145,Eicher Pro,4,CNG,Automatic,3.0,Urban,299,3,1961,65,2.3,Heavy,68,41,4478,13,-11,Major,20319,78,5,29,Poor,Medium,70,104,35,Low,Low,High,High,93,High
+V146,Ashok Leyland,9,CNG,Manual,4.1,Mixed,309,3,1426,66,3.4,Low,92,46,4768,12,2,Major,28696,38,0,11,Medium,Good,96,101,28,Medium,High,Medium,High,77,Medium
+V147,BharatBenz,10,Petrol,Manual,3.9,Highway,379,10,2570,35,1.7,Medium,81,31,5772,17,-4,Major,18988,12,2,8,Poor,Medium,60,110,27,Medium,Low,Low,Medium,95,Low
+V148,BharatBenz,7,CNG,Manual,2.4,Urban,452,5,3433,46,2.5,Medium,64,30,3154,11,-8,Minor,25989,13,3,8,Good,Poor,69,106,31,Medium,Medium,High,Medium,63,Low
+V149,Tata Ultra,4,Petrol,Manual,4.7,Highway,347,7,3387,32,3.4,Medium,75,23,3576,13,-6,Minor,48141,48,1,7,Medium,Good,66,97,34,High,Low,High,Low,68,Low
+V150,BharatBenz,7,Diesel,Automatic,4.5,Mixed,455,4,1087,69,3.7,Low,94,20,3212,11,-3,Major,17407,90,1,7,Poor,Medium,61,105,33,High,Medium,Low,Low,62,Low
+V151,BharatBenz,3,Diesel,Manual,4.3,Mixed,248,10,3074,34,3.4,Medium,85,20,5284,16,-12,Minor,32315,63,4,17,Medium,Medium,79,87,26,High,High,High,Low,52,Medium
+V152,BharatBenz,10,Diesel,Manual,2.4,Mixed,402,5,1428,59,1.3,Low,72,38,2527,8,-5,Minor,12117,111,1,16,Poor,Good,68,90,31,High,High,Low,Medium,59,Medium
+V153,Eicher Pro,9,Diesel,Manual,3.7,Mixed,307,6,2353,57,3.5,Low,73,32,4531,19,0,Minor,55109,16,1,30,Poor,Good,70,86,32,High,Medium,High,Medium,72,High
+V154,BharatBenz,7,CNG,Automatic,2.5,Urban,139,4,3249,63,2.6,Heavy,88,39,3675,17,-15,Major,41455,127,0,12,Good,Medium,84,86,28,High,Low,High,High,60,Medium
+V155,Eicher Pro,10,Petrol,Manual,2.3,Urban,191,10,2342,69,0.5,Low,91,18,3956,20,-9,Major,25099,74,4,22,Poor,Good,69,94,36,High,Medium,High,Low,90,High
+V156,Ashok Leyland,9,Petrol,Manual,3.8,Urban,220,4,2384,64,0.6,Medium,72,45,3315,17,4,Minor,23053,135,0,8,Good,Good,89,107,34,High,Medium,Medium,High,88,Low
+V157,Ashok Leyland,8,Petrol,Manual,2.3,Urban,373,10,2827,30,0.9,Medium,70,25,5738,16,-2,Minor,18200,87,1,26,Good,Medium,55,102,34,Low,High,Low,Low,90,High
+V158,Mahindra Blazo,6,Diesel,Automatic,2.6,Highway,145,7,1716,51,3.0,Heavy,88,24,3244,17,-8,Minor,26565,52,3,30,Poor,Good,94,102,26,Low,Low,High,Low,63,High
+V159,Eicher Pro,3,Diesel,Manual,4.5,Highway,192,4,3370,38,1.3,Low,86,37,4326,18,-2,Major,39657,12,5,25,Poor,Medium,85,108,35,High,Low,High,Medium,74,High
+V160,BharatBenz,3,CNG,Automatic,3.4,Mixed,249,5,2635,54,3.8,Low,65,25,4113,20,-9,Minor,57939,28,4,2,Medium,Poor,89,80,27,Low,Medium,High,Low,65,Low
+V161,Eicher Pro,2,CNG,Automatic,2.5,Mixed,438,9,1809,65,2.5,Heavy,68,19,4876,13,4,Minor,31854,117,2,20,Poor,Poor,92,87,33,Medium,Low,Medium,Low,94,High
+V162,Tata Ultra,10,CNG,Automatic,2.1,Mixed,178,5,1206,56,3.0,Low,92,39,4448,8,1,Minor,43528,115,2,3,Medium,Good,100,103,32,Medium,Medium,High,High,77,Low
+V163,Tata Ultra,8,CNG,Manual,3.3,Urban,235,9,3280,39,1.6,Medium,78,42,3524,14,-1,Major,37233,120,5,10,Poor,Good,85,87,36,Medium,Low,High,High,64,Medium
+V164,Mahindra Blazo,1,Diesel,Automatic,3.2,Highway,103,4,2236,63,2.8,Medium,76,39,3771,18,2,Minor,30983,90,4,27,Medium,Poor,68,80,35,Medium,High,High,High,62,High
+V165,Ashok Leyland,9,Diesel,Automatic,2.5,Mixed,469,9,2790,36,2.4,Medium,91,50,3791,9,1,Major,11074,109,0,16,Medium,Poor,87,94,26,Low,High,Low,High,68,Medium
+V166,Mahindra Blazo,8,Petrol,Automatic,2.8,Urban,235,5,1031,34,3.3,Heavy,62,40,4034,19,-15,Major,42584,45,3,17,Good,Poor,82,92,34,High,High,High,High,79,Medium
+V167,Ashok Leyland,1,CNG,Automatic,5.0,Urban,213,6,1414,42,2.6,Medium,62,44,5515,20,4,Major,37689,98,0,1,Poor,Medium,58,96,34,Low,High,Medium,High,80,Low
+V168,BharatBenz,2,CNG,Automatic,4.1,Mixed,367,3,2400,43,3.7,Medium,61,27,2944,11,-13,Major,11399,110,1,6,Good,Good,97,87,26,Low,High,Low,Medium,64,Low
+V169,Eicher Pro,7,Diesel,Manual,3.8,Urban,327,4,1944,35,3.6,Medium,92,47,3745,10,-15,Major,34877,103,4,22,Medium,Medium,74,105,26,High,High,High,High,51,High
+V170,Tata Ultra,4,Petrol,Manual,3.6,Highway,391,9,1026,34,2.9,Medium,93,46,4235,8,-15,Major,18899,137,5,16,Medium,Poor,84,87,31,High,High,High,High,83,Medium
+V171,Tata Ultra,4,Petrol,Automatic,3.2,Highway,427,10,1382,41,1.9,Medium,89,38,5259,10,-14,Minor,58420,46,5,19,Medium,Good,61,88,30,Low,High,High,Medium,93,High
+V172,Mahindra Blazo,8,Petrol,Manual,4.7,Urban,307,4,1481,54,3.4,Heavy,95,24,2176,16,-13,Minor,47563,100,2,19,Good,Good,61,94,31,Medium,Medium,High,Low,95,High
+V173,Ashok Leyland,7,Petrol,Manual,2.4,Urban,365,6,2515,52,4.0,Medium,87,49,2274,15,3,Major,9494,149,2,29,Poor,Medium,90,95,27,Medium,High,Low,High,53,High
+V174,Mahindra Blazo,4,CNG,Manual,4.0,Urban,136,4,2783,52,2.2,Low,95,26,3162,20,3,Minor,28490,99,2,23,Medium,Poor,80,82,31,Medium,Low,Medium,Medium,58,High
+V175,Eicher Pro,9,Diesel,Manual,2.4,Highway,157,8,3370,68,3.9,Low,78,19,2788,13,-15,Minor,23877,23,5,10,Good,Medium,61,93,30,High,Medium,High,Low,85,Medium
+V176,BharatBenz,7,CNG,Manual,3.0,Urban,351,8,1235,31,2.1,Low,93,42,4777,15,-7,Minor,13354,23,2,5,Medium,Medium,67,103,30,High,Medium,Low,High,85,Low
+V177,Mahindra Blazo,9,Diesel,Manual,2.0,Mixed,397,8,2796,51,2.1,Medium,68,38,3564,18,-7,Minor,15367,43,1,19,Good,Poor,97,84,33,High,Medium,Low,Medium,65,High
+V178,Mahindra Blazo,10,Diesel,Automatic,4.6,Mixed,290,3,3232,40,1.6,Medium,82,25,5713,13,2,Minor,24776,91,1,25,Medium,Medium,86,95,26,Low,Low,Medium,Low,81,High
+V179,Eicher Pro,3,CNG,Automatic,5.0,Urban,307,4,1040,56,1.6,Heavy,89,45,3982,15,-6,Major,47073,29,1,26,Medium,Good,92,97,30,High,Low,High,High,72,High
+V180,BharatBenz,8,Diesel,Automatic,4.3,Urban,481,5,1398,50,3.6,Heavy,87,40,4356,11,-4,Major,58925,146,3,1,Poor,Good,57,95,27,High,High,High,High,81,Low
+V181,Eicher Pro,3,Diesel,Manual,3.5,Urban,327,6,2947,70,1.9,Low,61,36,3281,11,-4,Minor,54190,65,2,22,Good,Good,88,92,35,High,Medium,High,Medium,92,High
+V182,Eicher Pro,9,CNG,Manual,3.6,Urban,270,3,2753,45,3.5,Medium,76,30,3379,19,2,Major,38688,16,1,7,Good,Poor,80,91,33,Low,High,Medium,Medium,65,Low
+V183,BharatBenz,4,Petrol,Automatic,2.8,Highway,216,8,1280,45,1.5,Heavy,70,28,4463,17,-1,Minor,20710,12,1,1,Poor,Good,65,85,30,High,High,Medium,Medium,73,Low
+V184,Eicher Pro,8,Diesel,Manual,2.0,Urban,303,6,1983,47,3.5,Heavy,75,39,5613,10,1,Minor,37974,123,1,12,Good,Poor,85,103,28,Low,Medium,Medium,High,83,Medium
+V185,BharatBenz,5,Diesel,Automatic,2.8,Highway,149,10,3066,44,0.5,Low,71,42,5231,20,-3,Major,27059,108,5,19,Medium,Medium,95,83,31,Medium,High,High,High,68,High
+V186,Mahindra Blazo,1,Diesel,Automatic,3.8,Urban,163,7,1315,65,3.4,Heavy,89,38,3590,8,-10,Minor,8008,135,5,28,Poor,Good,79,105,29,High,Low,High,Medium,70,High
+V187,Eicher Pro,5,Diesel,Automatic,3.2,Urban,402,5,1468,49,3.1,Heavy,68,50,2579,8,3,Major,16022,72,4,18,Good,Good,94,95,28,Medium,Low,High,High,93,Medium
+V188,BharatBenz,5,CNG,Automatic,3.2,Mixed,151,9,3275,64,3.4,Low,74,46,2077,17,-10,Minor,17642,122,1,27,Good,Medium,98,102,28,Medium,Low,Low,High,63,High
+V189,Tata Ultra,9,Diesel,Manual,4.1,Urban,322,9,1765,39,1.0,Heavy,93,49,4072,12,-3,Minor,9486,69,1,6,Good,Medium,98,108,35,Low,High,Low,High,81,Low
+V190,Tata Ultra,6,CNG,Automatic,3.0,Urban,474,6,2042,65,0.6,Heavy,75,27,5743,13,-6,Minor,49773,48,2,4,Poor,Poor,82,83,28,Medium,High,High,Medium,87,Low
+V191,Eicher Pro,10,Petrol,Manual,3.4,Urban,388,7,2438,53,0.6,Low,71,28,5441,20,0,Minor,34761,49,0,16,Medium,Good,65,94,28,High,High,Medium,Medium,76,Medium
+V192,BharatBenz,7,Diesel,Manual,3.7,Highway,169,8,2169,48,0.9,Heavy,80,33,2656,11,0,Minor,28409,13,0,29,Poor,Medium,61,87,32,Medium,Medium,Medium,Medium,91,High
+V193,Eicher Pro,4,CNG,Manual,5.0,Mixed,405,6,2488,59,0.5,Heavy,64,38,2126,16,-7,Minor,49344,52,0,12,Medium,Medium,94,83,29,High,High,High,Medium,56,Medium
+V194,Ashok Leyland,3,CNG,Manual,2.0,Highway,302,10,3005,45,2.1,Low,89,21,5348,19,-13,Major,16492,102,2,20,Good,Poor,75,89,32,Low,Low,Low,Low,62,High
+V195,Ashok Leyland,6,CNG,Manual,3.3,Mixed,304,8,1557,53,3.5,Heavy,76,40,3417,9,-14,Minor,55851,126,0,9,Medium,Poor,90,106,35,High,Medium,High,High,56,Medium
+V196,Ashok Leyland,8,Diesel,Manual,2.9,Mixed,423,3,3201,44,0.6,Medium,87,22,3845,16,1,Major,11816,109,4,26,Poor,Poor,70,84,29,Medium,High,High,Low,84,High
+V197,Ashok Leyland,1,Diesel,Automatic,3.6,Urban,457,5,2766,48,3.8,Low,90,28,5708,13,-10,Minor,28965,113,2,16,Good,Good,81,86,30,Medium,Low,Medium,Medium,64,Medium
+V198,Mahindra Blazo,10,CNG,Automatic,2.2,Highway,243,9,1743,39,1.9,Low,88,36,4930,16,2,Major,8018,60,5,8,Medium,Good,71,80,28,High,High,High,Medium,56,Low
+V199,BharatBenz,1,Petrol,Automatic,2.4,Mixed,262,4,1359,42,1.6,Low,86,37,3562,15,-13,Minor,58851,34,4,25,Medium,Medium,82,92,31,High,Medium,High,Medium,52,High
+V200,Eicher Pro,10,Petrol,Manual,4.6,Mixed,153,3,2084,43,1.4,Medium,89,38,3672,14,-13,Minor,8602,144,5,8,Good,Poor,82,108,34,Medium,Medium,High,Medium,68,Low
+V201,BharatBenz,4,CNG,Automatic,4.3,Highway,148,3,2827,33,3.8,Low,81,30,2757,9,1,Minor,57880,130,2,9,Poor,Medium,57,93,34,High,Medium,High,Medium,57,Medium
+V202,Ashok Leyland,3,CNG,Automatic,3.9,Urban,341,7,2860,48,0.8,Heavy,82,41,2156,11,-2,Minor,20971,81,1,1,Poor,Good,62,92,29,Medium,High,Medium,High,81,Low
+V203,BharatBenz,8,CNG,Manual,3.0,Urban,202,8,2447,53,1.0,Low,84,32,3059,13,-5,Minor,55362,127,2,17,Poor,Medium,83,86,32,High,High,High,Medium,65,Medium
+V204,Tata Ultra,2,Petrol,Automatic,3.5,Highway,280,10,3086,69,0.8,Low,86,38,3995,14,-12,Minor,32200,88,0,22,Good,Medium,80,110,28,High,Medium,Medium,Medium,90,High
+V205,Eicher Pro,7,CNG,Automatic,3.3,Mixed,154,5,2791,50,3.8,Heavy,88,44,3107,13,4,Minor,55799,80,4,10,Medium,Good,74,91,30,Medium,Low,High,High,71,Medium
+V206,Mahindra Blazo,8,CNG,Manual,2.7,Highway,431,9,2808,41,2.2,Heavy,90,27,2707,13,3,Minor,33207,144,1,15,Medium,Poor,58,102,31,Medium,Low,Medium,Medium,64,Medium
+V207,Tata Ultra,9,CNG,Automatic,4.4,Urban,309,6,2976,35,0.7,Medium,71,28,2556,19,2,Major,52218,79,3,16,Good,Poor,90,99,32,High,Low,High,Medium,88,Medium
+V208,Ashok Leyland,2,CNG,Manual,4.8,Urban,104,7,2493,45,3.7,Medium,81,49,4749,18,-8,Minor,46463,45,1,26,Medium,Medium,65,109,28,High,Medium,High,High,91,High
+V209,Mahindra Blazo,8,CNG,Automatic,2.2,Highway,154,6,1000,42,1.3,Medium,65,39,2962,13,1,Major,57321,84,3,13,Medium,Good,99,87,36,Medium,High,High,High,64,Medium
+V210,Mahindra Blazo,7,Diesel,Manual,3.1,Mixed,198,4,1787,32,2.0,Heavy,79,30,5910,13,1,Major,13003,112,5,24,Good,Good,92,80,36,Low,Low,High,Medium,55,High
+V211,BharatBenz,2,CNG,Automatic,2.1,Mixed,202,7,2035,68,0.8,Low,63,37,3616,10,-6,Major,21529,79,1,16,Poor,Good,83,99,32,Low,High,Medium,Medium,84,Medium
+V212,Eicher Pro,10,Diesel,Automatic,2.5,Urban,416,5,1463,53,1.2,Heavy,90,19,3588,14,1,Minor,18977,90,3,7,Medium,Poor,79,84,32,High,Medium,High,Low,78,Low
+V213,Ashok Leyland,10,Petrol,Automatic,2.7,Mixed,263,10,2905,68,3.5,Heavy,95,38,5219,20,-5,Minor,24096,85,1,9,Good,Medium,73,82,36,Medium,Low,Medium,Medium,64,Medium
+V214,Tata Ultra,6,Petrol,Automatic,3.9,Mixed,136,5,1621,61,2.1,Medium,68,46,2848,13,-10,Minor,19114,140,0,22,Good,Medium,60,93,33,Medium,Medium,Low,High,88,High
+V215,BharatBenz,8,Diesel,Automatic,3.9,Mixed,390,4,2446,47,0.5,Medium,60,28,5453,13,-13,Minor,22409,103,3,28,Medium,Medium,99,93,28,Medium,Low,High,Medium,85,High
+V216,Ashok Leyland,3,Diesel,Manual,2.5,Urban,212,4,1132,32,1.5,Low,76,34,2985,9,-15,Major,10877,87,5,7,Good,Medium,67,91,36,Medium,Medium,High,Medium,68,Low
+V217,BharatBenz,7,Petrol,Manual,3.9,Highway,291,10,1228,68,1.0,Medium,81,25,4263,10,-2,Minor,25654,144,3,16,Poor,Poor,78,104,33,Low,Low,High,Low,91,Medium
+V218,Ashok Leyland,3,CNG,Automatic,2.0,Urban,265,10,2668,37,2.4,Heavy,93,34,2105,13,0,Major,58981,50,4,5,Good,Good,57,82,27,Low,Medium,High,Medium,60,Low
+V219,Eicher Pro,4,CNG,Manual,3.1,Highway,276,3,2384,39,2.0,Low,88,39,4621,12,1,Major,25170,100,4,13,Poor,Good,73,104,34,Medium,Medium,High,High,58,Medium
+V220,Mahindra Blazo,10,Petrol,Automatic,4.6,Mixed,126,10,1909,65,1.5,Heavy,66,46,5164,15,-1,Minor,49005,36,5,26,Medium,Poor,91,80,29,High,Low,High,High,89,High
+V221,Ashok Leyland,9,Diesel,Manual,2.1,Urban,192,4,1159,37,2.1,Heavy,89,46,5595,13,0,Minor,27998,133,1,6,Good,Poor,82,101,26,Low,Medium,Medium,High,55,Low
+V222,Tata Ultra,3,CNG,Automatic,5.0,Highway,141,3,1941,41,3.9,Heavy,61,24,3409,9,-3,Minor,50887,146,3,7,Medium,Poor,95,85,28,Medium,Medium,High,Low,90,Low
+V223,Tata Ultra,10,Diesel,Automatic,3.1,Mixed,368,5,1490,58,2.0,Medium,83,29,4091,9,-8,Minor,57354,48,3,14,Good,Good,56,95,26,Low,Medium,High,Medium,91,Medium
+V224,BharatBenz,3,Diesel,Automatic,2.6,Mixed,165,3,1911,44,2.0,Heavy,90,27,4088,16,-5,Minor,10671,81,2,14,Medium,Poor,85,81,34,Low,High,Low,Medium,56,Medium
+V225,Mahindra Blazo,3,CNG,Manual,4.6,Highway,373,4,1321,62,1.9,Heavy,64,33,4276,11,-5,Minor,10781,134,5,5,Good,Good,96,86,30,Low,Medium,High,Medium,53,Low
+V226,Mahindra Blazo,10,CNG,Manual,2.7,Mixed,358,10,1306,41,2.1,Heavy,64,23,4663,14,-1,Major,44700,143,4,2,Good,Poor,91,109,26,Low,Medium,High,Low,81,Low
+V227,Ashok Leyland,9,Diesel,Automatic,4.2,Mixed,226,5,1132,49,2.1,Medium,81,35,3032,18,-12,Major,18922,17,3,26,Poor,Poor,91,95,34,Medium,Low,High,Medium,51,High
+V228,Ashok Leyland,5,Petrol,Automatic,2.9,Mixed,194,7,3053,38,2.3,Heavy,90,30,2165,16,-7,Major,9847,75,4,23,Poor,Poor,64,89,31,Medium,High,High,Medium,52,High
+V229,Mahindra Blazo,4,Diesel,Manual,4.2,Mixed,332,7,2631,51,2.7,Medium,78,24,2430,12,5,Minor,37550,141,2,24,Medium,Poor,81,110,32,Medium,Medium,Medium,Low,93,High
+V230,Tata Ultra,9,Diesel,Automatic,2.3,Highway,362,8,1575,53,0.6,Low,67,47,2561,14,-13,Minor,22601,136,2,11,Medium,Medium,57,88,28,Low,High,Medium,High,81,Medium
+V231,Ashok Leyland,5,Diesel,Automatic,4.0,Urban,214,8,1221,58,0.6,Heavy,83,48,3587,16,5,Major,16298,34,3,10,Medium,Poor,70,99,33,Low,Medium,High,High,71,Medium
+V232,Tata Ultra,9,CNG,Manual,2.5,Mixed,229,9,1106,65,2.0,Low,62,43,3412,9,0,Minor,15537,18,3,2,Poor,Poor,93,81,30,Medium,Medium,High,High,91,Low
+V233,Mahindra Blazo,2,Petrol,Automatic,2.7,Mixed,335,5,1763,65,1.5,Heavy,93,42,4445,19,-12,Major,53175,51,0,2,Poor,Medium,70,81,35,Medium,Low,High,High,78,Low
+V234,BharatBenz,4,CNG,Automatic,2.6,Urban,180,9,1438,52,2.3,Medium,89,31,5950,10,-1,Minor,39567,129,0,2,Good,Poor,96,89,31,High,High,Medium,Medium,53,Low
+V235,Eicher Pro,9,Diesel,Automatic,2.9,Urban,274,3,1527,65,1.7,Medium,95,26,2879,8,-11,Major,28033,128,4,5,Good,Good,64,102,36,High,Medium,High,Medium,72,Low
+V236,Mahindra Blazo,9,CNG,Automatic,2.4,Mixed,232,4,2187,66,3.1,Low,80,41,3270,11,-9,Major,26474,93,4,30,Poor,Good,75,105,35,Medium,Medium,High,High,67,High
+V237,Eicher Pro,7,Petrol,Manual,4.6,Mixed,194,4,1082,69,0.7,Medium,81,23,3311,16,-8,Major,15410,55,1,12,Medium,Medium,96,83,31,Medium,Medium,Low,Low,51,Medium
+V238,Mahindra Blazo,10,CNG,Manual,2.4,Urban,277,4,1629,34,1.7,Medium,65,36,4769,19,-13,Major,41129,134,4,13,Poor,Good,92,93,30,Low,High,High,Medium,83,Medium
+V239,Mahindra Blazo,2,Diesel,Automatic,2.2,Mixed,285,8,2928,69,3.0,Low,72,33,5083,20,-12,Major,58526,46,0,19,Medium,Good,60,95,28,Medium,Medium,High,Medium,57,High
+V240,Tata Ultra,5,Diesel,Manual,3.5,Highway,126,8,2500,32,1.5,Medium,64,36,5798,11,-5,Major,13890,46,2,12,Poor,Medium,88,102,28,Medium,Low,Low,Medium,86,Medium
+V241,BharatBenz,9,Petrol,Automatic,2.5,Urban,295,9,3178,32,3.8,Heavy,65,33,5643,15,-15,Major,43504,29,4,27,Good,Poor,90,95,35,Low,Low,High,Medium,73,High
+V242,Tata Ultra,5,CNG,Automatic,4.3,Urban,129,3,1470,41,1.4,Heavy,75,29,4815,17,-5,Major,25100,78,0,14,Poor,Good,100,96,31,Medium,Low,Medium,Medium,92,Medium
+V243,BharatBenz,5,Petrol,Automatic,2.5,Mixed,421,8,3147,50,0.9,Heavy,62,49,5719,18,1,Minor,30016,96,5,24,Good,Poor,83,92,34,Medium,High,High,High,93,High
+V244,Mahindra Blazo,5,CNG,Manual,3.6,Mixed,198,5,2393,50,2.7,Medium,93,30,2376,11,-13,Minor,40140,39,3,28,Good,Poor,92,84,28,Low,High,High,Medium,78,High
+V245,Mahindra Blazo,2,Petrol,Automatic,2.7,Urban,188,10,2226,54,1.4,Medium,62,43,5013,13,-8,Minor,18421,17,3,14,Poor,Poor,87,80,27,Medium,High,High,High,50,Medium
+V246,Mahindra Blazo,2,Petrol,Manual,4.9,Mixed,391,5,2179,47,2.8,Heavy,65,39,4930,12,-4,Minor,30241,30,4,16,Poor,Good,87,107,33,Medium,Low,High,High,81,Medium
+V247,Eicher Pro,5,CNG,Manual,2.4,Urban,363,4,1173,44,3.4,Medium,94,29,4938,19,-7,Minor,40115,128,2,23,Medium,Poor,59,99,35,High,High,High,Medium,63,High
+V248,Ashok Leyland,4,CNG,Manual,3.6,Highway,250,3,3366,63,3.4,Heavy,93,42,5343,16,-11,Major,58530,136,0,28,Poor,Poor,93,106,31,Medium,High,High,High,95,High
+V249,BharatBenz,2,Petrol,Automatic,2.6,Urban,330,8,2470,63,1.0,Heavy,72,36,2988,17,4,Major,56510,84,4,9,Medium,Good,90,103,27,Medium,High,High,Medium,57,Medium
+V250,Tata Ultra,7,Petrol,Automatic,4.3,Mixed,265,9,2607,34,2.3,Heavy,65,27,2595,15,-5,Major,35222,126,5,22,Good,Poor,59,97,33,Medium,Low,High,Medium,58,High
+V251,Tata Ultra,1,Petrol,Automatic,2.3,Urban,434,9,3284,54,3.4,Medium,72,35,2011,9,-8,Major,40081,14,4,5,Medium,Medium,78,108,29,Medium,Medium,High,Medium,51,Low
+V252,Mahindra Blazo,7,Petrol,Manual,4.1,Mixed,205,8,2807,58,1.8,Medium,93,32,4226,20,-4,Minor,41999,30,3,4,Poor,Medium,55,103,27,Low,High,High,Medium,77,Low
+V253,Eicher Pro,8,Diesel,Manual,3.8,Mixed,405,10,1666,50,2.8,Medium,74,26,2955,16,-12,Minor,51018,83,3,30,Poor,Poor,83,88,26,Medium,Low,High,Medium,94,High
+V254,Tata Ultra,9,Petrol,Automatic,2.7,Mixed,373,10,2169,67,0.7,Heavy,87,46,2273,12,-8,Minor,24285,30,3,15,Poor,Poor,68,83,30,Medium,High,High,High,84,Medium
+V255,BharatBenz,8,Petrol,Automatic,3.6,Mixed,397,9,1733,54,2.9,Heavy,83,23,2615,8,-9,Minor,53177,65,3,27,Medium,Poor,99,103,29,Medium,Low,High,Low,85,High
+V256,Mahindra Blazo,1,Diesel,Automatic,3.5,Urban,343,7,2092,40,1.9,Heavy,92,49,5115,10,1,Minor,47769,90,2,13,Good,Good,100,91,26,Medium,Medium,High,High,77,Medium
+V257,Tata Ultra,6,Petrol,Automatic,2.1,Mixed,184,7,2583,36,1.1,Heavy,73,44,2641,8,-9,Major,34800,85,5,6,Medium,Medium,57,89,32,High,Medium,High,High,55,Low
+V258,BharatBenz,9,CNG,Automatic,3.0,Urban,435,3,2616,49,3.0,Low,69,28,4042,14,-14,Major,13802,32,4,8,Poor,Good,100,107,26,Medium,Low,High,Medium,70,Low
+V259,Mahindra Blazo,10,Petrol,Automatic,2.0,Urban,230,7,1230,50,3.0,Medium,95,44,4141,8,-9,Minor,25748,37,2,27,Medium,Medium,69,108,32,Low,Medium,Medium,High,73,High
+V260,Mahindra Blazo,3,Diesel,Automatic,3.0,Highway,413,8,2516,49,2.0,Medium,87,35,5937,17,-6,Major,57248,134,5,23,Good,Medium,79,96,28,Medium,High,High,Medium,95,High
+V261,Tata Ultra,4,Petrol,Manual,4.8,Highway,385,9,2990,38,3.5,Low,74,23,4924,19,-7,Major,11914,110,4,16,Poor,Poor,81,93,28,High,Medium,High,Low,92,Medium
+V262,BharatBenz,6,Petrol,Automatic,2.5,Highway,361,3,2687,61,2.7,Low,90,31,2542,14,-14,Major,51396,122,3,20,Poor,Medium,86,86,34,High,Medium,High,Medium,93,High
+V263,BharatBenz,2,Diesel,Automatic,3.7,Mixed,338,3,3256,64,1.5,Heavy,74,18,2071,8,2,Minor,14125,115,1,5,Good,Poor,62,94,31,Low,Medium,Low,Low,67,Low
+V264,Tata Ultra,6,Petrol,Manual,4.0,Highway,267,10,1958,51,3.1,Medium,70,28,3073,9,-1,Minor,42160,59,0,7,Medium,Poor,91,107,34,Medium,Medium,High,Medium,56,Low
+V265,Mahindra Blazo,10,Diesel,Manual,2.3,Urban,127,6,1647,54,1.7,Medium,60,45,2071,20,-8,Minor,39104,136,1,23,Medium,Poor,84,92,29,Low,High,Medium,High,69,High
+V266,BharatBenz,4,Petrol,Automatic,3.2,Urban,204,10,1105,64,3.3,Heavy,70,18,2417,20,-6,Minor,54154,125,2,14,Good,Medium,72,110,31,High,High,High,Low,54,Medium
+V267,Mahindra Blazo,2,Petrol,Manual,5.0,Highway,386,4,1593,53,3.5,Low,92,33,4864,14,-10,Major,32831,143,1,11,Poor,Poor,90,92,28,Low,Low,Medium,Medium,86,Medium
+V268,Ashok Leyland,2,CNG,Automatic,3.0,Mixed,110,5,1211,61,1.4,Low,83,49,4209,15,-1,Minor,29370,39,0,6,Good,Medium,100,94,35,Medium,Low,Medium,High,88,Low
+V269,Eicher Pro,2,Diesel,Manual,2.2,Highway,277,7,3390,67,0.7,Low,87,29,2250,20,0,Minor,56990,137,4,28,Poor,Poor,66,80,26,Low,Medium,High,Medium,95,High
+V270,Tata Ultra,9,Diesel,Manual,2.6,Mixed,163,9,1005,40,1.1,Heavy,89,45,5764,12,1,Minor,55454,39,0,28,Medium,Poor,61,110,31,High,Low,High,High,77,High
+V271,BharatBenz,5,CNG,Manual,2.2,Urban,239,4,2340,30,1.0,Medium,69,48,4773,8,-1,Minor,28459,138,5,14,Medium,Good,71,95,26,Low,Medium,High,High,74,Medium
+V272,Mahindra Blazo,6,Diesel,Manual,4.7,Mixed,361,6,2524,65,0.5,Medium,64,45,2163,19,-4,Major,43442,65,1,14,Good,Medium,61,101,31,Low,High,High,High,82,Medium
+V273,Eicher Pro,4,Diesel,Manual,4.6,Urban,482,6,1841,57,1.0,Heavy,69,24,4945,15,-6,Minor,27752,147,1,13,Good,Medium,69,82,30,High,High,Medium,Low,73,Medium
+V274,Tata Ultra,2,Diesel,Automatic,2.2,Urban,455,8,2604,67,2.8,Low,94,39,5923,15,1,Minor,37693,121,0,6,Medium,Poor,76,106,30,Medium,Low,Medium,High,66,Low
+V275,Mahindra Blazo,8,CNG,Manual,2.8,Highway,349,9,2066,66,2.5,Low,88,38,5129,9,-6,Major,32398,98,2,30,Poor,Medium,63,105,31,Medium,Low,Medium,Medium,71,High
+V276,Ashok Leyland,10,Diesel,Manual,3.8,Highway,358,9,3036,50,1.0,Heavy,67,22,3437,11,-6,Major,9469,116,4,25,Poor,Good,100,84,34,High,Medium,High,Low,90,High
+V277,Mahindra Blazo,4,CNG,Automatic,3.1,Mixed,361,3,1722,70,2.0,Medium,69,50,5108,8,1,Minor,57709,25,1,28,Medium,Poor,88,91,32,Medium,High,High,High,58,High
+V278,BharatBenz,1,CNG,Manual,4.1,Highway,171,4,2160,65,2.4,Medium,85,33,2106,9,-7,Minor,53908,57,3,16,Medium,Medium,55,109,36,High,Medium,High,Medium,52,Medium
+V279,BharatBenz,10,Petrol,Automatic,3.8,Highway,485,8,1543,55,1.9,Heavy,61,33,5208,19,4,Minor,12127,123,0,7,Good,Good,89,94,28,Low,High,Low,Medium,75,Low
+V280,Ashok Leyland,5,Diesel,Manual,2.5,Mixed,163,6,1007,68,0.8,Heavy,65,48,2418,12,1,Major,16876,130,2,17,Good,Poor,87,86,26,High,High,Low,High,67,Medium
+V281,Eicher Pro,2,Diesel,Manual,2.4,Urban,373,9,3007,46,3.1,Heavy,81,27,3633,15,-8,Minor,56230,123,5,8,Medium,Good,58,99,26,Low,Low,High,Medium,56,Low
+V282,BharatBenz,5,CNG,Automatic,4.6,Urban,409,10,2860,44,2.2,Heavy,87,18,5674,12,-15,Major,55532,53,2,10,Medium,Poor,88,91,33,Medium,Medium,High,Low,74,Medium
+V283,Tata Ultra,1,CNG,Manual,5.0,Mixed,241,6,1824,57,0.9,Heavy,83,48,3099,18,-2,Minor,42972,123,1,21,Medium,Medium,87,87,27,Low,Low,High,High,53,High
+V284,Ashok Leyland,2,Petrol,Manual,5.0,Urban,100,3,1618,37,2.6,Medium,86,38,3990,12,-7,Major,11473,50,2,9,Good,Poor,81,94,31,Low,Medium,Low,Medium,64,Medium
+V285,Mahindra Blazo,8,Petrol,Manual,4.8,Urban,483,10,2814,50,1.5,Low,68,30,4441,17,-11,Major,17678,107,4,9,Poor,Good,75,108,36,High,Low,High,Medium,78,Medium
+V286,Tata Ultra,3,CNG,Automatic,3.7,Highway,497,9,2426,43,2.1,Medium,78,49,4808,15,4,Major,34871,114,4,28,Medium,Medium,58,91,26,Low,Low,High,High,54,High
+V287,BharatBenz,3,Diesel,Manual,2.9,Mixed,195,3,1492,60,0.8,Heavy,72,18,4784,17,1,Minor,35369,140,2,6,Medium,Poor,73,82,36,High,Medium,Medium,Low,91,Low
+V288,BharatBenz,5,Petrol,Automatic,4.1,Urban,443,4,3105,44,2.9,Medium,79,23,5471,15,4,Minor,53220,18,4,2,Medium,Medium,94,104,32,High,High,High,Low,74,Low
+V289,Ashok Leyland,3,Petrol,Automatic,4.2,Urban,134,3,1149,34,3.3,Medium,78,31,2840,9,4,Minor,21193,86,0,29,Good,Poor,62,80,36,Medium,Medium,Medium,Medium,77,High
+V290,Eicher Pro,2,Petrol,Automatic,3.8,Mixed,412,10,2915,40,3.5,Medium,91,27,5429,18,0,Major,55413,45,4,1,Good,Poor,55,95,32,Low,Medium,High,Medium,65,Low
+V291,Mahindra Blazo,8,Diesel,Automatic,2.8,Mixed,268,9,1673,45,1.4,Low,71,27,5229,19,-4,Minor,36136,132,2,18,Medium,Good,68,93,32,High,Low,Medium,Medium,69,Medium
+V292,BharatBenz,2,Petrol,Automatic,4.9,Mixed,360,4,1490,67,1.0,Medium,89,23,2153,16,-1,Major,11487,38,2,19,Poor,Good,63,96,31,High,Medium,Low,Low,87,High
+V293,Eicher Pro,5,CNG,Manual,2.4,Urban,446,7,1561,32,3.2,Low,73,29,3606,13,-5,Major,22870,41,1,23,Poor,Medium,74,102,27,Low,High,Medium,Medium,51,High
+V294,Tata Ultra,1,Diesel,Automatic,2.9,Urban,450,10,1667,68,2.6,Medium,94,30,2063,18,-8,Minor,12158,121,3,24,Poor,Good,60,110,26,High,High,High,Medium,86,High
+V295,BharatBenz,9,CNG,Manual,4.7,Urban,463,6,1394,31,2.9,Heavy,84,35,4274,18,-8,Minor,25359,135,0,19,Good,Medium,86,81,32,High,Medium,Medium,Medium,95,High
+V296,Eicher Pro,3,Diesel,Manual,3.7,Urban,392,6,2913,55,4.0,Medium,86,41,3173,17,-9,Major,9147,69,5,20,Good,Good,55,105,28,High,High,High,High,87,High
+V297,Eicher Pro,10,CNG,Manual,4.3,Highway,185,9,1193,67,0.6,Low,88,23,3983,18,1,Minor,29040,141,1,24,Medium,Medium,95,100,26,Low,Medium,Medium,Low,87,High
+V298,BharatBenz,3,CNG,Automatic,3.6,Highway,394,4,1872,38,1.4,Low,64,49,2480,12,-2,Major,45455,65,4,3,Medium,Poor,91,94,32,High,Low,High,High,83,Low
+V299,Mahindra Blazo,5,Diesel,Automatic,2.3,Highway,353,7,3012,55,0.7,Medium,72,20,2950,10,0,Major,33237,83,0,2,Good,Medium,81,109,34,High,High,Medium,Low,77,Low
+V300,Eicher Pro,1,Petrol,Manual,3.0,Mixed,414,8,2774,52,2.4,Low,95,43,2801,20,-2,Minor,57698,121,5,1,Good,Poor,67,85,29,Medium,Medium,High,High,81,Low
+V301,Mahindra Blazo,4,Petrol,Automatic,3.9,Highway,391,10,2513,39,1.7,Medium,93,23,5845,13,-12,Major,34883,55,2,1,Medium,Poor,99,95,27,High,Low,Medium,Low,93,Low
+V302,Mahindra Blazo,2,Petrol,Manual,3.5,Urban,463,7,2411,33,2.8,Low,76,45,5140,16,-2,Minor,32258,22,1,28,Medium,Good,90,93,36,Low,High,Medium,High,88,High
+V303,Mahindra Blazo,5,Petrol,Automatic,4.8,Urban,108,10,2290,58,0.8,Heavy,69,28,3916,10,0,Minor,42246,132,0,17,Poor,Poor,82,84,29,Low,Low,High,Medium,69,Medium
+V304,BharatBenz,2,CNG,Manual,3.6,Urban,338,4,3077,57,0.9,Heavy,82,32,5664,8,0,Major,47417,92,1,16,Poor,Medium,55,92,26,Medium,Low,High,Medium,78,Medium
+V305,Mahindra Blazo,2,Diesel,Automatic,3.1,Highway,469,3,1302,43,0.8,Medium,89,46,5083,14,-9,Minor,23478,109,1,25,Medium,Medium,58,92,36,High,Low,Medium,High,58,High
+V306,BharatBenz,1,Diesel,Manual,3.2,Mixed,434,8,3431,47,3.5,Low,76,36,3434,18,-14,Minor,54018,141,5,14,Good,Good,77,96,28,Medium,Medium,High,Medium,77,Medium
+V307,Tata Ultra,10,CNG,Automatic,3.9,Highway,222,10,3078,70,1.9,Medium,76,35,3349,17,-1,Major,30058,52,4,19,Good,Medium,63,104,31,High,High,High,Medium,80,High
+V308,Tata Ultra,10,Diesel,Automatic,3.9,Urban,328,8,1567,40,3.6,Medium,84,38,4779,18,-14,Major,32520,25,2,15,Good,Good,85,88,33,High,Low,Medium,Medium,57,Medium
+V309,Eicher Pro,4,Diesel,Manual,3.8,Mixed,382,5,1402,40,1.0,Heavy,74,33,5822,12,-3,Major,17743,113,1,27,Medium,Good,69,81,28,Low,Medium,Low,Medium,95,High
+V310,Tata Ultra,5,CNG,Manual,3.9,Mixed,426,9,1167,60,2.2,Low,69,27,4492,11,-12,Minor,23181,120,5,8,Poor,Good,89,99,27,Low,High,High,Medium,74,Low
+V311,Eicher Pro,9,Petrol,Manual,3.1,Urban,410,5,1477,67,2.7,Medium,66,35,4150,15,1,Major,58242,29,2,12,Good,Good,88,96,28,Low,High,High,Medium,84,Medium
+V312,Eicher Pro,7,Petrol,Automatic,4.6,Highway,188,3,1305,56,3.2,Heavy,81,37,4070,8,-15,Minor,38102,145,4,10,Poor,Good,86,83,32,Medium,Medium,High,Medium,63,Medium
+V313,Eicher Pro,2,CNG,Manual,2.2,Urban,465,4,3084,66,2.5,Medium,75,43,5583,12,-6,Major,20046,94,4,22,Poor,Poor,72,103,32,High,Medium,High,High,54,High
+V314,Ashok Leyland,6,Petrol,Manual,5.0,Urban,272,7,2343,64,2.3,Heavy,85,49,2559,8,3,Minor,33182,104,0,15,Medium,Good,63,88,30,Medium,Medium,Medium,High,53,Medium
+V315,Mahindra Blazo,2,Diesel,Automatic,4.1,Highway,107,3,1801,43,3.9,Low,77,37,2043,16,-9,Major,45501,73,3,8,Poor,Good,68,89,34,High,High,High,Medium,56,Low
+V316,Tata Ultra,2,Petrol,Manual,4.8,Mixed,228,6,3085,42,0.8,Medium,95,28,3088,17,2,Minor,26904,77,3,25,Medium,Poor,98,82,35,Medium,Low,High,Medium,90,High
+V317,Mahindra Blazo,8,CNG,Automatic,3.1,Mixed,278,9,2832,59,3.4,Heavy,74,35,4833,10,-7,Major,49654,115,5,13,Good,Medium,64,93,26,Low,Medium,High,Medium,80,Medium
+V318,Eicher Pro,9,Petrol,Automatic,3.3,Mixed,319,7,1884,47,3.0,Heavy,70,18,3729,16,3,Major,59328,149,2,22,Poor,Medium,95,107,32,Low,High,High,Low,55,High
+V319,Tata Ultra,6,CNG,Automatic,4.1,Urban,172,10,2168,39,2.5,Medium,88,18,4496,16,3,Major,28162,83,0,14,Poor,Good,65,81,26,Low,Medium,Medium,Low,64,Medium
+V320,Mahindra Blazo,5,CNG,Manual,4.2,Highway,224,7,2165,36,3.6,Low,91,38,4363,19,-12,Major,24867,115,0,22,Good,Good,79,106,34,High,Medium,Medium,Medium,77,High
+V321,Ashok Leyland,1,Petrol,Manual,2.7,Urban,366,9,1847,43,2.8,Heavy,71,31,2071,12,-15,Minor,51798,97,4,28,Medium,Poor,66,103,27,Low,Low,High,Medium,90,High
+V322,Eicher Pro,7,Petrol,Automatic,3.9,Mixed,308,5,2528,58,2.3,Medium,89,19,3259,17,-7,Minor,22075,45,2,14,Good,Good,85,95,30,Low,High,Medium,Low,86,Medium
+V323,Tata Ultra,8,Diesel,Manual,2.5,Urban,471,9,2194,60,3.1,Medium,72,34,4623,18,3,Minor,49221,119,2,30,Medium,Poor,61,102,30,High,High,High,Medium,72,High
+V324,Tata Ultra,2,CNG,Automatic,2.1,Mixed,257,3,2224,53,3.9,Low,85,27,5686,13,0,Minor,22871,37,1,21,Good,Good,84,110,28,High,Low,Medium,Medium,68,High
+V325,Ashok Leyland,9,Diesel,Automatic,3.4,Mixed,173,8,1203,35,2.7,Low,77,48,3828,19,4,Minor,58785,27,1,23,Poor,Good,61,93,27,Low,High,High,High,52,High
+V326,Eicher Pro,7,CNG,Manual,4.2,Mixed,107,8,2281,62,2.2,Low,92,20,5101,17,-6,Major,46964,40,3,16,Poor,Medium,71,102,29,High,Medium,High,Low,64,Medium
+V327,Tata Ultra,9,Petrol,Manual,3.2,Mixed,145,5,2318,63,3.7,Medium,93,48,2484,19,-14,Minor,55799,21,1,3,Poor,Medium,82,110,32,Medium,Low,High,High,59,Low
+V328,Ashok Leyland,9,CNG,Automatic,3.4,Highway,255,8,3467,47,2.9,Low,67,44,3909,13,2,Minor,52680,121,5,5,Medium,Medium,64,84,33,Low,Low,High,High,67,Low
+V329,Eicher Pro,5,Petrol,Automatic,3.5,Highway,200,3,1866,60,2.8,Low,81,32,5749,17,-12,Minor,40751,103,5,2,Good,Poor,93,105,32,High,Low,High,Medium,71,Low
+V330,Eicher Pro,2,Diesel,Automatic,2.9,Urban,341,10,1603,32,2.6,Low,62,18,3584,19,-15,Major,34405,147,4,20,Medium,Good,91,95,36,Low,Medium,High,Low,68,High
+V331,Tata Ultra,7,CNG,Automatic,4.9,Highway,134,6,2787,62,1.5,Heavy,62,29,3359,12,-3,Minor,49983,62,4,25,Good,Poor,92,84,32,High,Low,High,Medium,82,High
+V332,Ashok Leyland,8,Petrol,Automatic,2.9,Highway,186,10,2204,30,2.8,Low,76,20,3733,16,-12,Minor,40910,15,2,19,Poor,Poor,78,91,30,Low,Medium,High,Low,59,High
+V333,BharatBenz,6,Petrol,Automatic,4.1,Mixed,110,5,1423,47,2.4,Medium,61,36,5130,8,-5,Major,30404,20,4,19,Medium,Medium,92,83,36,Medium,Medium,High,Medium,52,High
+V334,BharatBenz,3,CNG,Manual,3.9,Highway,155,5,1462,55,2.0,Medium,90,34,5788,11,3,Major,41982,145,2,8,Poor,Medium,81,93,31,High,Low,High,Medium,65,Low
+V335,BharatBenz,1,CNG,Automatic,3.9,Mixed,475,4,3001,61,3.2,Heavy,83,47,5590,19,-12,Major,48765,106,0,24,Poor,Good,75,97,36,Low,Low,High,High,61,High
+V336,Tata Ultra,7,Petrol,Automatic,3.6,Mixed,144,9,2289,55,3.0,Low,78,47,3714,9,-3,Major,30476,115,2,19,Poor,Poor,58,96,29,Medium,Low,Medium,High,56,High
+V337,Mahindra Blazo,4,Diesel,Manual,3.2,Urban,181,4,3236,66,3.7,Heavy,79,28,3072,9,-5,Minor,45109,82,3,8,Good,Good,69,97,31,High,High,High,Medium,66,Low
+V338,Tata Ultra,3,Petrol,Manual,4.3,Mixed,343,9,2990,50,2.5,Heavy,79,35,3534,11,-5,Minor,22281,59,3,6,Poor,Medium,75,80,27,Medium,High,High,Medium,78,Low
+V339,Eicher Pro,5,CNG,Automatic,2.8,Mixed,407,7,3016,32,2.1,Medium,68,33,5960,17,-1,Major,8018,82,3,2,Poor,Poor,73,98,28,Medium,Medium,High,Medium,57,Low
+V340,BharatBenz,6,Petrol,Manual,3.6,Highway,461,8,1296,38,3.3,Heavy,84,23,2140,8,-3,Minor,52501,102,2,20,Medium,Poor,64,94,30,Medium,High,High,Low,66,High
+V341,BharatBenz,5,Diesel,Manual,3.1,Highway,182,4,3070,69,0.7,Heavy,72,32,4131,8,-2,Major,45425,53,1,8,Good,Medium,75,88,33,Low,Low,High,Medium,68,Low
+V342,BharatBenz,2,Diesel,Automatic,2.7,Highway,474,8,2971,55,2.7,Medium,65,19,4116,10,-6,Minor,27066,85,5,23,Good,Medium,100,89,33,High,High,High,Low,94,High
+V343,Tata Ultra,7,Diesel,Automatic,3.3,Mixed,352,8,2288,38,1.1,Medium,60,48,5079,9,-15,Minor,58403,54,4,10,Good,Poor,59,91,33,High,Medium,High,High,89,Medium
+V344,Eicher Pro,1,CNG,Automatic,3.6,Mixed,347,8,2261,50,3.5,Medium,94,27,4868,15,-9,Minor,54589,67,0,18,Poor,Medium,57,82,32,Low,High,High,Medium,80,Medium
+V345,Ashok Leyland,1,Petrol,Manual,4.3,Highway,221,9,1562,55,2.8,Low,91,41,3192,20,1,Minor,49253,38,0,14,Good,Good,64,100,30,Low,High,High,High,65,Medium
+V346,Mahindra Blazo,9,Petrol,Automatic,4.6,Highway,425,3,1886,66,1.1,Medium,75,40,3948,20,1,Minor,32420,34,3,2,Medium,Good,57,110,27,High,Low,High,High,60,Low
+V347,BharatBenz,6,Petrol,Automatic,2.2,Mixed,500,9,3035,46,0.8,Heavy,61,19,3594,10,-3,Major,58895,85,4,30,Poor,Medium,88,99,26,High,High,High,Low,51,High
+V348,Ashok Leyland,8,Petrol,Automatic,2.9,Urban,333,3,2921,52,3.6,Medium,65,37,4054,10,-8,Minor,44714,27,1,14,Poor,Poor,60,86,36,Medium,Low,High,Medium,64,Medium
+V349,Tata Ultra,1,Petrol,Manual,3.0,Highway,478,8,2115,64,3.3,Low,73,22,3269,8,-12,Major,40411,44,5,27,Poor,Poor,96,104,28,High,Low,High,Low,84,High
+V350,BharatBenz,7,Diesel,Manual,3.7,Urban,257,5,1667,35,2.2,Heavy,91,20,3361,8,-15,Minor,31285,22,0,13,Good,Poor,82,80,31,Low,Low,Medium,Low,90,Medium
+V351,Mahindra Blazo,7,Diesel,Manual,4.3,Mixed,190,10,1882,41,3.2,Medium,95,49,5813,18,1,Minor,9492,24,2,11,Good,Medium,84,82,26,Low,Low,Low,High,81,Medium
+V352,Ashok Leyland,10,Diesel,Automatic,3.4,Urban,336,3,1810,35,2.0,Heavy,62,33,5086,10,-6,Major,10337,105,3,26,Good,Medium,83,96,29,Medium,Low,High,Medium,51,High
+V353,Tata Ultra,8,Petrol,Automatic,4.9,Highway,192,6,2672,48,3.7,Heavy,74,26,2812,18,-13,Minor,24586,140,4,15,Medium,Medium,88,98,28,High,Medium,High,Medium,89,Medium
+V354,Mahindra Blazo,4,Diesel,Automatic,4.1,Highway,278,8,3267,64,3.9,Heavy,82,29,5198,18,-7,Major,41470,141,0,6,Good,Poor,80,105,35,Low,Medium,High,Medium,90,Low
+V355,Ashok Leyland,6,Petrol,Manual,2.7,Mixed,197,7,3295,37,3.9,Heavy,60,44,4621,17,1,Minor,36250,26,4,26,Medium,Poor,81,91,35,Medium,Low,High,High,60,High
+V356,BharatBenz,1,CNG,Manual,3.7,Mixed,296,8,2204,64,3.9,Heavy,90,18,5853,10,-2,Major,24679,96,4,14,Medium,Poor,67,86,32,Low,High,High,Low,78,Medium
+V357,BharatBenz,5,Petrol,Manual,2.1,Urban,400,5,1067,68,3.9,Medium,87,47,2689,16,-13,Minor,37073,55,0,1,Poor,Medium,91,98,29,High,High,Medium,High,85,Low
+V358,Mahindra Blazo,9,Petrol,Automatic,2.1,Mixed,198,4,3192,66,1.5,Medium,80,34,2835,12,-6,Major,40716,125,0,4,Good,Poor,78,92,28,Low,Medium,High,Medium,63,Low
+V359,Mahindra Blazo,3,Diesel,Manual,3.9,Urban,384,6,1535,49,2.3,Medium,88,18,5146,12,-5,Major,25438,110,0,20,Poor,Medium,79,105,26,Low,Low,Medium,Low,50,High
+V360,Eicher Pro,9,Diesel,Automatic,4.0,Mixed,128,10,2979,39,3.5,Low,77,18,5600,8,-4,Minor,10728,124,2,13,Good,Good,86,86,30,High,High,Low,Low,85,Medium
+V361,Tata Ultra,3,CNG,Automatic,2.7,Mixed,472,9,3397,55,3.9,Heavy,77,34,2682,19,-10,Minor,44106,11,4,9,Good,Medium,58,90,31,Medium,Low,High,Medium,72,Medium
+V362,Tata Ultra,8,Petrol,Manual,2.7,Mixed,461,7,2269,70,1.2,Heavy,82,45,3123,9,-4,Major,13932,79,4,21,Poor,Medium,94,87,32,Low,Medium,High,High,89,High
+V363,BharatBenz,7,CNG,Manual,2.1,Mixed,456,6,2800,57,3.7,Low,67,22,2185,8,5,Major,25903,23,0,30,Medium,Good,58,110,33,Low,Medium,Medium,Low,69,High
+V364,Tata Ultra,8,CNG,Manual,3.7,Highway,285,3,3011,48,1.9,Medium,85,38,4883,9,1,Minor,42191,67,3,9,Good,Poor,66,93,30,Medium,High,High,Medium,67,Medium
+V365,Ashok Leyland,2,Petrol,Manual,4.0,Mixed,336,7,2218,42,1.4,Low,65,40,3319,20,-6,Major,38431,61,3,20,Good,Good,87,107,32,Low,High,High,High,90,High
+V366,Ashok Leyland,8,Diesel,Automatic,4.5,Highway,469,7,1035,39,2.8,Heavy,86,48,5763,12,-9,Major,52025,34,5,28,Good,Poor,92,102,34,High,High,High,High,60,High
+V367,Eicher Pro,2,Diesel,Automatic,2.1,Urban,169,10,3188,47,3.5,Low,73,30,4771,13,0,Major,55381,86,3,9,Medium,Good,89,88,31,High,Medium,High,Medium,70,Medium
+V368,Mahindra Blazo,3,Petrol,Automatic,3.9,Mixed,278,8,2004,46,0.9,Heavy,78,48,4919,12,0,Minor,53648,106,0,1,Good,Poor,69,85,26,High,Low,High,High,59,Low
+V369,Mahindra Blazo,10,CNG,Manual,4.2,Highway,475,7,2140,62,2.4,Medium,72,32,4406,16,-4,Minor,34296,98,5,22,Poor,Medium,73,109,36,High,High,High,Medium,89,High
+V370,Mahindra Blazo,9,CNG,Automatic,4.8,Urban,100,3,2303,53,2.9,Medium,87,37,4068,20,-8,Minor,49783,115,1,13,Poor,Good,73,97,26,Medium,Medium,High,Medium,67,Medium
+V371,BharatBenz,8,Petrol,Manual,4.9,Highway,191,8,1638,36,2.3,Medium,72,35,3159,10,0,Major,48239,111,5,28,Medium,Poor,62,90,35,High,Medium,High,Medium,71,High
+V372,BharatBenz,3,Petrol,Automatic,3.1,Urban,264,7,2907,59,0.7,Heavy,73,41,5230,10,4,Major,13573,145,3,25,Good,Medium,55,83,26,High,Low,High,High,55,High
+V373,Tata Ultra,9,Petrol,Automatic,4.9,Mixed,120,8,1486,57,1.4,Low,68,26,5229,15,4,Major,53399,60,5,11,Good,Poor,70,87,33,Medium,Low,High,Medium,78,Medium
+V374,Ashok Leyland,9,CNG,Automatic,4.2,Mixed,129,3,1725,36,1.3,Heavy,71,38,4448,13,-12,Major,15873,58,4,5,Poor,Good,96,107,33,Low,Medium,High,Medium,65,Low
+V375,Tata Ultra,7,Petrol,Automatic,2.8,Urban,322,6,1900,64,3.3,Low,81,21,3665,19,-2,Major,29147,62,5,11,Medium,Good,62,83,27,Medium,Medium,High,Low,91,Medium
+V376,Mahindra Blazo,1,CNG,Manual,3.8,Urban,490,7,3478,53,3.6,Heavy,80,32,4130,11,-7,Minor,28662,64,3,19,Medium,Medium,72,100,35,Low,Medium,High,Medium,58,High
+V377,Tata Ultra,4,CNG,Automatic,3.0,Urban,442,4,2214,53,3.1,Heavy,81,23,3471,15,-12,Minor,37965,120,3,24,Medium,Poor,66,87,30,High,Medium,High,Low,85,High
+V378,Tata Ultra,5,Diesel,Manual,2.6,Highway,282,6,2996,46,2.1,Low,91,28,2084,12,-5,Minor,17003,73,1,23,Poor,Poor,61,107,33,Medium,High,Low,Medium,83,High
+V379,Tata Ultra,2,Diesel,Manual,4.2,Mixed,165,5,1734,69,3.3,Medium,84,26,4328,15,-10,Minor,21771,79,2,6,Medium,Good,57,90,31,Low,Medium,Medium,Medium,66,Low
+V380,Ashok Leyland,3,CNG,Manual,4.0,Urban,342,5,1892,40,0.7,Heavy,70,39,4109,12,1,Major,44863,34,3,5,Poor,Poor,64,80,35,High,Medium,High,High,80,Low
+V381,Ashok Leyland,8,Petrol,Automatic,4.6,Urban,229,10,3162,62,2.2,Low,74,34,2064,11,4,Minor,30871,102,2,19,Poor,Good,100,101,26,High,Medium,Medium,Medium,61,High
+V382,Ashok Leyland,6,Petrol,Manual,4.8,Mixed,474,3,2052,37,0.8,Medium,72,39,4867,19,1,Minor,20111,103,2,8,Good,Medium,84,105,26,High,Medium,Medium,High,56,Low
+V383,BharatBenz,4,CNG,Automatic,2.7,Highway,274,7,2915,45,1.3,Medium,82,23,4962,16,4,Major,56585,120,0,20,Poor,Medium,71,93,31,Medium,High,High,Low,50,High
+V384,Ashok Leyland,3,Diesel,Automatic,2.7,Mixed,224,8,1227,43,1.3,Medium,81,24,3522,9,-14,Minor,52806,10,4,16,Poor,Medium,90,101,30,Medium,Low,High,Low,70,Medium
+V385,Tata Ultra,3,CNG,Automatic,2.9,Mixed,434,8,1604,36,3.9,Low,84,42,2187,8,-11,Minor,18417,148,1,4,Poor,Good,81,81,28,Medium,Medium,Low,High,76,Low
+V386,Ashok Leyland,1,CNG,Manual,3.5,Highway,441,6,2831,47,2.5,Low,71,41,4382,18,4,Minor,55547,25,2,5,Good,Poor,94,110,26,Low,Low,High,High,55,Low
+V387,Tata Ultra,7,CNG,Automatic,3.8,Urban,352,3,1022,50,0.6,Medium,62,43,5641,12,-13,Minor,22243,24,0,9,Medium,Good,73,95,30,Medium,Low,Medium,High,62,Medium
+V388,Mahindra Blazo,4,Petrol,Manual,5.0,Urban,101,8,3078,66,1.5,Low,90,48,3960,18,3,Minor,24376,90,0,6,Poor,Medium,79,97,31,Medium,Medium,Medium,High,65,Low
+V389,Eicher Pro,6,Petrol,Manual,4.5,Mixed,251,10,1545,50,1.9,Medium,66,42,2860,18,-6,Minor,16480,106,5,11,Medium,Good,85,96,31,Low,Low,High,High,63,Medium
+V390,Mahindra Blazo,4,CNG,Manual,4.3,Highway,443,8,3401,35,3.2,Heavy,94,29,5730,10,-8,Minor,53250,33,1,19,Medium,Good,97,90,33,Medium,Low,High,Medium,54,High
+V391,BharatBenz,6,Diesel,Manual,4.2,Mixed,195,9,1326,67,2.0,Medium,75,18,5100,10,-5,Minor,14195,106,3,7,Good,Good,95,106,36,Low,Low,High,Low,88,Low
+V392,Tata Ultra,1,CNG,Automatic,4.8,Highway,335,5,3018,57,0.6,Low,88,42,4560,19,2,Minor,9775,59,2,30,Medium,Poor,68,93,33,Low,Low,Low,High,59,High
+V393,BharatBenz,7,CNG,Manual,2.1,Mixed,432,8,2410,31,1.5,Heavy,73,26,4385,14,-3,Minor,50160,87,0,30,Good,Good,70,94,28,Low,High,High,Medium,52,High
+V394,BharatBenz,6,CNG,Automatic,3.4,Highway,421,3,2109,40,3.8,Medium,62,19,2062,19,3,Major,55561,15,2,19,Good,Medium,57,96,27,Low,High,High,Low,62,High
+V395,BharatBenz,8,Diesel,Manual,2.5,Mixed,138,8,1997,69,1.8,Heavy,74,34,5074,12,-8,Minor,43847,97,0,14,Poor,Poor,96,110,26,Low,High,High,Medium,68,Medium
+V396,Eicher Pro,3,CNG,Automatic,3.0,Highway,448,8,1049,45,2.4,Low,74,46,5266,19,5,Major,27285,107,1,23,Medium,Good,82,83,33,High,High,Medium,High,81,High
+V397,Eicher Pro,1,Diesel,Manual,4.7,Highway,306,5,1627,34,2.5,Heavy,63,29,3624,11,-10,Major,27731,60,4,20,Poor,Good,91,103,36,High,Medium,High,Medium,54,High
+V398,Eicher Pro,1,CNG,Manual,4.6,Urban,203,8,1958,52,0.9,Medium,61,33,3505,10,-2,Major,30108,44,1,26,Medium,Good,61,97,32,Medium,Low,Medium,Medium,52,High
+V399,BharatBenz,4,Petrol,Automatic,2.2,Mixed,299,10,1156,36,2.3,Low,80,21,4882,9,-3,Minor,56240,77,2,1,Poor,Medium,78,99,36,High,Medium,High,Low,83,Low
+V400,Tata Ultra,6,Petrol,Automatic,4.6,Urban,292,4,2620,57,1.0,Low,65,30,3817,17,-2,Major,36275,92,2,22,Poor,Good,69,100,31,Medium,Low,Medium,Medium,55,High
+V401,Ashok Leyland,2,Petrol,Manual,2.7,Highway,138,10,2945,63,2.5,Medium,90,31,2044,20,-5,Major,48543,121,0,22,Poor,Poor,67,103,34,High,High,High,Medium,67,High
+V402,Mahindra Blazo,10,CNG,Manual,4.1,Mixed,276,9,1443,69,3.4,Low,71,42,4210,14,-14,Minor,53582,81,4,17,Medium,Poor,62,107,33,Medium,Medium,High,High,75,Medium
+V403,BharatBenz,3,Petrol,Automatic,2.2,Urban,391,8,3337,52,2.5,Low,60,33,4780,9,1,Major,46055,84,1,8,Poor,Poor,73,92,31,High,Medium,High,Medium,61,Low
+V404,Ashok Leyland,5,Petrol,Manual,4.8,Highway,199,3,1940,38,2.9,Heavy,93,25,3193,13,2,Major,59996,64,4,29,Medium,Medium,78,108,28,Medium,Low,High,Low,91,High
+V405,BharatBenz,6,Petrol,Automatic,2.2,Highway,149,10,2552,66,3.8,Medium,60,42,3395,17,-7,Major,35806,38,1,20,Medium,Poor,88,108,33,Low,High,Medium,High,55,High
+V406,Ashok Leyland,6,CNG,Manual,4.2,Highway,485,7,2409,35,1.2,Low,85,36,3696,17,-1,Major,20696,125,4,27,Good,Good,73,100,35,High,High,High,Medium,74,High
+V407,Mahindra Blazo,3,Petrol,Manual,3.3,Highway,301,6,2912,53,2.9,Low,76,46,3523,16,-1,Major,50277,124,5,27,Medium,Good,62,91,35,High,Low,High,High,50,High
+V408,BharatBenz,9,CNG,Manual,2.1,Highway,260,4,1490,70,0.6,Heavy,75,20,5071,10,2,Minor,20747,26,4,9,Poor,Poor,74,90,28,High,Medium,High,Low,61,Medium
+V409,Ashok Leyland,9,Petrol,Manual,3.4,Highway,126,4,3187,55,2.8,Heavy,95,28,3351,14,-3,Minor,53749,139,3,25,Good,Poor,80,83,35,High,Low,High,Medium,52,High
+V410,Ashok Leyland,7,CNG,Manual,3.3,Mixed,162,9,3390,40,2.7,Medium,72,40,4293,16,-13,Minor,43666,132,5,17,Good,Medium,71,88,31,Low,High,High,High,51,Medium
+V411,Mahindra Blazo,6,CNG,Manual,3.8,Urban,206,3,2952,49,0.9,Medium,79,42,4131,15,-8,Minor,59490,62,0,17,Good,Poor,99,108,35,Medium,Low,High,High,89,Medium
+V412,Tata Ultra,3,CNG,Manual,3.8,Highway,223,7,3264,36,3.6,Heavy,87,39,3604,14,-13,Major,20850,15,1,8,Good,Good,69,84,31,Low,Low,Medium,High,69,Low
+V413,Mahindra Blazo,2,Diesel,Automatic,3.0,Mixed,140,3,3004,47,0.6,Low,60,48,3193,14,4,Minor,50580,48,0,7,Good,Medium,58,82,30,High,High,High,High,84,Low
+V414,Mahindra Blazo,6,Petrol,Automatic,3.8,Mixed,197,10,3477,49,1.8,Low,73,40,2069,17,-8,Major,18237,34,3,17,Poor,Good,90,95,32,Medium,Medium,High,High,87,Medium
+V415,Ashok Leyland,5,Diesel,Automatic,4.4,Highway,269,7,1966,30,1.4,Medium,83,44,3449,9,-6,Minor,53113,45,5,3,Medium,Good,64,103,27,Medium,High,High,High,94,Low
+V416,Eicher Pro,7,Diesel,Manual,4.8,Urban,416,3,1081,69,3.0,Medium,63,19,3564,9,1,Major,40367,36,3,10,Good,Good,66,85,32,Low,High,High,Low,75,Medium
+V417,Ashok Leyland,8,Diesel,Automatic,3.0,Highway,291,4,1460,67,1.8,Heavy,82,32,5906,11,-11,Major,34366,58,4,2,Good,Good,95,107,29,High,High,High,Medium,84,Low
+V418,BharatBenz,7,CNG,Manual,2.4,Urban,157,4,2809,56,3.6,Heavy,69,19,4744,9,-6,Minor,15328,118,0,23,Poor,Medium,56,100,31,High,Medium,Low,Low,76,High
+V419,Tata Ultra,3,Petrol,Manual,2.2,Highway,399,9,2180,67,2.7,Low,93,45,4112,8,-12,Major,59426,114,4,7,Good,Poor,83,95,26,High,Medium,High,High,61,Low
+V420,Tata Ultra,9,Petrol,Automatic,4.2,Mixed,359,6,2852,53,1.5,Medium,82,21,2107,19,1,Major,22168,32,3,3,Medium,Good,100,100,27,High,Low,High,Low,69,Low
+V421,BharatBenz,5,CNG,Automatic,3.6,Mixed,118,6,3309,56,2.3,Low,78,49,3406,18,-4,Major,54209,140,4,6,Poor,Poor,74,97,27,Low,Low,High,High,52,Low
+V422,Eicher Pro,3,Petrol,Manual,4.3,Mixed,214,4,1002,37,3.7,Low,89,30,2020,20,-9,Major,48372,45,2,2,Poor,Medium,79,109,32,High,High,High,Medium,73,Low
+V423,Tata Ultra,7,Diesel,Automatic,3.6,Highway,134,5,2510,35,0.9,Low,72,45,4366,8,-6,Minor,45309,134,3,16,Poor,Medium,72,109,36,Low,Low,High,High,95,Medium
+V424,Mahindra Blazo,2,Petrol,Manual,4.3,Highway,402,4,2495,39,3.3,Low,70,22,5160,15,-5,Minor,15966,46,4,6,Poor,Good,78,98,26,Low,High,High,Low,58,Low
+V425,Ashok Leyland,8,Diesel,Manual,3.6,Mixed,284,10,3225,49,2.1,Heavy,72,23,3631,8,-12,Minor,13042,98,3,17,Good,Good,71,92,33,Low,Low,High,Low,95,Medium
+V426,Eicher Pro,10,Diesel,Manual,3.3,Mixed,289,10,3187,67,1.2,Low,93,47,5351,17,1,Major,11624,38,0,18,Poor,Medium,81,82,33,Low,Medium,Low,High,54,Medium
+V427,BharatBenz,9,Petrol,Automatic,3.1,Urban,433,3,3389,70,3.2,Medium,63,38,2858,13,-11,Major,56490,112,3,18,Medium,Good,71,91,30,Medium,Low,High,Medium,52,Medium
+V428,Eicher Pro,1,Diesel,Automatic,4.5,Highway,104,7,2854,51,2.0,Heavy,93,45,4225,14,-15,Major,54195,90,3,23,Poor,Good,89,104,30,Medium,Low,High,High,53,High
+V429,Mahindra Blazo,1,Petrol,Manual,4.2,Mixed,438,8,3028,40,2.4,Low,68,44,2405,12,3,Major,24470,149,5,19,Medium,Medium,56,97,28,High,Medium,High,High,79,High
+V430,Eicher Pro,5,Diesel,Automatic,4.8,Mixed,262,8,1276,66,3.5,Medium,67,44,5002,20,5,Major,21257,64,0,30,Medium,Poor,95,85,33,Low,High,Medium,High,62,High
+V431,BharatBenz,4,Petrol,Automatic,3.6,Mixed,115,5,3397,61,1.7,Medium,76,42,4003,17,-1,Minor,50203,47,3,28,Poor,Poor,83,103,32,Low,High,High,High,88,High
+V432,BharatBenz,7,Petrol,Manual,4.5,Mixed,310,9,2011,46,2.6,Medium,83,49,4432,12,-6,Major,21251,27,1,20,Poor,Poor,71,106,32,Medium,Low,Medium,High,76,High
+V433,Mahindra Blazo,8,Diesel,Manual,4.6,Highway,223,9,2981,40,0.6,Heavy,78,23,3778,8,3,Major,40691,80,1,19,Good,Medium,70,91,35,Medium,High,High,Low,93,High
+V434,BharatBenz,5,CNG,Manual,3.3,Mixed,262,10,1242,47,2.8,Medium,60,19,5987,8,-11,Major,57221,114,3,1,Poor,Poor,81,90,34,High,Medium,High,Low,95,Low
+V435,Mahindra Blazo,5,Diesel,Manual,3.0,Highway,147,3,2245,52,1.3,Heavy,92,49,5391,10,2,Major,43315,119,0,5,Poor,Poor,67,108,35,Medium,Low,High,High,53,Low
+V436,Mahindra Blazo,9,CNG,Manual,4.9,Mixed,250,4,2221,54,0.6,Low,74,42,4939,11,-9,Minor,48176,81,2,23,Poor,Good,57,93,29,Low,High,High,High,77,High
+V437,Eicher Pro,10,Petrol,Manual,4.0,Urban,175,6,1992,43,2.4,Low,63,20,5447,16,0,Major,8412,13,2,13,Medium,Poor,71,104,31,Medium,Low,Low,Low,73,Medium
+V438,Eicher Pro,2,Diesel,Automatic,2.1,Urban,316,6,1983,66,1.6,Heavy,77,24,4434,14,2,Major,8462,110,2,21,Poor,Poor,96,82,26,Medium,Medium,Low,Low,51,High
+V439,Mahindra Blazo,6,CNG,Manual,3.5,Urban,464,9,2190,42,3.6,Heavy,71,50,2945,13,-13,Major,53443,117,4,24,Poor,Good,68,97,35,Medium,Medium,High,High,67,High
+V440,Eicher Pro,4,Diesel,Automatic,2.7,Highway,411,3,2359,54,0.7,Low,72,40,3139,17,-7,Major,36262,11,2,8,Medium,Good,79,83,26,Medium,High,Medium,High,75,Low
+V441,Ashok Leyland,8,CNG,Automatic,4.5,Highway,227,5,2216,51,2.0,Heavy,68,48,5571,8,-1,Minor,28680,49,0,8,Good,Poor,95,106,28,Medium,Medium,Medium,High,79,Low
+V442,Eicher Pro,9,Diesel,Automatic,2.9,Mixed,493,8,1073,66,2.4,Medium,68,37,3921,12,-6,Major,52090,95,4,24,Medium,Medium,57,106,34,High,Low,High,Medium,82,High
+V443,Ashok Leyland,4,Diesel,Automatic,3.8,Urban,132,5,3126,46,3.0,Low,89,36,2426,16,-1,Major,52889,65,3,22,Good,Good,76,92,29,High,Low,High,Medium,66,High
+V444,Eicher Pro,4,Diesel,Automatic,2.3,Mixed,463,8,2359,48,2.6,Medium,84,40,4980,8,2,Minor,48939,70,2,12,Poor,Medium,81,97,31,Low,Low,High,High,51,Medium
+V445,Eicher Pro,1,Petrol,Automatic,3.7,Urban,245,5,2524,37,1.6,Heavy,62,35,4636,9,-12,Major,13684,106,5,11,Medium,Good,56,110,26,Low,Low,High,Medium,52,Medium
+V446,Tata Ultra,3,Diesel,Automatic,4.3,Highway,145,5,2477,34,1.7,Medium,64,40,3813,11,-10,Major,29081,58,4,10,Good,Poor,83,90,31,Medium,Low,High,High,61,Medium
+V447,Eicher Pro,2,CNG,Manual,2.1,Mixed,247,7,2923,39,3.1,Medium,71,50,3584,18,2,Major,25293,83,3,4,Medium,Poor,94,87,31,Low,High,High,High,51,Low
+V448,Mahindra Blazo,10,Petrol,Automatic,3.4,Highway,294,4,2792,35,3.1,Heavy,63,34,4193,12,-9,Minor,59266,57,5,12,Medium,Poor,55,90,32,Low,High,High,Medium,60,Medium
+V449,Mahindra Blazo,1,Diesel,Automatic,2.9,Mixed,415,4,1378,48,2.2,Medium,81,21,4492,16,-9,Minor,28315,48,0,24,Medium,Poor,77,108,30,Medium,High,Medium,Low,68,High
+V450,Eicher Pro,6,CNG,Automatic,4.1,Urban,133,10,1614,46,1.9,Medium,88,39,2499,20,-9,Major,56746,135,0,2,Poor,Good,86,94,33,Low,Low,High,High,92,Low
+V451,Ashok Leyland,5,Diesel,Automatic,3.6,Mixed,308,4,3288,65,1.8,Medium,73,25,4782,20,-8,Minor,58909,20,5,21,Good,Good,71,103,34,High,Low,High,Low,92,High
+V452,Tata Ultra,6,Petrol,Manual,2.5,Highway,351,4,1515,61,0.8,Low,69,33,2290,20,-4,Major,40454,48,4,1,Good,Medium,82,90,28,Medium,Low,High,Medium,58,Low
+V453,Mahindra Blazo,8,CNG,Automatic,5.0,Highway,306,10,2642,67,3.6,Medium,64,38,2740,19,-13,Minor,53571,20,1,16,Medium,Medium,68,91,33,Low,Low,High,Medium,59,Medium
+V454,Ashok Leyland,6,CNG,Manual,3.1,Urban,343,10,1894,47,1.6,Medium,85,27,5607,15,-1,Major,51643,143,1,13,Good,Poor,77,106,26,Medium,High,High,Medium,91,Medium
+V455,Ashok Leyland,2,CNG,Manual,4.4,Highway,247,7,2621,37,2.7,Low,72,44,4452,19,-1,Minor,38971,66,4,12,Poor,Good,59,82,29,High,High,High,High,65,Medium
+V456,Mahindra Blazo,4,Diesel,Manual,3.0,Highway,419,10,1921,32,1.4,Low,85,33,2523,17,-15,Major,52020,83,2,27,Poor,Poor,88,96,36,High,Medium,High,Medium,77,High
+V457,Eicher Pro,7,Diesel,Automatic,4.0,Highway,145,9,2213,32,1.9,Heavy,69,33,4093,9,4,Major,52013,118,2,29,Medium,Poor,62,93,29,Low,High,High,Medium,88,High
+V458,Ashok Leyland,8,Diesel,Automatic,2.4,Highway,216,9,2423,40,1.9,Low,60,22,4116,12,5,Minor,9610,123,5,7,Medium,Medium,59,94,32,High,High,High,Low,55,Low
+V459,BharatBenz,6,Petrol,Automatic,2.3,Highway,243,9,2347,66,2.0,Heavy,88,36,3055,18,-14,Minor,36497,134,1,7,Poor,Poor,99,87,29,Medium,High,Medium,Medium,61,Low
+V460,Eicher Pro,4,Diesel,Manual,3.1,Urban,303,7,2921,42,2.2,Heavy,66,50,5450,16,-10,Minor,40357,145,4,27,Poor,Poor,98,94,28,Medium,High,High,High,51,High
+V461,Eicher Pro,10,Petrol,Manual,3.7,Urban,315,9,1847,36,0.7,Heavy,66,48,3051,13,-15,Major,15699,54,0,11,Medium,Poor,80,86,27,Medium,High,Low,High,83,Medium
+V462,Tata Ultra,10,Petrol,Automatic,2.9,Mixed,139,5,2859,48,0.8,Heavy,89,40,3148,8,0,Major,19256,76,3,13,Medium,Poor,66,109,33,High,Low,High,High,86,Medium
+V463,Ashok Leyland,8,Diesel,Manual,3.8,Highway,484,8,1409,54,1.8,Heavy,87,21,4027,10,2,Major,41767,115,3,1,Poor,Poor,86,106,26,Medium,Low,High,Low,55,Low
+V464,Ashok Leyland,5,Petrol,Automatic,3.4,Urban,412,6,1849,44,2.1,Medium,72,50,4197,13,-8,Major,11024,135,1,6,Good,Medium,55,83,30,High,High,Low,High,86,Low
+V465,Mahindra Blazo,10,Petrol,Manual,4.1,Highway,280,6,2276,58,3.1,Heavy,83,44,2210,8,-1,Minor,55140,35,5,15,Poor,Medium,58,105,30,Medium,Medium,High,High,56,Medium
+V466,Ashok Leyland,1,CNG,Manual,2.2,Highway,352,7,2067,52,0.8,Heavy,85,46,4357,8,0,Minor,37285,56,1,1,Good,Good,85,82,28,Medium,Low,Medium,High,80,Low
+V467,Mahindra Blazo,6,CNG,Automatic,3.8,Highway,257,4,1178,38,3.5,Heavy,85,45,5679,15,-11,Minor,36073,38,4,3,Medium,Medium,66,80,27,Low,Low,High,High,86,Low
+V468,Ashok Leyland,2,CNG,Automatic,4.6,Highway,105,4,2955,62,3.3,Medium,69,24,3442,17,-2,Major,50245,82,5,15,Good,Medium,84,91,33,High,Low,High,Low,94,Medium
+V469,Eicher Pro,7,CNG,Automatic,4.0,Mixed,246,8,1115,42,3.4,Heavy,67,46,5684,8,-13,Minor,25070,43,2,21,Good,Poor,63,98,28,Medium,Low,Medium,High,59,High
+V470,Eicher Pro,3,Diesel,Manual,3.9,Urban,113,5,3379,58,0.7,Low,83,24,4815,20,2,Minor,49233,109,2,27,Good,Good,79,108,32,Medium,Medium,High,Low,94,High
+V471,Eicher Pro,5,Petrol,Manual,4.8,Highway,398,7,1553,59,2.7,Medium,93,43,2981,14,-4,Major,36716,92,3,18,Poor,Good,64,83,35,High,Medium,High,High,87,Medium
+V472,Ashok Leyland,5,CNG,Manual,3.8,Highway,121,7,3098,35,1.6,Low,81,49,3040,18,0,Major,43041,41,4,4,Good,Medium,78,84,31,High,Low,High,High,60,Low
+V473,Eicher Pro,4,Petrol,Manual,2.3,Mixed,150,4,2045,34,1.5,Medium,68,37,4307,17,-4,Major,32805,39,1,13,Medium,Poor,65,100,33,High,High,Medium,Medium,61,Medium
+V474,Mahindra Blazo,3,CNG,Manual,4.7,Mixed,316,9,3466,55,1.4,Heavy,87,23,3043,20,-13,Major,23824,108,5,19,Poor,Good,73,83,30,High,High,High,Low,75,High
+V475,Ashok Leyland,1,CNG,Automatic,3.5,Mixed,407,6,1000,58,3.7,Heavy,79,42,3754,12,0,Minor,59922,125,0,24,Poor,Good,89,103,34,Low,Low,High,High,86,High
+V476,Tata Ultra,7,CNG,Manual,2.3,Highway,384,10,2539,48,0.7,Low,91,24,4113,15,-4,Major,24725,68,4,17,Poor,Medium,89,102,29,Low,High,High,Low,55,Medium
+V477,Eicher Pro,8,Petrol,Manual,4.5,Mixed,296,8,2929,31,2.6,Low,85,28,5889,8,-6,Major,40724,64,1,2,Poor,Medium,83,106,29,Low,Medium,High,Medium,62,Low
+V478,BharatBenz,7,Petrol,Automatic,2.7,Mixed,302,5,1053,51,3.3,Medium,81,44,3631,11,-12,Major,42530,96,4,19,Poor,Good,83,89,35,Medium,Medium,High,High,74,High
+V479,Ashok Leyland,1,Diesel,Automatic,4.8,Urban,247,5,2635,44,2.1,Low,80,29,3113,19,-11,Minor,47271,118,0,24,Good,Medium,72,86,32,Low,Medium,High,Medium,82,High
+V480,Ashok Leyland,1,Diesel,Automatic,4.3,Urban,433,4,1221,70,3.0,Heavy,95,47,2744,11,-15,Minor,57631,90,1,28,Poor,Good,88,106,34,High,High,High,High,88,High
+V481,Eicher Pro,5,Diesel,Automatic,4.3,Mixed,288,8,3458,31,3.1,Medium,64,47,2035,20,-9,Minor,53350,18,2,15,Good,Good,90,98,29,Medium,Medium,High,High,95,Medium
+V482,Mahindra Blazo,8,CNG,Automatic,2.9,Mixed,229,6,2293,32,0.7,Medium,88,26,2056,12,4,Major,59440,117,4,18,Medium,Medium,98,110,30,Medium,High,High,Medium,80,Medium
+V483,Mahindra Blazo,2,Diesel,Automatic,4.3,Urban,146,3,3044,69,2.4,Medium,74,18,5671,20,-5,Major,52437,142,1,27,Medium,Good,59,85,36,Medium,Low,High,Low,64,High
+V484,Mahindra Blazo,6,Petrol,Manual,4.2,Highway,218,3,1787,36,3.5,Low,86,35,2763,17,-7,Major,33073,127,2,12,Poor,Medium,72,84,31,High,Low,Medium,Medium,55,Medium
+V485,Eicher Pro,2,Petrol,Automatic,2.4,Mixed,399,4,1330,42,3.1,Low,92,50,5172,15,-11,Major,16508,124,1,6,Good,Good,60,86,30,Medium,High,Low,High,94,Low
+V486,Tata Ultra,4,Petrol,Automatic,2.3,Highway,391,10,2175,37,1.8,Heavy,67,50,2125,13,-7,Major,58672,46,5,10,Medium,Poor,61,81,34,Medium,Low,High,High,65,Medium
+V487,Ashok Leyland,8,Diesel,Manual,3.5,Highway,348,7,1573,56,1.4,Heavy,88,35,4086,9,-2,Minor,11826,131,2,30,Good,Medium,69,91,32,Low,High,Low,Medium,93,High
+V488,Eicher Pro,5,CNG,Automatic,2.3,Highway,281,3,1088,65,1.2,Low,85,36,5176,19,4,Minor,46423,109,0,18,Medium,Good,81,88,34,High,High,High,Medium,57,Medium
+V489,BharatBenz,1,Petrol,Automatic,2.9,Highway,337,8,2363,61,3.8,Medium,87,36,4828,19,-9,Minor,41721,90,0,8,Good,Good,97,104,35,Medium,Medium,High,Medium,92,Low
+V490,Ashok Leyland,6,Diesel,Manual,2.9,Highway,185,9,3446,63,0.6,Low,70,31,4970,9,-9,Minor,59419,89,2,6,Poor,Good,66,101,35,Medium,Medium,High,Medium,93,Low
+V491,Tata Ultra,8,CNG,Manual,2.4,Highway,384,4,1280,70,3.6,Heavy,61,46,3462,18,4,Minor,45659,50,1,3,Medium,Poor,94,103,32,High,Low,High,High,62,Low
+V492,Tata Ultra,5,Diesel,Automatic,4.1,Highway,401,3,2206,55,3.8,Heavy,79,20,4298,18,-4,Major,23045,125,3,16,Good,Good,90,103,30,Medium,Low,High,Low,88,Medium
+V493,Ashok Leyland,5,Petrol,Manual,4.7,Highway,107,7,1738,56,2.7,Heavy,77,37,5659,10,3,Major,47414,37,4,14,Good,Good,76,95,35,High,Medium,High,Medium,85,Medium
+V494,Mahindra Blazo,7,CNG,Manual,4.1,Urban,426,7,3029,55,3.1,Low,88,41,2486,19,3,Minor,31874,39,1,6,Medium,Medium,98,96,27,Low,Medium,Medium,High,71,Low
+V495,Tata Ultra,6,Diesel,Automatic,2.8,Urban,112,5,2526,30,1.8,Low,63,19,5231,9,5,Minor,38129,76,4,9,Poor,Medium,62,90,28,High,High,High,Low,89,Medium
+V496,Ashok Leyland,4,CNG,Automatic,3.4,Mixed,353,7,2603,36,3.0,Medium,71,19,5993,17,-3,Minor,53542,19,4,16,Good,Poor,90,94,36,Low,Medium,High,Low,61,Medium
+V497,Ashok Leyland,8,Diesel,Automatic,3.0,Highway,456,10,1387,37,2.3,Low,60,23,3761,11,0,Minor,27484,21,0,10,Poor,Good,86,82,26,High,High,Medium,Low,93,Medium
+V498,Tata Ultra,9,Diesel,Manual,4.8,Highway,211,8,2475,56,1.1,Medium,88,34,5656,20,-15,Minor,44360,128,4,21,Poor,Medium,87,85,27,High,Medium,High,Medium,79,High
+V499,Eicher Pro,7,Petrol,Automatic,3.0,Highway,381,7,1246,50,3.3,Low,78,25,4284,12,3,Minor,52030,89,2,20,Poor,Good,84,82,31,Low,High,High,Low,60,High
+V500,Eicher Pro,6,CNG,Automatic,3.1,Mixed,189,3,1274,33,3.1,Heavy,92,32,5222,10,-7,Major,15440,55,1,16,Medium,Medium,77,108,27,High,Medium,Low,Medium,53,Medium
+V501,Ashok Leyland,8,CNG,Automatic,4.9,Highway,491,4,1134,43,2.4,Heavy,66,27,2210,8,4,Major,46090,67,3,29,Good,Poor,55,99,35,Low,High,High,Medium,60,High
+V502,Tata Ultra,5,Diesel,Manual,4.5,Highway,441,9,2806,43,2.5,Low,60,39,5280,10,-4,Major,37698,66,5,9,Good,Medium,59,88,34,Low,Medium,High,High,87,Medium
+V503,Eicher Pro,7,Petrol,Manual,2.8,Urban,331,3,1372,68,3.0,Heavy,83,33,2395,9,-4,Minor,8936,142,1,7,Good,Good,68,83,26,Low,Medium,Low,Medium,60,Low
+V504,BharatBenz,2,Diesel,Manual,2.1,Mixed,184,6,3141,54,2.9,Heavy,79,37,2606,8,0,Major,26431,76,3,3,Medium,Medium,66,83,33,High,Medium,High,Medium,61,Low
+V505,Ashok Leyland,8,CNG,Automatic,4.8,Mixed,438,7,1693,70,1.2,Heavy,73,29,3049,16,-6,Major,15216,43,3,13,Good,Good,74,95,33,Medium,Medium,High,Medium,58,Medium
+V506,Mahindra Blazo,9,CNG,Manual,4.7,Highway,176,5,1118,69,2.9,Low,65,24,2392,20,-7,Minor,33715,97,1,7,Good,Medium,86,89,36,Low,Low,Medium,Low,72,Low
+V507,Ashok Leyland,3,Petrol,Automatic,2.2,Urban,256,8,2083,54,2.8,Heavy,75,43,4699,13,3,Minor,25438,130,4,9,Medium,Medium,82,108,31,Low,Low,High,High,63,Medium
+V508,Eicher Pro,6,CNG,Automatic,3.0,Highway,276,3,3224,52,0.9,Medium,73,19,3596,19,0,Minor,39741,52,5,23,Good,Poor,91,109,32,Low,Medium,High,Low,82,High
+V509,BharatBenz,3,Petrol,Manual,3.5,Highway,106,4,2573,54,1.4,Heavy,81,39,4456,9,-9,Minor,27574,105,4,13,Poor,Medium,68,89,30,Low,Medium,High,High,52,Medium
+V510,Ashok Leyland,4,Petrol,Manual,2.5,Mixed,441,6,2836,44,3.0,Low,63,40,2018,12,1,Minor,36958,65,5,5,Good,Good,57,91,29,Medium,Medium,High,High,57,Low
+V511,Ashok Leyland,10,Diesel,Automatic,2.5,Urban,427,9,1991,40,1.2,Low,72,33,3380,8,2,Minor,55027,105,0,30,Medium,Poor,92,91,33,High,Low,High,Medium,95,High
+V512,Mahindra Blazo,4,Diesel,Automatic,2.9,Mixed,166,3,1779,60,3.8,Heavy,85,31,3736,14,-5,Minor,24556,23,5,19,Good,Medium,55,87,30,High,Medium,High,Medium,56,High
+V513,BharatBenz,8,Petrol,Manual,4.9,Urban,111,10,2676,59,0.6,Medium,68,38,4123,16,-9,Minor,45250,112,1,15,Good,Medium,56,82,28,High,Low,High,Medium,75,Medium
+V514,BharatBenz,5,CNG,Automatic,3.2,Urban,147,7,1035,33,2.2,Medium,81,43,2311,16,1,Minor,39983,11,3,18,Poor,Poor,75,95,35,Medium,Medium,High,High,60,Medium
+V515,Mahindra Blazo,10,CNG,Manual,4.1,Mixed,342,4,1754,61,2.2,Medium,60,26,3483,17,-7,Major,24423,13,2,27,Medium,Good,94,94,32,Medium,High,Medium,Medium,72,High
+V516,Ashok Leyland,9,CNG,Automatic,3.9,Highway,160,4,2591,66,2.5,Low,66,24,5663,20,-4,Minor,30116,22,3,14,Medium,Medium,94,104,35,High,Medium,High,Low,72,Medium
+V517,Eicher Pro,3,Petrol,Manual,3.9,Mixed,191,9,1840,52,3.8,Low,76,36,4604,17,-15,Major,20168,148,1,24,Good,Good,97,92,29,Low,High,Medium,Medium,58,High
+V518,BharatBenz,7,Petrol,Automatic,4.0,Urban,404,5,3265,58,0.9,Heavy,68,44,3624,13,0,Minor,34409,15,3,19,Medium,Medium,65,110,28,Low,Low,High,High,87,High
+V519,BharatBenz,7,Diesel,Manual,3.3,Urban,297,9,2081,54,2.1,Low,61,48,2700,11,1,Minor,21248,109,1,15,Medium,Good,70,102,27,High,Medium,Medium,High,67,Medium
+V520,Tata Ultra,10,Diesel,Manual,2.7,Highway,313,9,2409,57,1.6,Medium,77,29,2998,8,3,Major,50749,21,2,5,Good,Good,90,80,27,Medium,Medium,High,Medium,92,Low
+V521,Eicher Pro,2,Petrol,Manual,2.4,Mixed,117,9,2090,62,2.8,Heavy,86,24,4387,13,0,Major,39803,82,3,11,Good,Medium,75,99,33,Medium,High,High,Low,95,Medium
+V522,BharatBenz,1,Diesel,Automatic,4.9,Mixed,142,8,1946,63,1.7,Heavy,92,25,2452,16,-3,Major,39880,33,0,19,Poor,Poor,89,107,30,Medium,Medium,Medium,Low,79,High
+V523,Eicher Pro,6,Petrol,Manual,4.7,Mixed,486,4,2744,30,3.0,Medium,92,39,5781,11,-7,Minor,50743,131,2,16,Poor,Poor,55,99,29,Medium,Medium,High,High,80,Medium
+V524,Ashok Leyland,1,Diesel,Manual,4.8,Highway,490,4,1861,64,1.2,Low,65,42,3085,10,-7,Major,13587,64,3,12,Medium,Good,85,85,28,High,High,High,High,73,Medium
+V525,Tata Ultra,3,Diesel,Automatic,3.5,Urban,455,10,3247,67,2.3,Medium,82,37,2861,12,2,Major,31638,86,0,15,Medium,Good,100,93,26,High,Medium,Medium,Medium,81,Medium
+V526,Tata Ultra,5,Diesel,Automatic,3.9,Mixed,261,3,1434,57,1.9,Medium,73,45,5992,18,-14,Minor,22112,37,0,28,Medium,Medium,91,110,33,High,High,Medium,High,84,High
+V527,Tata Ultra,1,Diesel,Manual,2.5,Urban,257,8,1308,60,2.9,Low,95,40,2956,16,-3,Major,56361,58,2,28,Good,Poor,67,97,26,High,High,High,High,91,High
+V528,Tata Ultra,5,CNG,Manual,3.4,Highway,146,5,1693,32,3.7,Low,76,48,2200,12,2,Minor,23594,40,1,18,Good,Medium,61,87,27,Low,Medium,Medium,High,94,Medium
+V529,BharatBenz,3,CNG,Automatic,3.1,Highway,241,4,3482,61,3.7,Low,82,37,4036,16,5,Minor,38149,139,0,19,Poor,Good,69,109,36,Medium,Low,Medium,Medium,72,High
+V530,Mahindra Blazo,9,Petrol,Manual,2.3,Highway,393,9,2076,32,0.7,Heavy,69,45,4918,9,2,Major,44665,65,3,11,Medium,Good,78,99,36,Medium,High,High,High,67,Medium
+V531,BharatBenz,2,CNG,Manual,4.0,Urban,388,5,1072,66,2.0,Low,94,48,5816,10,-2,Major,29961,133,2,4,Poor,Poor,62,98,34,Low,High,Medium,High,79,Low
+V532,BharatBenz,3,Diesel,Manual,2.2,Urban,377,4,3297,42,2.0,Medium,83,41,4135,10,-2,Minor,58447,25,4,4,Medium,Medium,65,107,29,Medium,High,High,High,90,Low
+V533,BharatBenz,3,Petrol,Automatic,3.6,Urban,393,7,1493,60,0.5,Low,72,21,5276,17,-8,Major,46255,140,2,7,Medium,Medium,86,100,28,High,Low,High,Low,80,Low
+V534,BharatBenz,7,Petrol,Automatic,3.0,Urban,380,10,3006,33,2.1,Heavy,75,34,2538,11,2,Minor,15166,53,1,29,Good,Poor,75,99,33,Medium,Medium,Low,Medium,59,High
+V535,BharatBenz,3,Diesel,Automatic,3.3,Mixed,288,7,2659,42,3.1,Heavy,73,41,2464,11,-2,Minor,43673,15,2,12,Poor,Good,88,99,36,High,Medium,High,High,85,Medium
+V536,Ashok Leyland,7,Diesel,Automatic,4.9,Urban,330,5,1054,59,2.4,Medium,89,21,4201,9,0,Minor,25114,118,5,14,Good,Poor,63,106,36,Low,Low,High,Low,55,Medium
+V537,Eicher Pro,10,Diesel,Automatic,3.8,Mixed,451,4,3446,55,1.6,Medium,83,26,3837,17,0,Minor,35308,127,4,19,Medium,Poor,87,82,29,Low,Medium,High,Medium,93,High
+V538,Eicher Pro,3,Petrol,Automatic,3.0,Mixed,456,6,2996,42,2.8,Medium,73,19,3791,10,4,Major,31801,49,4,12,Good,Poor,82,104,27,Medium,High,High,Low,57,Medium
+V539,Ashok Leyland,1,Petrol,Automatic,3.4,Highway,404,5,1032,34,3.3,Heavy,63,49,4856,20,-11,Major,16074,22,1,2,Poor,Medium,99,108,28,High,Medium,Low,High,90,Low
+V540,Tata Ultra,2,Diesel,Manual,2.2,Highway,459,9,1681,58,2.4,Medium,61,32,2156,20,1,Major,39794,120,4,22,Medium,Good,88,106,27,Medium,High,High,Medium,54,High
+V541,Eicher Pro,5,Petrol,Manual,2.6,Urban,287,6,2830,61,3.3,Low,73,30,3929,10,-10,Minor,50264,98,5,3,Good,Poor,72,91,27,Low,Low,High,Medium,85,Low
+V542,Ashok Leyland,4,CNG,Automatic,3.8,Mixed,492,7,2629,37,1.8,Heavy,60,50,4752,20,1,Major,20020,80,3,18,Medium,Good,69,91,34,Low,High,High,High,90,Medium
+V543,BharatBenz,7,CNG,Manual,2.8,Mixed,153,9,3028,36,2.1,Heavy,89,29,5368,16,-4,Major,47255,51,3,3,Good,Good,81,87,28,High,Low,High,Medium,90,Low
+V544,Mahindra Blazo,10,Diesel,Automatic,3.7,Mixed,197,3,3192,43,3.8,Low,90,41,5983,13,0,Minor,57733,31,5,15,Good,Medium,71,104,29,High,High,High,High,78,Medium
+V545,Tata Ultra,6,Petrol,Automatic,4.8,Urban,328,3,3426,43,0.7,Low,90,26,2728,16,-15,Major,51613,57,5,19,Good,Good,100,102,27,Low,High,High,Medium,91,High
+V546,Tata Ultra,2,Diesel,Manual,2.1,Mixed,268,5,1364,33,3.0,Heavy,72,35,3623,18,-6,Major,48342,59,4,10,Good,Poor,87,93,26,Low,Low,High,Medium,77,Medium
+V547,BharatBenz,10,Petrol,Automatic,3.7,Highway,155,9,2526,34,3.3,Heavy,88,32,5415,12,-10,Minor,48708,32,3,27,Medium,Good,62,91,34,Low,Low,High,Medium,88,High
+V548,Tata Ultra,5,Diesel,Automatic,4.1,Mixed,443,8,1495,49,3.1,Low,78,33,4847,13,-4,Minor,13874,33,0,10,Poor,Medium,59,109,36,Low,Low,Low,Medium,62,Medium
+V549,BharatBenz,4,Petrol,Automatic,3.6,Highway,437,8,1785,58,1.6,Medium,68,40,4359,20,-10,Minor,52081,104,3,22,Medium,Poor,92,98,35,High,High,High,High,92,High
+V550,Ashok Leyland,6,Diesel,Manual,2.2,Urban,259,7,2259,70,2.9,Heavy,71,39,4963,14,-9,Major,22364,83,4,16,Poor,Medium,81,98,29,High,Medium,High,High,62,Medium
+V551,Eicher Pro,10,Diesel,Manual,4.9,Mixed,281,8,2284,48,3.5,Low,93,26,2536,18,-6,Minor,54036,23,0,21,Medium,Good,65,94,30,Low,Low,High,Medium,89,High
+V552,Ashok Leyland,4,Petrol,Automatic,3.2,Highway,320,9,2822,39,2.4,Low,66,39,4297,20,-13,Major,18877,49,5,1,Poor,Poor,96,83,28,Medium,Low,High,High,58,Low
+V553,Mahindra Blazo,7,Diesel,Manual,4.6,Urban,263,10,1719,62,1.2,Low,63,20,3492,9,-15,Minor,52714,130,3,4,Poor,Poor,80,104,28,Medium,High,High,Low,81,Low
+V554,Ashok Leyland,2,CNG,Automatic,2.4,Mixed,117,4,1036,32,0.8,Low,94,25,2505,8,-2,Major,44160,67,1,25,Good,Medium,68,95,31,Medium,Medium,High,Low,62,High
+V555,Tata Ultra,4,Petrol,Automatic,3.7,Highway,432,7,1593,67,3.5,Low,74,47,4974,16,5,Minor,21101,113,3,11,Good,Good,80,101,30,Low,Low,High,High,75,Medium
+V556,Ashok Leyland,10,Diesel,Automatic,2.6,Highway,472,9,3001,65,1.0,Low,67,46,2608,13,-12,Minor,48119,48,1,19,Good,Good,90,98,34,Medium,High,High,High,68,High
+V557,Mahindra Blazo,10,CNG,Manual,4.9,Mixed,286,8,3416,58,2.7,Low,76,36,5617,13,2,Minor,8459,124,1,28,Medium,Good,72,93,33,Medium,Medium,Low,Medium,84,High
+V558,Tata Ultra,7,CNG,Manual,4.9,Urban,343,6,2393,70,1.3,Medium,75,50,3270,9,-8,Minor,11115,75,0,1,Good,Medium,79,98,33,Medium,Low,Low,High,95,Low
+V559,Ashok Leyland,7,Petrol,Manual,3.4,Mixed,482,5,2995,68,3.9,Low,67,44,2113,20,1,Major,10540,38,2,22,Poor,Medium,86,93,28,Low,High,Low,High,73,High
+V560,Eicher Pro,4,Diesel,Automatic,3.0,Highway,261,6,3454,62,2.7,Heavy,64,46,4234,14,-10,Major,31396,135,1,22,Medium,Good,83,95,30,Low,Medium,Medium,High,68,High
+V561,BharatBenz,1,CNG,Manual,2.3,Urban,349,3,1586,35,2.7,Heavy,69,49,5919,14,-4,Major,58993,68,2,17,Poor,Good,68,95,27,High,High,High,High,86,Medium
+V562,Tata Ultra,6,Petrol,Manual,4.5,Urban,431,8,2524,48,2.4,Low,70,25,5686,9,-1,Major,35610,16,1,27,Good,Poor,81,101,32,Medium,High,Medium,Low,62,High
+V563,Ashok Leyland,6,Petrol,Manual,2.2,Highway,124,10,2536,68,2.0,Low,61,32,3057,15,-4,Minor,11230,27,4,11,Medium,Poor,90,93,35,High,Medium,High,Medium,63,Medium
+V564,Mahindra Blazo,7,CNG,Manual,2.9,Mixed,153,4,3155,38,3.9,Heavy,78,39,3437,20,-15,Major,57348,99,5,22,Poor,Good,91,91,26,High,Low,High,High,58,High
+V565,Mahindra Blazo,7,Petrol,Automatic,3.1,Highway,147,4,1004,53,0.7,Low,69,35,4068,11,-11,Minor,46839,90,0,14,Poor,Poor,63,96,28,Medium,High,High,Medium,66,Medium
+V566,Ashok Leyland,3,Petrol,Automatic,2.4,Highway,443,7,2054,62,2.1,Heavy,80,48,5004,8,-10,Minor,52296,97,5,10,Good,Good,82,82,35,High,Medium,High,High,51,Medium
+V567,Eicher Pro,1,Petrol,Automatic,3.4,Highway,114,7,2660,54,2.3,Low,90,37,4246,12,-4,Minor,56572,139,1,15,Poor,Medium,88,101,26,High,Medium,High,Medium,50,Medium
+V568,Ashok Leyland,7,Diesel,Automatic,4.6,Urban,210,3,1973,52,3.7,Low,73,41,2279,11,2,Major,56696,29,0,28,Medium,Poor,75,101,26,Low,Low,High,High,85,High
+V569,Tata Ultra,2,CNG,Manual,2.3,Mixed,249,3,2638,39,3.0,Heavy,60,25,3080,19,-6,Major,15177,35,3,13,Poor,Good,78,109,35,Low,Low,High,Low,68,Medium
+V570,BharatBenz,2,CNG,Automatic,3.6,Mixed,347,5,1457,58,2.1,Medium,91,44,5564,12,-4,Minor,29904,21,5,25,Medium,Poor,76,88,30,High,Medium,High,High,93,High
+V571,BharatBenz,9,Petrol,Manual,2.2,Urban,116,9,2587,43,3.7,Heavy,64,27,3686,15,0,Minor,36983,120,3,11,Poor,Poor,66,102,27,High,High,High,Medium,92,Medium
+V572,Mahindra Blazo,7,Diesel,Automatic,3.1,Highway,121,8,1871,60,2.9,Medium,90,18,4285,15,-4,Major,43486,29,3,10,Poor,Poor,59,105,30,Medium,Medium,High,Low,57,Medium
+V573,Eicher Pro,8,Petrol,Manual,4.4,Highway,283,5,3285,57,3.7,Heavy,69,24,3404,13,-2,Minor,33480,58,4,1,Good,Medium,97,109,30,Medium,Low,High,Low,74,Low
+V574,Ashok Leyland,8,CNG,Manual,2.9,Highway,451,7,2732,32,2.4,Medium,81,43,4242,18,-14,Minor,29811,55,5,20,Poor,Poor,79,102,36,Low,High,High,High,90,High
+V575,Mahindra Blazo,5,Diesel,Automatic,3.6,Highway,337,7,1962,45,2.1,Medium,83,35,2804,8,-3,Minor,35913,102,0,14,Poor,Poor,89,101,36,High,High,Medium,Medium,55,Medium
+V576,Ashok Leyland,5,CNG,Manual,4.1,Urban,347,6,1479,36,0.7,Medium,83,33,4275,15,1,Minor,15480,149,5,21,Medium,Medium,89,91,28,High,Medium,High,Medium,84,High
+V577,Eicher Pro,8,Petrol,Manual,2.2,Highway,150,10,1332,58,4.0,Heavy,93,30,3464,20,-6,Major,59339,108,3,8,Good,Poor,65,106,27,High,Medium,High,Medium,53,Low
+V578,Tata Ultra,8,Diesel,Automatic,3.1,Urban,425,4,3047,55,1.7,Heavy,64,37,4286,12,-4,Major,51623,102,3,1,Good,Medium,98,96,27,Low,High,High,Medium,72,Low
+V579,Tata Ultra,3,Diesel,Automatic,4.5,Highway,300,5,2987,36,2.8,Medium,92,29,4894,17,-9,Minor,47319,28,3,4,Medium,Poor,67,84,26,Medium,High,High,Medium,69,Low
+V580,Ashok Leyland,2,CNG,Automatic,2.8,Highway,458,10,1181,45,2.9,Medium,86,39,2819,10,-6,Minor,26868,88,2,2,Poor,Poor,71,80,26,Low,High,Medium,High,54,Low
+V581,BharatBenz,5,Petrol,Manual,2.1,Highway,304,7,1351,62,3.7,Medium,77,19,3412,9,0,Major,53933,137,0,10,Poor,Medium,82,93,26,Medium,High,High,Low,91,Medium
+V582,Mahindra Blazo,10,Petrol,Manual,2.2,Mixed,478,6,1607,62,3.3,Low,95,42,3096,13,-12,Major,33389,12,1,1,Poor,Medium,69,88,32,Medium,High,Medium,High,62,Low
+V583,Ashok Leyland,4,CNG,Automatic,2.7,Mixed,320,5,3282,64,3.3,Medium,74,50,4286,15,-11,Major,43152,106,0,4,Good,Good,96,103,31,High,Low,High,High,55,Low
+V584,BharatBenz,8,CNG,Manual,4.7,Mixed,270,4,2118,35,3.0,Low,93,28,4367,12,-7,Major,44350,56,5,14,Poor,Medium,81,99,28,Low,Medium,High,Medium,75,Medium
+V585,BharatBenz,10,Diesel,Manual,2.8,Urban,174,5,3364,64,3.5,Heavy,65,32,4149,9,-6,Minor,16561,28,3,17,Poor,Poor,61,99,36,Low,Low,High,Medium,60,Medium
+V586,BharatBenz,1,Petrol,Manual,3.5,Mixed,202,3,2690,65,0.9,Low,64,36,5888,16,3,Minor,22957,18,3,24,Good,Medium,84,106,36,Medium,Medium,High,Medium,84,High
+V587,BharatBenz,5,CNG,Automatic,2.8,Urban,330,6,1962,35,2.3,Low,70,31,3457,13,-10,Major,57959,108,3,14,Medium,Good,94,91,33,High,Low,High,Medium,88,Medium
+V588,Ashok Leyland,8,CNG,Manual,3.1,Urban,228,9,2008,56,2.6,Medium,75,47,2327,15,-9,Major,53582,16,0,12,Good,Good,62,84,27,Low,Low,High,High,66,Medium
+V589,BharatBenz,9,Petrol,Automatic,3.8,Highway,178,4,1934,38,2.4,Heavy,65,30,3993,8,1,Minor,49940,101,3,2,Medium,Poor,73,88,32,Medium,Low,High,Medium,80,Low
+V590,Tata Ultra,9,Petrol,Manual,4.5,Urban,162,9,1677,33,3.2,Medium,76,42,2027,9,-15,Major,20685,23,1,5,Poor,Medium,57,99,26,Medium,Medium,Medium,High,78,Low
+V591,BharatBenz,9,CNG,Automatic,4.0,Mixed,260,9,3361,59,2.4,Low,95,31,3007,20,5,Minor,37212,43,5,9,Poor,Medium,58,109,28,Low,Medium,High,Medium,72,Medium
+V592,BharatBenz,7,CNG,Manual,2.9,Mixed,404,10,2643,54,1.8,Medium,60,37,2633,20,-9,Major,50840,103,4,19,Medium,Good,56,103,34,High,Low,High,Medium,52,High
+V593,Eicher Pro,2,Diesel,Automatic,4.5,Mixed,272,8,1301,50,3.2,Heavy,61,33,4527,20,4,Minor,53073,76,0,3,Poor,Good,90,89,34,High,Medium,High,Medium,69,Low
+V594,Eicher Pro,8,Diesel,Manual,4.4,Highway,359,7,3161,52,0.6,Medium,72,27,2974,10,-13,Minor,43280,114,5,11,Medium,Good,75,89,30,Low,Medium,High,Medium,74,Medium
+V595,Ashok Leyland,9,Diesel,Automatic,2.2,Highway,378,3,2040,58,1.8,Low,73,45,2021,12,-6,Minor,19933,145,4,23,Good,Poor,63,85,30,Low,High,High,High,69,High
+V596,Mahindra Blazo,3,Diesel,Automatic,2.3,Highway,361,8,2689,59,2.2,Medium,60,26,5031,16,-4,Major,54390,17,5,14,Poor,Good,69,85,31,High,High,High,Medium,69,Medium
+V597,Tata Ultra,10,Petrol,Manual,3.9,Mixed,272,7,2179,39,0.9,Heavy,83,46,4982,14,-2,Major,9768,146,2,24,Poor,Poor,94,105,26,High,Low,Low,High,62,High
+V598,Ashok Leyland,3,Petrol,Manual,2.1,Highway,356,4,3185,68,1.2,Low,69,38,3839,8,-11,Major,50026,17,2,23,Poor,Poor,86,97,34,Medium,Low,High,Medium,93,High
+V599,Mahindra Blazo,1,CNG,Automatic,4.8,Mixed,393,5,1702,58,1.3,Low,73,39,3943,18,-11,Minor,51863,96,1,28,Good,Good,98,96,27,High,Medium,High,High,72,High
+V600,BharatBenz,7,Diesel,Manual,2.7,Highway,247,5,1059,35,2.5,Low,62,47,3984,16,-15,Minor,28245,77,5,26,Good,Medium,83,85,28,High,Medium,High,High,70,High
+V601,BharatBenz,10,Petrol,Manual,4.2,Highway,183,9,1286,34,3.6,Low,66,31,2365,15,0,Major,20591,98,5,25,Poor,Poor,83,95,29,Medium,Low,High,Medium,53,High
+V602,Eicher Pro,8,Petrol,Automatic,3.7,Highway,392,5,3358,35,1.1,Low,73,20,3750,15,-12,Minor,36050,43,0,1,Medium,Poor,77,89,32,High,Medium,Medium,Low,75,Low
+V603,Eicher Pro,7,CNG,Manual,3.1,Highway,152,9,1004,54,1.8,Medium,82,28,2777,17,-10,Major,45188,91,0,6,Good,Medium,71,94,28,High,Medium,High,Medium,57,Low
+V604,Mahindra Blazo,7,Diesel,Manual,4.7,Mixed,293,7,2197,64,0.6,Medium,69,26,4071,19,-5,Minor,11622,81,0,11,Poor,Poor,61,103,27,Medium,Low,Low,Medium,84,Medium
+V605,Mahindra Blazo,3,Diesel,Manual,4.4,Highway,476,6,1139,48,3.3,Medium,62,31,4821,17,-7,Minor,27669,65,0,5,Poor,Medium,95,94,36,Medium,Medium,Medium,Medium,63,Low
+V606,Ashok Leyland,5,CNG,Automatic,2.4,Urban,480,8,2294,67,3.7,Low,79,44,4967,12,3,Minor,36907,123,4,11,Poor,Good,74,101,30,High,Low,High,High,64,Medium
+V607,Eicher Pro,7,CNG,Automatic,4.0,Urban,349,8,3342,35,3.3,Heavy,69,50,4253,12,-13,Major,27847,72,4,25,Good,Medium,86,104,26,Low,High,High,High,51,High
+V608,Ashok Leyland,5,CNG,Automatic,3.5,Mixed,350,4,1847,69,1.5,Heavy,78,33,5656,20,1,Minor,48140,142,5,12,Poor,Poor,88,96,26,Medium,Low,High,Medium,84,Medium
+V609,BharatBenz,8,CNG,Manual,5.0,Urban,110,5,1944,59,3.3,Heavy,79,39,5592,19,-13,Major,55050,57,0,13,Medium,Good,87,85,31,Medium,Medium,High,High,53,Medium
+V610,Tata Ultra,4,Diesel,Automatic,4.3,Mixed,464,8,1603,60,3.8,Low,74,22,5776,9,-12,Major,25422,126,1,13,Medium,Medium,66,102,32,Medium,Medium,Medium,Low,71,Medium
+V611,Mahindra Blazo,5,CNG,Automatic,4.3,Urban,215,9,3241,65,1.4,Low,88,43,2922,15,-1,Minor,12107,140,3,4,Poor,Medium,75,110,31,Medium,High,High,High,88,Low
+V612,BharatBenz,8,Diesel,Automatic,3.5,Mixed,173,8,2757,66,1.4,Medium,83,42,5120,11,-13,Major,35798,71,0,25,Medium,Good,91,89,35,Low,Low,Medium,High,63,High
+V613,Mahindra Blazo,10,CNG,Manual,4.4,Highway,369,9,2860,60,3.0,Low,70,44,4575,12,-10,Minor,16583,36,5,15,Good,Good,94,83,27,High,Low,High,High,56,Medium
+V614,BharatBenz,5,Petrol,Manual,4.6,Highway,315,10,1220,49,0.6,Low,70,47,3463,16,4,Major,9274,100,4,20,Good,Poor,87,88,26,Low,Medium,High,High,66,High
+V615,Tata Ultra,6,Petrol,Automatic,4.5,Urban,425,10,1652,40,2.5,Low,68,24,3680,20,-8,Minor,36727,103,0,25,Good,Medium,99,84,31,Medium,High,Medium,Low,63,High
+V616,Ashok Leyland,10,Petrol,Manual,4.6,Urban,409,7,3083,52,3.0,Low,86,20,5246,15,-1,Major,45576,117,5,26,Medium,Poor,96,88,36,Medium,Medium,High,Low,61,High
+V617,Ashok Leyland,4,CNG,Manual,3.7,Mixed,430,8,1990,38,3.1,Low,83,35,2150,11,2,Major,15011,76,3,9,Medium,Good,97,93,35,Low,Low,High,Medium,89,Medium
+V618,Tata Ultra,2,Petrol,Automatic,2.7,Urban,495,8,3346,45,1.0,Medium,93,37,4668,9,-7,Minor,19729,32,5,9,Medium,Good,58,93,33,Low,Medium,High,Medium,56,Medium
+V619,Tata Ultra,2,Petrol,Automatic,3.8,Mixed,198,6,1132,47,2.2,Medium,69,50,5296,19,-3,Major,28983,89,5,25,Good,Good,91,105,32,High,High,High,High,80,High
+V620,Eicher Pro,7,CNG,Manual,3.8,Urban,268,7,1569,42,1.1,Low,89,35,2626,20,-4,Major,49169,27,2,16,Poor,Poor,94,84,26,Medium,High,High,Medium,68,Medium
+V621,BharatBenz,10,Diesel,Manual,4.9,Urban,108,7,2511,36,2.9,Heavy,80,35,3148,16,-15,Major,29168,74,5,18,Good,Good,58,106,32,High,High,High,Medium,75,Medium
+V622,Tata Ultra,6,Petrol,Automatic,3.5,Urban,416,3,2601,69,1.7,Medium,80,38,5636,19,-14,Major,24368,13,1,14,Good,Medium,60,95,33,High,Low,Medium,Medium,90,Medium
+V623,Mahindra Blazo,8,CNG,Manual,4.7,Highway,350,5,3281,67,1.3,Heavy,68,20,5441,20,1,Major,36890,30,2,22,Medium,Medium,91,84,27,High,High,Medium,Low,68,High
+V624,Ashok Leyland,9,Diesel,Automatic,4.9,Highway,383,7,2756,62,3.9,Medium,87,40,4429,12,-3,Minor,8353,117,0,29,Good,Poor,66,88,31,Medium,Medium,Low,High,71,High
+V625,Tata Ultra,2,CNG,Manual,3.6,Mixed,306,7,2424,54,3.8,Medium,82,49,3628,8,-14,Major,56609,45,5,4,Medium,Good,78,103,36,Medium,Low,High,High,87,Low
+V626,Ashok Leyland,8,CNG,Automatic,4.5,Mixed,384,4,2551,60,2.1,Medium,63,22,5944,11,-4,Major,30493,115,2,16,Good,Poor,69,107,26,High,High,Medium,Low,70,Medium
+V627,Eicher Pro,1,Petrol,Automatic,2.4,Mixed,301,8,1319,63,1.8,Low,90,23,3663,9,-6,Major,22207,146,5,14,Good,Good,83,82,36,Medium,High,High,Low,92,Medium
+V628,BharatBenz,3,Diesel,Automatic,2.3,Urban,289,7,1465,54,1.6,Heavy,90,32,5558,10,-4,Major,50825,146,0,2,Poor,Medium,61,97,28,Medium,Low,High,Medium,95,Low
+V629,BharatBenz,3,Petrol,Manual,2.7,Highway,338,9,2284,52,2.9,Low,78,44,5882,9,-9,Major,40826,144,3,16,Medium,Poor,61,85,27,Low,High,High,High,56,Medium
+V630,Mahindra Blazo,9,Diesel,Automatic,4.1,Urban,134,6,3243,61,1.2,Heavy,63,30,4406,19,-1,Major,56737,128,5,10,Medium,Medium,79,94,33,High,Low,High,Medium,55,Medium
+V631,Mahindra Blazo,6,Petrol,Automatic,2.3,Urban,296,9,2247,36,2.3,Low,75,27,3481,15,4,Minor,55191,112,5,1,Medium,Good,86,96,35,Medium,Medium,High,Medium,83,Low
+V632,Ashok Leyland,10,Petrol,Manual,4.1,Mixed,395,4,2122,35,3.5,Low,63,49,4503,10,1,Major,55028,76,1,12,Poor,Good,90,83,33,Low,Medium,High,High,66,Medium
+V633,Mahindra Blazo,5,Petrol,Automatic,3.9,Highway,269,3,2272,42,0.7,Low,60,30,2301,15,2,Minor,58766,122,0,14,Medium,Good,98,105,34,Medium,Low,High,Medium,85,Medium
+V634,Mahindra Blazo,6,CNG,Automatic,4.8,Urban,213,4,2512,47,2.5,Low,95,18,4557,16,-9,Minor,54121,26,0,3,Medium,Poor,85,95,30,Low,Medium,High,Low,53,Low
+V635,Tata Ultra,5,Diesel,Automatic,2.8,Mixed,383,3,1125,60,1.2,Low,65,35,5061,18,-12,Major,49852,110,0,21,Good,Medium,74,110,26,High,High,High,Medium,91,High
+V636,Tata Ultra,1,Petrol,Manual,2.9,Highway,431,7,3416,47,1.1,Medium,78,36,5720,17,-14,Minor,50941,26,2,13,Medium,Good,64,80,34,Medium,Medium,High,Medium,85,Medium
+V637,Ashok Leyland,8,CNG,Automatic,2.3,Mixed,300,7,2082,65,2.3,Low,66,48,3722,15,4,Major,31564,70,3,28,Good,Poor,93,94,36,Low,High,High,High,80,High
+V638,Eicher Pro,5,CNG,Automatic,2.4,Urban,181,5,2979,34,4.0,Heavy,81,30,2988,18,-15,Minor,39590,46,3,15,Medium,Poor,64,98,31,High,High,High,Medium,50,Medium
+V639,Ashok Leyland,2,CNG,Manual,3.2,Urban,103,6,1493,51,1.2,Medium,89,39,3776,9,-2,Minor,55850,14,4,13,Good,Poor,76,105,34,Medium,Low,High,High,95,Medium
+V640,BharatBenz,7,Diesel,Manual,2.7,Urban,224,8,2162,45,3.4,Low,89,45,3938,13,3,Major,33781,122,1,21,Poor,Medium,79,103,33,High,Medium,Medium,High,89,High
+V641,BharatBenz,2,CNG,Automatic,2.3,Urban,404,7,3430,30,3.6,Heavy,94,47,2000,14,-11,Minor,14230,140,5,12,Good,Medium,59,83,36,High,Low,High,High,67,Medium
+V642,Tata Ultra,2,Petrol,Manual,3.7,Urban,261,8,2232,41,3.5,Low,65,39,4169,11,-8,Major,25009,88,0,2,Poor,Poor,71,96,28,Medium,High,Medium,High,94,Low
+V643,Ashok Leyland,8,Diesel,Automatic,2.1,Urban,302,3,1857,52,1.4,Heavy,70,46,5079,14,2,Major,10941,118,4,28,Medium,Poor,87,92,31,Medium,Medium,High,High,58,High
+V644,BharatBenz,10,CNG,Manual,2.3,Mixed,363,4,3077,47,1.7,Low,62,25,2400,11,-1,Minor,41876,10,1,16,Medium,Poor,88,109,34,High,High,High,Low,86,Medium
+V645,Eicher Pro,3,CNG,Automatic,3.0,Urban,389,7,1841,60,3.2,Medium,91,43,2454,10,-5,Major,24266,33,1,21,Medium,Good,55,81,31,High,Medium,Medium,High,53,High
+V646,Mahindra Blazo,1,Diesel,Manual,4.8,Highway,193,7,2432,68,0.5,Medium,63,38,3361,8,-8,Major,52902,15,4,15,Poor,Poor,75,97,35,High,Medium,High,Medium,91,Medium
+V647,Eicher Pro,1,CNG,Automatic,4.8,Highway,227,7,2613,46,3.0,Heavy,89,31,4208,12,-11,Minor,49070,19,2,14,Good,Good,73,83,35,High,High,High,Medium,63,Medium
+V648,BharatBenz,4,Diesel,Automatic,2.1,Urban,486,5,1617,37,2.5,Medium,70,25,2305,17,3,Minor,59701,86,4,19,Good,Good,57,90,34,Medium,Medium,High,Low,94,High
+V649,Eicher Pro,7,Petrol,Automatic,2.9,Urban,403,5,1558,52,3.0,Medium,71,35,3216,11,0,Major,43915,114,2,19,Good,Medium,73,84,33,High,Low,High,Medium,56,High
+V650,Ashok Leyland,5,CNG,Manual,2.5,Urban,123,6,2506,45,2.6,Medium,80,48,2008,15,-10,Major,33506,99,3,28,Medium,Medium,83,103,33,Low,Medium,High,High,75,High
+V651,BharatBenz,10,Diesel,Automatic,3.4,Mixed,258,6,2978,57,3.0,Low,84,21,4390,10,-14,Minor,16042,43,5,4,Poor,Poor,97,101,35,High,High,High,Low,86,Low
+V652,BharatBenz,5,Diesel,Automatic,4.6,Urban,308,7,1441,66,1.8,Medium,71,19,5306,19,-10,Major,55793,16,2,5,Medium,Medium,56,97,27,High,Low,High,Low,82,Low
+V653,Ashok Leyland,4,Petrol,Manual,5.0,Mixed,361,5,2087,35,1.4,Low,65,28,4200,20,-7,Major,53459,92,1,7,Medium,Poor,60,95,35,Medium,Low,High,Medium,54,Low
+V654,Mahindra Blazo,6,CNG,Automatic,2.2,Mixed,345,7,3179,47,0.8,Heavy,71,50,2045,16,-9,Minor,8886,23,2,11,Good,Good,70,102,33,High,Medium,Low,High,62,Medium
+V655,Ashok Leyland,1,Diesel,Manual,2.7,Urban,236,10,2402,52,1.1,Medium,92,26,3476,15,4,Minor,17505,139,3,13,Good,Medium,76,104,34,High,Low,High,Medium,92,Medium
+V656,Eicher Pro,6,Petrol,Automatic,2.5,Mixed,420,4,2830,67,3.5,Low,70,32,4842,19,-12,Major,38588,137,4,9,Good,Good,85,106,34,High,Medium,High,Medium,73,Medium
+V657,BharatBenz,7,CNG,Manual,4.4,Urban,182,7,1867,43,2.3,Medium,83,36,5456,13,-8,Major,46809,51,5,20,Medium,Medium,93,104,27,Medium,High,High,Medium,53,High
+V658,Mahindra Blazo,7,Diesel,Automatic,5.0,Urban,486,7,2622,42,3.7,Low,93,18,2803,20,4,Major,15781,43,0,20,Good,Medium,94,81,33,High,Medium,Low,Low,86,High
+V659,BharatBenz,9,Diesel,Manual,2.6,Urban,351,9,3002,32,1.0,Heavy,61,30,3163,18,-5,Minor,23917,26,0,11,Medium,Medium,69,88,29,High,Low,Medium,Medium,75,Medium
+V660,BharatBenz,8,CNG,Manual,3.8,Urban,225,7,1733,68,2.4,Low,68,32,3269,9,-13,Minor,41291,59,2,5,Good,Good,94,84,31,Medium,High,High,Medium,75,Low
+V661,Eicher Pro,2,Diesel,Manual,4.5,Mixed,213,4,1070,66,3.3,Low,87,29,3382,10,1,Major,29689,65,1,2,Poor,Medium,98,89,35,High,High,Medium,Medium,95,Low
+V662,BharatBenz,6,Diesel,Automatic,2.5,Urban,155,6,1841,33,1.2,Medium,61,38,4358,11,2,Major,33643,103,1,6,Medium,Good,57,80,36,Medium,High,Medium,Medium,94,Low
+V663,Tata Ultra,4,CNG,Automatic,3.4,Mixed,300,8,1150,70,1.9,Medium,95,46,4979,13,-15,Minor,41356,18,2,27,Poor,Good,67,100,28,Low,Medium,High,High,60,High
+V664,BharatBenz,8,CNG,Automatic,2.7,Urban,368,3,2072,65,3.1,Heavy,75,41,2531,14,-9,Minor,54557,59,1,1,Medium,Good,74,107,35,Low,Medium,High,High,69,Low
+V665,Tata Ultra,10,Petrol,Automatic,2.2,Highway,460,4,2998,65,2.1,Low,65,38,2995,8,-15,Minor,30867,33,0,18,Good,Good,59,101,28,High,Medium,Medium,Medium,71,Medium
+V666,Ashok Leyland,4,Petrol,Manual,2.6,Mixed,485,7,1290,61,1.3,Heavy,93,22,5293,10,-9,Minor,53489,120,1,16,Medium,Good,67,80,34,Low,High,High,Low,59,Medium
+V667,BharatBenz,7,CNG,Automatic,3.1,Highway,334,8,1478,54,1.7,Low,61,19,4196,9,-10,Major,53606,77,0,30,Medium,Poor,68,110,35,High,Medium,High,Low,95,High
+V668,BharatBenz,4,Petrol,Manual,3.9,Urban,228,9,2248,59,3.8,Heavy,91,49,5208,14,3,Major,20207,98,2,30,Poor,Medium,82,84,30,Low,Low,Medium,High,95,High
+V669,Mahindra Blazo,10,Petrol,Automatic,4.1,Mixed,161,8,2269,67,1.8,Heavy,80,41,2883,12,-6,Minor,11308,132,1,24,Medium,Poor,97,89,27,Low,High,Low,High,95,High
+V670,Eicher Pro,7,CNG,Manual,4.7,Mixed,373,6,3455,51,3.3,Medium,83,29,2157,14,-9,Major,44391,131,2,29,Good,Good,61,102,32,Medium,Low,High,Medium,65,High
+V671,Tata Ultra,6,Petrol,Manual,3.7,Mixed,447,10,1658,44,3.7,Low,76,28,2443,9,-5,Minor,27036,74,4,21,Poor,Medium,57,103,29,High,High,High,Medium,63,High
+V672,Mahindra Blazo,4,Petrol,Automatic,3.7,Urban,276,4,1185,31,3.6,Low,89,34,4840,16,1,Major,57378,110,3,8,Good,Good,60,104,32,Low,High,High,Medium,92,Low
+V673,Mahindra Blazo,1,Petrol,Automatic,3.9,Mixed,427,9,2999,62,1.8,Heavy,93,48,4603,9,-8,Minor,11030,80,2,28,Poor,Poor,67,100,31,High,Medium,Low,High,91,High
+V674,Ashok Leyland,8,Petrol,Automatic,3.4,Mixed,382,7,2649,50,1.9,Medium,72,50,2519,14,-13,Major,44028,15,5,19,Medium,Medium,89,87,27,High,Low,High,High,70,High
+V675,Eicher Pro,10,Diesel,Automatic,4.7,Highway,322,5,3184,41,0.8,Heavy,84,43,3408,8,-13,Minor,35004,78,2,14,Poor,Good,66,95,34,Low,High,Medium,High,90,Medium
+V676,Ashok Leyland,10,CNG,Manual,3.9,Urban,189,3,2991,64,1.0,Heavy,80,45,3276,9,-11,Minor,53156,142,1,10,Poor,Medium,94,89,26,High,Low,High,High,71,Medium
+V677,BharatBenz,10,Diesel,Manual,2.2,Mixed,488,7,2609,34,3.5,Low,86,32,4373,9,-15,Major,47467,148,5,10,Medium,Poor,74,102,29,Medium,High,High,Medium,55,Medium
+V678,Eicher Pro,1,Diesel,Manual,3.6,Mixed,105,10,1103,47,0.6,Medium,86,29,3926,9,-2,Major,13241,41,2,1,Good,Medium,81,103,34,Low,High,Low,Medium,71,Low
+V679,Ashok Leyland,2,CNG,Manual,3.5,Urban,121,5,1789,66,1.6,Medium,61,26,2422,14,-6,Major,52965,124,1,28,Good,Good,100,94,32,Medium,Low,High,Medium,60,High
+V680,Mahindra Blazo,8,Diesel,Manual,2.8,Urban,204,10,2364,61,1.1,Medium,63,40,4885,14,3,Minor,21694,26,3,24,Medium,Medium,100,97,35,Medium,High,High,High,80,High
+V681,Tata Ultra,1,Petrol,Manual,4.5,Mixed,121,7,3195,47,1.7,Medium,64,23,3344,16,1,Major,56903,37,0,18,Good,Medium,66,108,35,Medium,Medium,High,Low,85,Medium
+V682,BharatBenz,8,Diesel,Manual,4.2,Highway,403,6,2148,57,2.5,Heavy,80,39,5598,20,-11,Major,44655,71,4,2,Medium,Poor,95,90,33,Medium,Low,High,High,70,Low
+V683,BharatBenz,5,Diesel,Automatic,2.9,Highway,496,3,1035,64,3.5,Low,60,48,2907,11,-7,Minor,17469,52,0,10,Poor,Good,73,103,30,Low,Low,Low,High,79,Medium
+V684,Ashok Leyland,6,Diesel,Automatic,4.1,Mixed,244,7,2297,67,3.7,Medium,83,38,3344,15,-13,Major,58726,74,3,7,Good,Poor,91,82,30,Low,High,High,Medium,56,Low
+V685,Ashok Leyland,4,CNG,Automatic,5.0,Urban,225,8,2414,68,3.7,Low,92,44,5394,8,5,Major,16050,132,4,27,Medium,Medium,71,88,27,Medium,Medium,High,High,82,High
+V686,Mahindra Blazo,2,CNG,Manual,4.9,Urban,194,3,3037,55,3.5,Low,74,18,4431,20,4,Minor,44429,59,0,21,Medium,Medium,87,90,34,Low,High,High,Low,94,High
+V687,BharatBenz,5,Petrol,Automatic,4.2,Mixed,356,5,2635,53,1.8,Heavy,86,46,3376,11,5,Minor,22887,105,3,2,Good,Good,75,102,30,Low,Low,High,High,50,Low
+V688,BharatBenz,10,CNG,Manual,3.2,Highway,440,10,2963,49,2.9,Low,77,23,5363,14,3,Major,23255,64,1,4,Poor,Good,65,96,35,Medium,Low,Medium,Low,71,Low
+V689,Eicher Pro,5,Diesel,Manual,2.8,Urban,496,4,1265,70,3.9,Heavy,67,25,4321,17,2,Major,28815,73,5,12,Good,Poor,77,90,36,High,Medium,High,Low,53,Medium
+V690,Ashok Leyland,4,Petrol,Automatic,2.3,Urban,442,9,2118,48,3.5,Medium,74,41,5297,15,0,Minor,23936,131,2,27,Medium,Good,94,94,29,Medium,Medium,Medium,High,74,High
+V691,Eicher Pro,2,Diesel,Automatic,3.1,Highway,166,9,1542,58,1.3,Low,70,38,5712,12,1,Minor,58797,89,0,25,Good,Good,61,98,33,Low,Medium,High,Medium,75,High
+V692,Tata Ultra,5,Petrol,Manual,4.1,Urban,477,9,3032,64,2.2,Low,72,24,3847,18,-10,Major,25816,35,3,23,Medium,Good,55,81,35,Low,High,High,Low,50,High
+V693,Ashok Leyland,3,Diesel,Manual,4.7,Urban,389,6,2537,40,3.4,Medium,89,43,5377,14,-1,Major,59275,127,0,6,Good,Poor,64,108,32,Low,Low,High,High,58,Low
+V694,Mahindra Blazo,3,Petrol,Manual,3.1,Mixed,120,6,1989,61,2.8,Heavy,94,31,5235,8,-14,Major,24751,90,5,2,Medium,Good,76,99,29,Medium,Medium,High,Medium,89,Low
+V695,BharatBenz,5,CNG,Manual,4.6,Mixed,146,3,2659,41,3.9,Heavy,82,40,4522,8,-8,Major,57219,81,5,15,Poor,Poor,85,109,36,High,High,High,High,85,Medium
+V696,BharatBenz,6,Petrol,Manual,4.2,Highway,366,3,3391,32,3.5,Medium,78,49,4442,19,-1,Major,20188,28,2,15,Medium,Poor,81,96,29,Low,Low,Medium,High,79,Medium
+V697,Mahindra Blazo,1,Petrol,Automatic,4.8,Highway,402,9,2481,66,0.9,Heavy,65,36,5217,10,-11,Major,29124,58,3,21,Medium,Poor,90,86,32,High,High,High,Medium,86,High
+V698,Tata Ultra,3,Diesel,Automatic,2.3,Urban,189,6,2241,57,2.2,Low,65,33,2112,19,5,Major,26009,101,0,26,Poor,Good,72,110,35,High,Low,Medium,Medium,72,High
+V699,Ashok Leyland,6,CNG,Automatic,3.7,Urban,102,7,3490,43,3.7,Low,65,49,4574,19,-6,Minor,8750,64,2,29,Medium,Poor,89,109,27,Medium,Medium,Low,High,50,High
+V700,Mahindra Blazo,2,Petrol,Automatic,3.2,Mixed,356,3,2743,36,3.9,Low,86,43,4529,10,-14,Minor,59583,57,0,12,Poor,Poor,100,108,28,Low,Low,High,High,92,Medium
+V701,Eicher Pro,8,CNG,Manual,4.6,Mixed,215,6,1901,51,1.5,Heavy,64,25,3729,17,-7,Minor,54108,25,2,2,Poor,Poor,74,103,29,Medium,Low,High,Low,77,Low
+V702,Eicher Pro,5,Diesel,Manual,3.9,Mixed,342,10,1345,53,0.6,Medium,79,41,3637,11,-4,Major,50353,18,4,25,Poor,Good,67,96,27,High,Low,High,High,62,High
+V703,Tata Ultra,10,Petrol,Manual,4.1,Mixed,276,3,2896,64,1.5,Low,78,48,4719,17,2,Major,50011,41,5,30,Good,Poor,56,95,32,Medium,Low,High,High,54,High
+V704,Eicher Pro,9,Diesel,Automatic,2.4,Highway,475,4,2157,33,3.8,Heavy,95,39,5823,14,-14,Minor,41283,42,3,5,Good,Medium,90,99,33,Low,Low,High,High,84,Low
+V705,BharatBenz,8,CNG,Manual,3.2,Highway,156,5,2735,54,3.3,Medium,79,23,2684,17,-12,Major,32456,82,0,19,Good,Medium,55,90,29,High,High,Medium,Low,74,High
+V706,Eicher Pro,5,Diesel,Automatic,4.7,Mixed,311,8,1024,68,4.0,Low,72,40,5382,16,4,Major,20059,114,5,11,Medium,Poor,89,92,36,Low,High,High,High,86,Medium
+V707,Mahindra Blazo,8,Diesel,Manual,2.8,Urban,481,7,2239,53,1.5,Heavy,60,22,3623,19,-10,Major,27255,136,0,25,Good,Medium,78,106,36,Medium,Low,Medium,Low,51,High
+V708,Ashok Leyland,4,Diesel,Automatic,4.3,Highway,142,8,3273,69,2.4,Heavy,78,35,2253,12,-15,Major,55238,106,3,12,Good,Medium,57,97,34,High,High,High,Medium,55,Medium
+V709,BharatBenz,8,Petrol,Manual,4.1,Highway,315,7,1692,65,1.2,Medium,83,31,3248,15,-10,Major,57645,129,2,10,Medium,Medium,57,100,36,Low,Low,High,Medium,92,Medium
+V710,Ashok Leyland,10,Diesel,Automatic,3.1,Urban,469,7,2710,63,2.9,Low,73,42,3652,12,0,Minor,23373,40,3,20,Medium,Good,99,109,30,High,High,High,High,95,High
+V711,Mahindra Blazo,2,Petrol,Manual,2.5,Urban,327,7,2019,32,3.3,Heavy,84,20,2007,10,-8,Minor,41529,65,2,29,Poor,Medium,100,90,34,Medium,Medium,High,Low,75,High
+V712,Tata Ultra,4,Diesel,Manual,3.9,Urban,119,7,2016,33,1.9,Heavy,65,32,4635,14,0,Major,44236,34,5,13,Medium,Medium,68,85,34,Medium,Low,High,Medium,75,Medium
+V713,Ashok Leyland,5,Petrol,Automatic,2.6,Urban,271,10,2298,41,2.3,Heavy,66,48,3531,17,-12,Major,23116,11,3,10,Good,Good,99,107,33,Medium,High,High,High,67,Medium
+V714,Mahindra Blazo,8,Petrol,Automatic,2.6,Mixed,242,6,3153,47,3.0,Low,76,48,5897,14,-10,Minor,44955,11,4,29,Medium,Medium,58,109,27,High,Low,High,High,91,High
+V715,Ashok Leyland,2,Diesel,Automatic,3.8,Highway,457,5,2706,57,2.7,Heavy,71,41,3726,15,-7,Major,46766,82,5,26,Good,Poor,75,83,36,Medium,Low,High,High,68,High
+V716,Eicher Pro,8,Diesel,Manual,2.1,Urban,115,9,1999,43,3.7,Medium,66,31,3850,18,-4,Major,51783,69,1,27,Good,Medium,81,82,26,Medium,Low,High,Medium,71,High
+V717,Tata Ultra,3,Petrol,Automatic,4.8,Mixed,303,10,1463,70,1.5,Heavy,66,35,3126,19,-10,Minor,23051,109,2,12,Medium,Poor,72,107,31,Medium,High,Medium,Medium,74,Medium
+V718,Ashok Leyland,1,Petrol,Manual,2.6,Urban,453,3,2073,55,1.6,Heavy,91,50,2478,12,2,Major,25376,12,4,27,Medium,Good,81,80,36,Medium,Medium,High,High,73,High
+V719,Ashok Leyland,8,CNG,Manual,3.2,Mixed,101,6,1883,63,0.6,Heavy,94,46,5522,17,-4,Minor,38167,115,0,20,Medium,Medium,90,100,35,Medium,Medium,Medium,High,95,High
+V720,BharatBenz,2,CNG,Manual,2.5,Mixed,213,3,3021,47,1.2,Low,71,42,4381,12,1,Major,24600,143,3,21,Good,Medium,93,110,36,Medium,Low,High,High,58,High
+V721,BharatBenz,9,CNG,Automatic,4.7,Mixed,491,6,2327,62,3.2,Heavy,76,43,4408,17,-2,Major,29655,86,0,23,Poor,Good,66,90,35,High,Low,Medium,High,81,High
+V722,Tata Ultra,10,CNG,Manual,4.0,Highway,387,5,1382,63,3.3,Heavy,91,20,5964,12,1,Minor,43087,93,5,28,Good,Poor,74,107,35,Low,Medium,High,Low,68,High
+V723,Mahindra Blazo,7,Diesel,Manual,3.8,Highway,152,5,3198,32,2.5,Heavy,79,27,4583,14,-5,Major,26342,20,3,27,Good,Medium,95,88,30,Low,Medium,High,Medium,62,High
+V724,Ashok Leyland,6,Diesel,Manual,3.9,Mixed,132,8,2211,41,3.1,Low,79,37,2569,15,-1,Major,27358,16,5,17,Good,Good,79,92,31,Low,Medium,High,Medium,89,Medium
+V725,Tata Ultra,5,CNG,Manual,2.3,Highway,479,8,2248,53,3.1,Heavy,87,50,5543,9,-13,Minor,18462,17,0,25,Good,Poor,99,99,29,Medium,Low,Low,High,80,High
+V726,Ashok Leyland,2,Diesel,Manual,3.1,Mixed,145,7,1707,44,2.6,Low,68,49,3670,19,-15,Major,43816,38,4,3,Poor,Good,93,80,36,Low,High,High,High,66,Low
+V727,Ashok Leyland,1,CNG,Automatic,3.7,Highway,164,7,1381,35,1.0,Heavy,84,19,3753,9,-15,Major,23034,101,1,5,Poor,Good,92,99,27,Low,High,Medium,Low,75,Low
+V728,BharatBenz,9,CNG,Manual,2.0,Highway,180,3,2730,57,1.7,Heavy,93,45,2499,19,-8,Minor,58806,74,1,5,Medium,Good,56,103,33,Low,High,High,High,78,Low
+V729,Eicher Pro,2,Petrol,Manual,4.3,Mixed,457,10,2984,66,3.6,Low,66,27,2916,11,-15,Minor,21905,53,2,12,Poor,Medium,71,108,32,Medium,Low,Medium,Medium,54,Medium
+V730,Tata Ultra,1,Petrol,Automatic,3.7,Mixed,314,8,2494,58,1.1,Low,70,40,4756,10,0,Minor,22321,118,2,19,Poor,Good,74,109,34,Medium,High,Medium,High,52,High
+V731,Tata Ultra,4,Petrol,Automatic,3.7,Urban,242,6,1472,65,2.0,Low,86,29,5567,8,-9,Minor,27456,51,0,18,Poor,Good,84,105,35,Medium,Medium,Medium,Medium,89,Medium
+V732,Mahindra Blazo,6,Petrol,Automatic,2.4,Urban,141,4,2186,47,3.8,Medium,76,39,4631,11,-9,Minor,8834,142,2,19,Good,Poor,57,92,26,Low,Low,Low,High,52,High
+V733,Ashok Leyland,9,Petrol,Manual,4.4,Urban,436,8,2207,64,1.9,Medium,73,34,5774,17,-4,Minor,58025,31,3,29,Medium,Poor,92,83,36,Medium,Low,High,Medium,65,High
+V734,Tata Ultra,2,Diesel,Automatic,2.5,Mixed,475,4,2250,52,1.4,Medium,92,48,3637,14,1,Major,48311,47,1,3,Medium,Medium,55,100,36,Medium,Low,High,High,83,Low
+V735,Tata Ultra,4,CNG,Manual,2.1,Mixed,438,4,3402,40,1.4,Low,83,27,4023,18,-15,Minor,27331,55,4,14,Good,Medium,91,92,36,Medium,High,High,Medium,92,Medium
+V736,BharatBenz,4,Diesel,Manual,2.5,Highway,301,7,2560,32,1.7,Low,68,22,3838,11,1,Major,17873,69,5,12,Poor,Poor,96,98,28,High,Medium,High,Low,77,Medium
+V737,Mahindra Blazo,8,Diesel,Automatic,3.7,Highway,101,6,2014,70,2.2,Low,63,50,4122,15,-14,Minor,9681,73,3,24,Good,Good,67,107,27,High,Low,High,High,81,High
+V738,Eicher Pro,9,Diesel,Automatic,3.6,Mixed,388,10,3312,56,1.0,Heavy,84,18,2243,16,-11,Major,57645,37,0,22,Medium,Poor,71,88,28,High,Medium,High,Low,91,High
+V739,Mahindra Blazo,8,CNG,Manual,4.6,Mixed,448,4,2687,49,4.0,Medium,88,41,3829,16,-7,Minor,48306,136,2,4,Good,Medium,56,87,32,Medium,Medium,High,High,73,Low
+V740,BharatBenz,2,Petrol,Automatic,2.8,Highway,499,7,1997,30,0.6,Heavy,89,42,3820,20,-6,Major,9256,76,3,7,Medium,Good,91,100,32,High,High,High,High,81,Low
+V741,BharatBenz,5,Diesel,Manual,5.0,Urban,498,9,2738,69,3.8,Medium,77,45,2819,15,-13,Minor,57475,41,2,6,Medium,Poor,94,98,30,Low,Medium,High,High,55,Low
+V742,Eicher Pro,9,Petrol,Manual,2.7,Highway,395,8,2232,67,0.6,Heavy,90,35,2568,9,2,Major,41891,51,2,12,Good,Poor,55,105,33,Medium,Medium,High,Medium,52,Medium
+V743,Tata Ultra,3,Petrol,Manual,4.4,Mixed,186,8,1417,67,3.5,Medium,69,24,3652,17,0,Major,21002,52,3,6,Good,Poor,93,99,31,Medium,Medium,High,Low,85,Low
+V744,Mahindra Blazo,2,Petrol,Manual,3.7,Highway,379,6,1389,45,1.3,Medium,62,20,4468,15,-5,Minor,26192,33,0,17,Medium,Poor,91,86,31,Medium,High,Medium,Low,57,Medium
+V745,Tata Ultra,5,Petrol,Automatic,4.3,Mixed,265,5,2174,53,1.5,Medium,79,18,4880,13,-3,Minor,11197,77,0,29,Good,Medium,55,106,36,Low,Low,Low,Low,91,High
+V746,Tata Ultra,1,Petrol,Automatic,3.2,Highway,468,7,1187,40,0.7,Heavy,88,25,4253,16,-13,Minor,52519,45,4,3,Medium,Poor,99,89,34,High,Medium,High,Low,74,Low
+V747,Eicher Pro,4,Petrol,Manual,2.3,Mixed,360,6,2429,48,3.0,Medium,95,25,4168,12,-2,Major,34468,113,4,4,Poor,Poor,75,104,29,Medium,Low,High,Low,95,Low
+V748,BharatBenz,2,CNG,Automatic,2.6,Highway,190,3,2868,38,3.0,Medium,87,46,3859,9,0,Major,44697,119,5,13,Poor,Poor,93,109,31,High,Medium,High,High,81,Medium
+V749,Ashok Leyland,9,Petrol,Automatic,4.9,Highway,446,7,1462,51,1.4,Medium,71,26,2763,12,-2,Major,50392,113,4,20,Good,Good,61,82,27,High,High,High,Medium,53,High
+V750,Mahindra Blazo,2,Petrol,Automatic,2.6,Highway,474,6,3384,45,3.3,Heavy,89,45,4264,13,-3,Major,22760,28,5,3,Poor,Medium,70,93,32,Medium,Medium,High,High,50,Low
+V751,Mahindra Blazo,4,Diesel,Automatic,4.0,Highway,127,6,1974,60,2.1,Low,82,32,2849,17,-11,Major,28456,38,3,28,Good,Poor,100,94,29,Medium,Medium,High,Medium,57,High
+V752,Mahindra Blazo,7,Diesel,Automatic,2.5,Urban,120,8,1423,43,1.6,Medium,81,44,2163,8,-9,Major,50754,67,4,25,Poor,Good,93,85,33,Low,High,High,High,56,High
+V753,Mahindra Blazo,2,Diesel,Manual,2.8,Urban,296,3,2057,37,3.1,Heavy,60,19,2419,12,0,Minor,23024,115,3,13,Medium,Good,86,83,30,Low,Low,High,Low,76,Medium
+V754,Tata Ultra,5,Diesel,Automatic,2.9,Urban,480,7,1809,59,3.3,Medium,80,32,2026,8,-3,Minor,9883,122,0,7,Poor,Good,75,89,31,High,High,Low,Medium,81,Low
+V755,BharatBenz,9,Diesel,Automatic,3.1,Urban,422,10,3450,63,2.4,Low,93,42,5628,16,1,Minor,28978,13,4,22,Poor,Medium,76,81,34,High,Low,High,High,83,High
+V756,BharatBenz,9,CNG,Manual,3.3,Mixed,487,6,2211,33,2.6,Heavy,64,31,4777,12,-12,Minor,25712,72,5,17,Good,Poor,81,106,35,Medium,High,High,Medium,64,Medium
+V757,Ashok Leyland,4,Diesel,Manual,2.6,Mixed,463,10,2735,70,1.0,Medium,91,37,5271,10,-10,Major,33125,88,3,12,Medium,Poor,67,86,28,High,Low,High,Medium,86,Medium
+V758,BharatBenz,6,Diesel,Automatic,4.9,Urban,257,7,3378,43,1.3,Heavy,65,23,4225,20,5,Major,41792,71,4,13,Good,Good,84,83,33,Low,Low,High,Low,52,Medium
+V759,BharatBenz,5,Diesel,Manual,3.0,Highway,131,5,2850,46,2.7,Medium,87,41,3045,19,-1,Major,9993,31,4,21,Medium,Medium,61,91,32,Low,Low,High,High,68,High
+V760,Tata Ultra,1,Diesel,Manual,2.2,Highway,491,9,1029,46,2.9,Heavy,66,26,3513,10,-13,Major,47613,139,1,27,Medium,Poor,57,93,36,Medium,Low,High,Medium,53,High
+V761,Tata Ultra,3,Petrol,Manual,2.6,Highway,180,8,2573,64,3.5,Low,84,19,2549,14,2,Major,11876,111,1,8,Good,Poor,91,97,29,Medium,Medium,Low,Low,58,Low
+V762,BharatBenz,7,Petrol,Manual,3.8,Highway,328,3,1936,31,0.9,Heavy,82,27,5989,12,-6,Minor,47775,77,4,18,Good,Good,93,86,28,Low,High,High,Medium,52,Medium
+V763,Mahindra Blazo,10,CNG,Manual,4.4,Mixed,457,3,1687,55,2.8,Medium,83,25,2366,18,-4,Major,55855,32,4,26,Good,Medium,78,102,33,Medium,High,High,Low,65,High
+V764,Eicher Pro,5,Petrol,Automatic,3.3,Highway,151,9,1938,69,0.7,Medium,91,18,5276,8,-14,Major,36445,92,0,1,Medium,Medium,83,85,29,Low,Low,Medium,Low,86,Low
+V765,Tata Ultra,8,Petrol,Automatic,2.3,Urban,436,9,3484,36,3.8,Low,65,49,3030,11,-14,Major,20771,147,5,5,Medium,Good,76,80,33,Medium,High,High,High,76,Low
+V766,BharatBenz,1,Diesel,Manual,3.7,Mixed,140,4,2357,67,2.5,Medium,74,45,3672,14,-15,Major,38563,138,3,7,Poor,Poor,86,82,26,Low,High,High,High,51,Low
+V767,Ashok Leyland,4,Diesel,Automatic,2.6,Highway,271,5,2500,43,3.5,Low,76,21,4685,11,-8,Major,52455,136,5,13,Poor,Good,89,93,33,High,Medium,High,Low,80,Medium
+V768,Ashok Leyland,5,Petrol,Manual,3.3,Urban,244,6,2974,41,1.3,Low,62,18,2006,15,0,Major,18111,137,5,2,Good,Medium,71,107,28,Medium,Medium,High,Low,68,Low
+V769,Tata Ultra,3,Petrol,Manual,3.5,Highway,416,5,1592,49,1.3,Heavy,88,49,4830,14,-2,Minor,27244,32,3,10,Poor,Medium,92,102,33,Low,Low,High,High,84,Medium
+V770,Tata Ultra,10,Petrol,Automatic,4.9,Highway,457,6,3065,53,3.9,Low,77,38,5058,16,-2,Minor,14678,101,0,1,Poor,Medium,80,89,31,Medium,Low,Low,Medium,67,Low
+V771,BharatBenz,8,CNG,Manual,3.1,Urban,382,10,3052,67,2.9,Medium,78,29,5109,14,1,Minor,32068,127,2,15,Medium,Poor,93,85,32,Medium,Medium,Medium,Medium,70,Medium
+V772,Tata Ultra,6,Diesel,Manual,2.2,Urban,308,3,1730,70,2.0,Heavy,93,46,3233,10,4,Major,37738,19,2,9,Medium,Poor,97,82,31,Medium,Low,Medium,High,64,Medium
+V773,Tata Ultra,5,Diesel,Automatic,4.9,Urban,220,6,1175,47,3.8,Medium,86,21,3691,17,2,Minor,9181,126,5,15,Poor,Poor,71,87,27,Low,Medium,High,Low,59,Medium
+V774,Eicher Pro,9,Petrol,Manual,2.9,Highway,403,3,2240,34,1.1,Medium,69,34,4796,16,-3,Minor,33865,102,4,14,Good,Poor,100,102,36,High,Low,High,Medium,86,Medium
+V775,Eicher Pro,10,CNG,Automatic,3.4,Highway,167,5,2389,57,1.9,Heavy,74,33,3765,20,2,Minor,22267,43,0,3,Poor,Poor,83,101,26,High,Medium,Medium,Medium,83,Low
+V776,Tata Ultra,1,Petrol,Automatic,4.4,Highway,297,6,1627,35,1.1,Low,93,26,3066,20,-13,Major,49263,117,4,2,Poor,Poor,82,91,36,High,Medium,High,Medium,93,Low
+V777,Ashok Leyland,3,Diesel,Manual,2.5,Highway,319,9,1586,45,0.6,Heavy,63,19,4008,10,-7,Minor,41732,129,3,24,Medium,Poor,93,97,32,Medium,High,High,Low,66,High
+V778,Eicher Pro,3,CNG,Manual,2.7,Urban,336,10,1846,64,3.4,Low,89,33,5114,17,0,Major,40463,85,1,4,Poor,Good,75,106,34,Medium,Low,High,Medium,94,Low
+V779,Ashok Leyland,4,Diesel,Manual,4.2,Highway,194,9,3208,42,2.5,Low,95,21,4740,19,-1,Major,53612,115,0,20,Medium,Medium,87,93,26,Low,Medium,High,Low,77,High
+V780,Eicher Pro,6,Diesel,Automatic,3.9,Mixed,411,5,3134,63,2.8,Medium,80,44,3407,16,-6,Major,22072,36,3,20,Poor,Medium,98,90,28,Low,Medium,High,High,77,High
+V781,Ashok Leyland,6,CNG,Manual,4.8,Highway,131,10,2763,43,3.7,Medium,62,27,3942,13,2,Minor,58265,133,1,25,Medium,Medium,85,100,36,High,Medium,High,Medium,51,High
+V782,Tata Ultra,10,Petrol,Manual,4.0,Urban,384,7,3416,70,1.5,Medium,86,42,3052,16,5,Major,59190,84,0,14,Poor,Poor,78,100,34,Medium,Medium,High,High,50,Medium
+V783,Mahindra Blazo,6,Diesel,Manual,2.4,Mixed,156,8,1962,53,1.8,Low,86,21,5204,20,-2,Major,26743,48,3,29,Good,Poor,80,91,27,Medium,Low,High,Low,61,High
+V784,Mahindra Blazo,10,CNG,Manual,3.9,Mixed,308,4,2865,68,2.0,Medium,72,49,2712,17,-12,Minor,41279,45,2,4,Good,Medium,75,102,35,Medium,Medium,High,High,55,Low
+V785,Eicher Pro,7,Petrol,Manual,2.3,Highway,413,5,2875,64,3.9,Heavy,63,50,4878,8,-15,Major,44758,46,0,15,Medium,Poor,70,91,30,Low,High,High,High,55,Medium
+V786,Eicher Pro,10,Diesel,Automatic,4.1,Mixed,287,6,1043,46,0.8,Medium,60,42,5549,11,5,Major,19893,119,4,20,Poor,Medium,97,96,31,High,Medium,High,High,80,High
+V787,Tata Ultra,7,Diesel,Manual,3.7,Urban,184,3,2607,70,1.1,Medium,83,26,5576,13,-2,Major,55544,124,3,10,Poor,Poor,71,104,27,Medium,High,High,Medium,88,Medium
+V788,Ashok Leyland,5,Petrol,Automatic,3.1,Urban,480,10,3135,45,2.3,Low,65,35,3963,11,-5,Minor,54843,121,4,17,Poor,Good,98,101,34,Low,High,High,Medium,58,Medium
+V789,Mahindra Blazo,2,Petrol,Automatic,4.5,Highway,333,9,1376,60,1.8,Low,62,21,2890,17,-4,Major,25207,142,2,5,Good,Good,98,87,32,High,Low,Medium,Low,69,Low
+V790,Eicher Pro,8,Petrol,Manual,4.5,Urban,130,10,2755,48,2.5,Medium,89,18,3957,10,-6,Major,26325,83,4,5,Poor,Medium,85,105,34,Low,Low,High,Low,92,Low
+V791,Ashok Leyland,6,Diesel,Manual,3.9,Mixed,116,6,1458,47,3.5,Low,78,27,3684,14,-6,Major,49814,123,4,30,Good,Good,62,90,30,Low,Low,High,Medium,67,High
+V792,Eicher Pro,6,Petrol,Manual,3.7,Mixed,497,8,1161,53,3.5,Low,92,48,3485,11,-3,Minor,33739,87,3,20,Medium,Poor,85,106,31,High,Low,High,High,94,High
+V793,Tata Ultra,8,Petrol,Automatic,3.7,Urban,291,7,1955,47,2.0,Low,69,22,5905,8,-12,Major,43349,54,4,6,Good,Good,66,96,27,Medium,Low,High,Low,68,Low
+V794,Tata Ultra,9,Petrol,Manual,2.4,Mixed,306,5,2817,63,2.8,Heavy,85,48,2010,12,-11,Minor,40949,111,3,11,Poor,Medium,69,103,31,Low,High,High,High,65,Medium
+V795,Eicher Pro,5,CNG,Manual,2.5,Urban,367,3,1859,31,2.0,Medium,94,42,2849,13,-9,Major,13382,136,0,3,Medium,Good,61,103,34,Medium,Low,Low,High,52,Low
+V796,BharatBenz,1,Diesel,Manual,2.6,Mixed,336,3,3157,65,2.8,Medium,80,26,3673,8,-3,Major,19465,143,3,24,Poor,Good,88,86,30,High,Low,High,Medium,69,High
+V797,Ashok Leyland,6,Petrol,Automatic,3.7,Mixed,202,4,2015,66,1.1,Low,93,35,2825,20,-14,Minor,17218,41,2,6,Medium,Poor,58,88,32,Medium,Medium,Low,Medium,60,Low
+V798,Eicher Pro,10,Petrol,Manual,2.3,Highway,156,10,1539,47,2.7,Low,73,22,2127,11,0,Major,54475,10,3,1,Medium,Good,61,110,34,Low,Medium,High,Low,71,Low
+V799,Mahindra Blazo,7,Diesel,Automatic,2.3,Urban,460,9,3353,48,2.9,Medium,73,21,4927,17,0,Minor,31864,74,3,16,Poor,Good,71,110,32,High,High,High,Low,92,Medium
+V800,Tata Ultra,3,Petrol,Manual,4.8,Mixed,493,5,2568,50,1.4,Medium,61,41,3774,8,-15,Minor,42375,84,0,7,Medium,Medium,62,110,34,Medium,Low,High,High,73,Low
+V801,BharatBenz,4,Petrol,Manual,2.9,Mixed,389,7,2300,66,1.0,Low,86,32,2657,20,4,Minor,26444,146,2,2,Medium,Poor,60,93,26,Medium,Medium,Medium,Medium,89,Low
+V802,BharatBenz,1,Diesel,Manual,4.7,Urban,482,9,3382,46,2.7,Heavy,83,34,4908,8,-12,Major,36513,126,1,21,Poor,Medium,85,95,35,Medium,High,Medium,Medium,52,High
+V803,Ashok Leyland,10,Diesel,Manual,4.7,Highway,437,8,1019,70,3.2,Medium,64,44,3433,18,1,Major,38322,34,0,19,Good,Medium,62,85,32,Low,High,Medium,High,61,High
+V804,Eicher Pro,5,Diesel,Automatic,4.5,Urban,204,6,3335,63,2.1,Low,76,48,5044,19,3,Major,43728,40,3,5,Medium,Good,65,102,30,High,High,High,High,64,Low
+V805,BharatBenz,8,Petrol,Manual,2.2,Highway,202,3,2012,48,0.9,Medium,91,34,5086,13,2,Minor,47043,115,4,8,Medium,Medium,98,92,29,Low,Low,High,Medium,90,Low
+V806,Tata Ultra,9,Diesel,Manual,4.8,Highway,402,7,2168,64,2.3,Low,64,31,4189,11,-7,Minor,24512,42,2,29,Good,Good,84,107,32,Low,Medium,Medium,Medium,89,High
+V807,Ashok Leyland,6,Diesel,Manual,2.3,Highway,171,7,2861,37,3.9,Medium,78,42,5640,9,-12,Minor,47368,15,1,30,Poor,Poor,91,92,32,Medium,High,High,High,92,High
+V808,Tata Ultra,1,CNG,Manual,4.7,Mixed,471,5,3199,42,3.2,Low,65,47,4479,16,2,Minor,34793,10,5,6,Medium,Medium,98,92,26,Low,High,High,High,50,Low
+V809,Tata Ultra,4,Diesel,Automatic,2.5,Highway,266,7,2688,66,2.1,Heavy,73,33,5510,11,-5,Major,58439,103,2,18,Medium,Poor,55,83,36,Medium,Low,High,Medium,91,Medium
+V810,Mahindra Blazo,2,Diesel,Automatic,4.0,Highway,271,4,1489,34,0.6,Low,77,26,4557,13,-8,Major,19889,64,3,3,Good,Medium,59,107,29,Low,Low,High,Medium,85,Low
+V811,BharatBenz,1,Petrol,Automatic,3.3,Urban,443,10,1118,60,3.0,Heavy,82,22,5769,14,-1,Major,42852,115,5,3,Good,Poor,96,85,30,Low,Low,High,Low,61,Low
+V812,Tata Ultra,3,Petrol,Automatic,4.6,Mixed,172,6,3079,58,0.6,Heavy,81,47,2282,10,5,Minor,56781,120,2,17,Good,Medium,55,100,32,High,High,High,High,70,Medium
+V813,Tata Ultra,2,Petrol,Automatic,2.3,Urban,288,4,1257,45,2.7,Heavy,66,24,4536,14,0,Minor,14850,145,5,23,Medium,Good,95,99,34,Low,High,High,Low,78,High
+V814,Eicher Pro,7,CNG,Automatic,3.5,Urban,182,8,3332,58,2.6,Heavy,84,19,2954,18,1,Major,23815,124,4,15,Good,Poor,97,93,31,Low,Medium,High,Low,86,Medium
+V815,Mahindra Blazo,8,Diesel,Automatic,3.8,Urban,453,6,3016,52,3.4,Medium,62,19,2679,20,-12,Minor,15009,79,3,8,Poor,Poor,83,110,29,High,High,High,Low,85,Low
+V816,Ashok Leyland,5,Petrol,Automatic,2.3,Urban,472,7,2110,69,0.6,Heavy,76,43,3970,9,-11,Minor,9780,115,1,23,Poor,Good,56,98,26,Medium,Low,Low,High,89,High
+V817,Mahindra Blazo,6,CNG,Manual,4.7,Highway,122,4,1631,59,2.4,Heavy,86,33,2551,20,-9,Minor,56355,26,0,9,Poor,Medium,79,105,27,Medium,High,High,Medium,91,Medium
+V818,Ashok Leyland,6,Petrol,Manual,4.9,Mixed,398,3,1508,67,3.2,Low,63,45,3629,19,-12,Major,42630,131,3,13,Good,Poor,68,88,27,Low,High,High,High,76,Medium
+V819,Tata Ultra,7,CNG,Automatic,4.2,Mixed,153,8,1225,37,2.5,Low,91,19,2071,13,4,Major,55306,48,3,30,Good,Good,73,93,34,High,Medium,High,Low,87,High
+V820,Eicher Pro,10,CNG,Automatic,2.2,Urban,277,8,1199,38,2.9,Medium,74,40,2936,12,-5,Major,23110,64,3,28,Good,Good,61,82,34,Low,High,High,High,82,High
+V821,Eicher Pro,8,Petrol,Manual,3.1,Mixed,302,8,2062,35,1.8,Low,72,18,5956,11,-1,Minor,51005,139,0,15,Medium,Poor,95,80,33,Low,Medium,High,Low,91,Medium
+V822,Ashok Leyland,1,CNG,Manual,2.4,Urban,159,4,3068,59,2.9,Medium,78,28,3696,19,0,Major,57106,81,2,1,Medium,Medium,93,99,30,High,High,High,Medium,78,Low
+V823,Ashok Leyland,7,Diesel,Manual,3.2,Mixed,274,9,2400,37,1.2,Low,64,23,4455,20,5,Minor,31938,28,3,25,Poor,Medium,66,80,28,Medium,Low,High,Low,81,High
+V824,Eicher Pro,4,Petrol,Automatic,2.6,Highway,412,10,1971,54,1.9,Heavy,76,42,5819,17,-6,Minor,40986,111,4,24,Good,Medium,92,93,29,High,High,High,High,80,High
+V825,BharatBenz,3,Diesel,Manual,4.0,Mixed,293,7,1533,46,0.6,Medium,81,21,4127,8,2,Major,52492,58,1,17,Medium,Medium,74,94,29,Low,High,High,Low,68,Medium
+V826,Eicher Pro,4,Diesel,Manual,2.4,Highway,166,9,1775,35,1.1,Heavy,68,20,2574,18,-13,Major,21888,62,5,9,Medium,Good,57,92,28,High,Low,High,Low,76,Medium
+V827,Eicher Pro,9,Petrol,Manual,3.8,Mixed,240,8,2091,64,3.9,Low,66,18,5887,8,-10,Major,36186,101,5,16,Medium,Good,74,105,28,High,Medium,High,Low,80,Medium
+V828,Ashok Leyland,3,Petrol,Manual,2.1,Mixed,123,6,3151,67,2.9,Low,66,47,3353,18,4,Major,45244,16,1,20,Poor,Poor,66,82,27,Medium,High,High,High,82,High
+V829,Eicher Pro,5,Diesel,Automatic,2.4,Highway,266,9,1701,70,4.0,Heavy,60,34,5968,8,-11,Minor,21132,97,0,11,Medium,Poor,71,91,31,Medium,Low,Medium,Medium,86,Medium
+V830,Ashok Leyland,9,Diesel,Automatic,2.8,Highway,426,4,2688,64,3.3,Low,60,28,2991,11,-13,Minor,17043,29,3,6,Poor,Medium,83,107,30,High,Medium,High,Medium,51,Low
+V831,Tata Ultra,9,CNG,Automatic,3.2,Urban,330,5,3363,37,2.3,Heavy,75,37,2816,12,-4,Major,31924,106,0,14,Poor,Poor,56,102,28,Low,Low,Medium,Medium,68,Medium
+V832,BharatBenz,1,Diesel,Automatic,2.5,Mixed,158,3,3021,70,3.2,Low,60,45,5211,8,-13,Minor,26649,113,5,10,Poor,Poor,86,104,36,High,High,High,High,71,Medium
+V833,Eicher Pro,8,Petrol,Manual,4.5,Highway,164,10,1820,58,3.2,Heavy,83,36,2902,10,-3,Minor,19203,63,4,8,Poor,Poor,66,107,29,Medium,Medium,High,Medium,81,Low
+V834,Mahindra Blazo,3,Petrol,Automatic,4.7,Mixed,461,4,3335,55,1.5,Low,87,32,4492,14,-3,Major,32463,94,1,21,Good,Medium,100,92,29,High,High,Medium,Medium,69,High
+V835,BharatBenz,3,Diesel,Manual,2.9,Urban,442,9,2958,67,3.2,Medium,62,40,2637,12,1,Major,51009,118,4,27,Poor,Medium,71,87,30,Low,High,High,High,58,High
+V836,Mahindra Blazo,1,CNG,Manual,4.7,Urban,147,4,1004,34,2.7,Heavy,68,50,5963,8,-7,Minor,39178,39,3,14,Medium,Medium,68,87,26,Low,Low,High,High,79,Medium
+V837,Eicher Pro,4,CNG,Manual,4.9,Highway,157,4,1754,51,1.2,Heavy,89,22,2203,18,-7,Minor,10858,123,0,26,Good,Poor,78,101,32,Low,Low,Low,Low,88,High
+V838,Ashok Leyland,9,Petrol,Automatic,2.7,Urban,185,7,1689,56,1.7,Low,86,42,5242,16,-14,Major,57566,129,3,9,Good,Good,78,84,30,High,Low,High,High,50,Medium
+V839,Eicher Pro,10,Petrol,Manual,3.4,Urban,247,6,1307,44,4.0,Low,95,33,5932,13,3,Minor,30915,106,3,2,Medium,Medium,80,108,31,Low,Medium,High,Medium,88,Low
+V840,Ashok Leyland,8,Petrol,Manual,4.6,Mixed,438,8,2444,39,0.6,Heavy,81,50,4212,14,1,Minor,31124,142,1,2,Good,Good,58,109,32,Low,Low,Medium,High,79,Low
+V841,BharatBenz,2,Petrol,Automatic,3.7,Urban,332,10,1949,65,3.3,Low,95,35,5625,12,-3,Minor,38981,64,3,5,Medium,Good,99,92,30,High,Medium,High,Medium,77,Low
+V842,Ashok Leyland,8,Diesel,Manual,4.1,Mixed,350,8,1680,66,1.1,Low,78,35,2915,17,-15,Minor,37008,48,4,25,Medium,Good,58,87,32,Low,High,High,Medium,59,High
+V843,Eicher Pro,10,Diesel,Automatic,4.9,Urban,185,9,2520,50,3.4,Heavy,70,46,5397,16,-5,Major,32912,84,2,12,Good,Poor,97,103,29,Medium,Medium,Medium,High,86,Medium
+V844,Tata Ultra,10,Petrol,Automatic,3.5,Urban,162,4,1049,66,2.9,Low,61,38,4001,18,-9,Major,16413,65,0,29,Poor,Medium,67,85,33,Low,Low,Low,Medium,68,High
+V845,Eicher Pro,2,Diesel,Manual,2.0,Urban,479,7,1420,33,1.4,Medium,90,41,3826,8,-2,Major,34989,59,3,23,Good,Good,80,80,30,Medium,High,High,High,75,High
+V846,Ashok Leyland,10,Petrol,Automatic,2.5,Highway,499,4,2161,54,1.7,Medium,77,18,3863,8,-7,Major,8526,62,1,4,Medium,Medium,75,104,28,Low,High,Low,Low,52,Low
+V847,Eicher Pro,9,CNG,Manual,3.7,Urban,318,10,2380,30,2.2,Medium,84,43,2892,10,-14,Major,19376,30,1,2,Poor,Poor,76,97,32,Low,Medium,Low,High,54,Low
+V848,Tata Ultra,9,Diesel,Automatic,2.9,Urban,472,5,1928,47,1.7,Medium,63,46,4124,17,5,Major,15204,27,0,3,Medium,Medium,66,95,35,High,Medium,Low,High,91,Low
+V849,BharatBenz,10,Diesel,Automatic,2.9,Mixed,165,6,2615,31,1.5,Heavy,72,49,2472,9,-2,Minor,32661,54,5,23,Poor,Poor,87,103,29,Medium,Low,High,High,60,High
+V850,Eicher Pro,7,Diesel,Manual,2.9,Urban,125,9,1355,58,1.1,Low,88,19,4076,19,3,Major,9215,102,2,1,Poor,Medium,74,104,35,High,High,Low,Low,92,Low
+V851,Ashok Leyland,9,Petrol,Automatic,2.2,Urban,480,6,1688,37,3.8,Low,83,47,4825,11,3,Minor,51225,35,5,9,Poor,Medium,81,99,32,High,Medium,High,High,90,Medium
+V852,Eicher Pro,3,Diesel,Manual,2.9,Urban,376,6,2490,44,3.4,Heavy,88,22,4511,19,-10,Major,46724,85,4,3,Medium,Poor,74,89,36,High,High,High,Low,66,Low
+V853,Eicher Pro,3,Diesel,Manual,4.6,Urban,477,6,1991,52,2.0,Low,86,43,2120,14,-12,Major,36177,63,5,1,Poor,Good,77,91,35,Low,High,High,High,51,Low
+V854,BharatBenz,10,Diesel,Automatic,5.0,Urban,128,10,2796,69,1.8,Medium,82,49,2682,18,-15,Major,52285,20,5,14,Poor,Good,96,86,29,Medium,High,High,High,57,Medium
+V855,Ashok Leyland,3,Petrol,Automatic,3.8,Highway,440,4,1022,68,2.3,Heavy,77,34,5066,8,-2,Major,36931,91,3,16,Poor,Good,56,94,33,High,Medium,High,Medium,94,Medium
+V856,Ashok Leyland,8,Petrol,Automatic,2.5,Highway,265,5,1120,58,1.5,Medium,74,38,4978,18,4,Minor,18327,42,1,27,Poor,Poor,98,81,34,High,High,Low,Medium,85,High
+V857,Eicher Pro,9,Petrol,Automatic,2.2,Mixed,128,5,2499,60,0.8,Low,83,27,3051,13,-3,Minor,32992,76,1,28,Good,Poor,90,93,27,High,Medium,Medium,Medium,59,High
+V858,Mahindra Blazo,5,CNG,Manual,3.7,Highway,164,8,1500,60,2.3,Low,73,39,4617,16,-8,Minor,41957,88,4,6,Medium,Good,58,89,29,Medium,Medium,High,High,69,Low
+V859,Ashok Leyland,1,Petrol,Manual,2.5,Highway,103,3,3250,45,2.2,Medium,92,43,2451,20,-4,Minor,8277,81,2,29,Medium,Poor,72,100,33,Low,Medium,Low,High,84,High
+V860,Mahindra Blazo,3,Diesel,Manual,4.7,Mixed,268,4,1247,50,2.7,Heavy,80,42,4966,15,0,Major,17620,43,3,9,Medium,Poor,56,97,30,Low,Low,High,High,74,Medium
+V861,BharatBenz,1,Petrol,Automatic,3.0,Urban,172,4,2272,48,3.7,Medium,69,22,4162,10,-2,Major,55380,140,2,20,Good,Poor,97,95,33,Low,Medium,High,Low,59,High
+V862,Ashok Leyland,9,Diesel,Manual,4.4,Mixed,255,7,2675,54,1.3,Medium,93,26,3379,11,-11,Major,57765,126,2,10,Medium,Medium,93,83,30,Medium,Medium,High,Medium,53,Medium
+V863,Ashok Leyland,6,Diesel,Manual,3.6,Mixed,234,9,1032,54,3.9,Medium,90,29,4202,20,-6,Major,59985,100,1,24,Poor,Medium,92,95,26,Medium,High,High,Medium,75,High
+V864,BharatBenz,5,Diesel,Automatic,4.0,Highway,229,7,1109,48,0.6,Heavy,77,50,4266,13,-10,Minor,26496,85,1,2,Poor,Poor,88,96,32,Medium,Low,Medium,High,51,Low
+V865,Mahindra Blazo,2,CNG,Manual,2.0,Urban,373,4,1440,62,1.1,Low,61,34,2419,17,-9,Major,14892,115,5,19,Poor,Medium,71,93,36,High,Medium,High,Medium,58,High
+V866,Mahindra Blazo,2,Diesel,Manual,4.0,Urban,435,9,1603,64,3.7,Low,73,42,2395,9,-12,Minor,11856,33,5,26,Good,Good,61,87,34,Low,Medium,High,High,76,High
+V867,Tata Ultra,8,CNG,Manual,3.9,Urban,310,8,3126,40,2.9,Medium,63,38,5821,12,4,Major,30488,129,5,17,Good,Medium,68,94,33,High,Medium,High,Medium,60,Medium
+V868,Mahindra Blazo,5,Petrol,Automatic,4.4,Highway,236,9,2674,50,1.0,Medium,95,18,5707,19,4,Major,44126,148,3,15,Medium,Poor,78,92,28,Low,Medium,High,Low,54,Medium
+V869,Ashok Leyland,3,Diesel,Automatic,4.9,Urban,299,7,1919,64,3.1,Medium,73,49,3721,14,-15,Major,35815,114,4,10,Poor,Good,88,86,33,Medium,High,High,High,57,Medium
+V870,Tata Ultra,7,CNG,Manual,4.7,Highway,492,5,1215,40,0.8,Heavy,93,26,4991,20,0,Major,42314,23,3,13,Medium,Good,85,93,35,Medium,Medium,High,Medium,56,Medium
+V871,Mahindra Blazo,2,CNG,Automatic,3.9,Highway,333,4,3303,66,4.0,Low,88,48,3032,9,-9,Major,58348,128,3,19,Poor,Good,65,90,34,High,Medium,High,High,80,High
+V872,Eicher Pro,5,Diesel,Manual,2.7,Urban,373,7,2884,47,0.9,Medium,93,36,5589,16,0,Minor,28884,43,3,13,Good,Poor,66,82,34,Low,Medium,High,Medium,75,Medium
+V873,Mahindra Blazo,2,Petrol,Automatic,3.1,Mixed,327,7,1788,38,2.6,Heavy,91,42,2376,14,-14,Minor,24345,11,4,7,Medium,Medium,66,96,26,High,High,High,High,70,Low
+V874,Eicher Pro,10,Diesel,Manual,2.0,Mixed,129,4,2381,43,3.1,Heavy,70,39,3664,17,5,Minor,31653,89,4,10,Good,Poor,71,88,31,Medium,Medium,High,High,62,Medium
+V875,Mahindra Blazo,9,Petrol,Manual,4.8,Highway,141,5,1585,70,2.8,Low,79,28,3491,16,0,Minor,23211,24,3,4,Good,Poor,55,90,28,Medium,High,High,Medium,76,Low
+V876,Tata Ultra,8,CNG,Manual,3.6,Highway,123,4,3188,53,2.9,Heavy,79,35,4469,8,-12,Major,11992,22,4,30,Good,Good,55,84,30,Low,High,High,Medium,65,High
+V877,Tata Ultra,9,Diesel,Manual,3.4,Highway,284,9,3439,39,2.3,Medium,74,46,4337,16,-15,Minor,36620,38,0,18,Poor,Poor,65,94,29,High,Low,Medium,High,73,Medium
+V878,Tata Ultra,3,Diesel,Automatic,3.1,Urban,163,6,2758,35,2.5,Medium,73,25,4454,17,-13,Major,38882,45,1,15,Medium,Good,99,95,31,Low,Medium,Medium,Low,91,Medium
+V879,BharatBenz,8,Diesel,Automatic,4.8,Mixed,363,6,1517,37,1.1,Heavy,66,41,4645,11,-1,Minor,53937,128,2,1,Good,Medium,68,100,33,High,Medium,High,High,83,Low
+V880,Eicher Pro,10,CNG,Manual,4.6,Mixed,359,4,1072,47,0.6,Heavy,95,39,3769,11,-4,Major,26155,76,1,16,Medium,Good,70,81,26,High,Low,Medium,High,54,Medium
+V881,Ashok Leyland,3,Petrol,Automatic,2.5,Urban,302,8,2701,44,1.8,Medium,84,48,2010,15,-1,Minor,34139,62,4,28,Poor,Good,88,96,31,Low,Low,High,High,76,High
+V882,Eicher Pro,3,Diesel,Manual,2.1,Mixed,197,4,2328,65,2.3,Heavy,63,42,3447,14,-3,Minor,19432,20,1,7,Medium,Poor,64,82,32,Low,High,Low,High,74,Low
+V883,Ashok Leyland,1,Petrol,Automatic,4.9,Mixed,165,5,2672,39,2.4,Medium,84,18,3843,14,-15,Minor,36328,149,1,16,Good,Medium,94,81,32,High,Medium,Medium,Low,63,Medium
+V884,Eicher Pro,7,Petrol,Manual,2.9,Highway,198,8,1710,40,3.8,Heavy,78,48,2622,17,3,Minor,45304,68,2,24,Medium,Poor,66,110,29,High,Medium,High,High,59,High
+V885,BharatBenz,6,Diesel,Automatic,2.6,Mixed,205,5,2754,50,0.8,Heavy,81,23,3669,18,4,Minor,55564,99,4,6,Poor,Poor,97,80,27,Low,Medium,High,Low,76,Low
+V886,Ashok Leyland,6,Petrol,Manual,2.1,Highway,362,10,1300,51,2.5,Low,82,32,4976,18,4,Minor,47989,108,3,27,Poor,Good,61,93,28,Medium,Medium,High,Medium,60,High
+V887,Eicher Pro,2,CNG,Automatic,3.9,Urban,138,3,2290,40,1.1,Heavy,66,37,3902,19,-4,Minor,11512,43,5,2,Poor,Good,92,82,30,Medium,Low,High,Medium,59,Low
+V888,BharatBenz,1,CNG,Manual,4.9,Mixed,243,8,2724,62,3.1,Heavy,66,29,2918,17,-3,Major,23400,39,2,25,Good,Medium,55,95,30,Low,Medium,Medium,Medium,78,High
+V889,Mahindra Blazo,7,CNG,Automatic,3.2,Urban,170,10,3472,33,3.3,Low,87,24,3620,16,-13,Minor,18556,32,3,6,Poor,Medium,96,103,36,Medium,High,High,Low,91,Low
+V890,BharatBenz,10,CNG,Manual,2.4,Mixed,313,9,1180,50,2.3,Low,60,49,5472,12,-2,Minor,57486,108,5,2,Medium,Poor,85,89,34,High,High,High,High,58,Low
+V891,Ashok Leyland,1,Diesel,Automatic,4.6,Mixed,409,8,3367,42,1.3,Low,76,41,3839,12,1,Major,29628,85,2,9,Good,Medium,95,83,30,Low,High,Medium,High,59,Medium
+V892,Tata Ultra,10,Diesel,Manual,2.7,Highway,148,9,2058,55,1.1,Low,68,48,3020,12,-2,Major,55835,29,0,9,Poor,Medium,70,81,26,Medium,Medium,High,High,94,Medium
+V893,BharatBenz,6,Petrol,Automatic,3.5,Urban,257,6,1242,40,3.2,Medium,79,25,3294,17,-4,Major,15863,99,5,13,Good,Medium,61,95,36,Low,High,High,Low,60,Medium
+V894,BharatBenz,5,Diesel,Automatic,3.9,Urban,442,4,2584,41,3.5,Medium,74,18,4656,17,0,Minor,47642,137,1,1,Poor,Good,69,108,34,Medium,Low,High,Low,91,Low
+V895,Tata Ultra,10,Petrol,Manual,3.2,Highway,340,6,1192,47,3.3,Medium,71,41,4575,19,-9,Minor,37982,37,3,30,Good,Poor,94,105,28,High,Low,High,High,87,High
+V896,Tata Ultra,4,Petrol,Manual,3.2,Highway,176,6,2272,67,2.2,Medium,76,50,3122,17,2,Major,28458,128,0,7,Poor,Medium,58,94,36,High,Low,Medium,High,75,Low
+V897,Ashok Leyland,5,CNG,Automatic,4.4,Urban,392,6,2967,35,0.7,Heavy,81,29,4059,9,3,Major,45295,55,3,20,Medium,Good,92,85,26,Low,High,High,Medium,70,High
+V898,Tata Ultra,6,Diesel,Automatic,2.5,Mixed,475,5,2145,49,3.1,Heavy,62,27,2309,8,-9,Major,40858,86,1,1,Medium,Good,58,109,30,Low,High,High,Medium,66,Low
+V899,Tata Ultra,2,Diesel,Automatic,4.6,Highway,378,3,3204,32,0.8,Medium,66,48,2237,15,-2,Minor,18665,92,5,11,Poor,Medium,69,99,29,Medium,High,High,High,74,Medium
+V900,Ashok Leyland,8,CNG,Automatic,4.3,Urban,481,4,2669,45,1.5,Low,83,43,4557,19,0,Minor,40286,93,5,8,Poor,Good,63,110,29,High,Medium,High,High,74,Low
+V901,Ashok Leyland,9,CNG,Automatic,4.1,Urban,398,7,3126,63,2.7,Heavy,72,37,2100,9,-8,Minor,52398,121,1,27,Good,Poor,84,109,30,High,High,High,Medium,88,High
+V902,Ashok Leyland,4,CNG,Manual,4.2,Urban,144,7,1837,31,1.4,Heavy,61,36,2612,19,0,Major,35327,60,2,24,Good,Good,73,90,30,High,Medium,Medium,Medium,77,High
+V903,BharatBenz,8,Diesel,Manual,4.9,Urban,154,9,2772,39,3.9,Low,80,32,2670,16,-2,Minor,25716,47,0,30,Medium,Poor,75,108,35,Medium,Low,Medium,Medium,95,High
+V904,Eicher Pro,9,Diesel,Manual,3.4,Mixed,402,5,2766,62,0.5,Heavy,60,47,3060,14,-1,Minor,39711,10,4,16,Poor,Poor,61,96,28,Low,Medium,High,High,72,Medium
+V905,BharatBenz,8,Diesel,Manual,4.1,Urban,438,4,2932,34,3.3,Low,70,49,4590,10,-11,Minor,54585,133,2,18,Good,Good,83,94,36,High,Medium,High,High,66,Medium
+V906,Eicher Pro,6,Petrol,Manual,4.1,Mixed,405,7,1929,57,3.3,Heavy,92,23,4859,13,-13,Major,56087,24,5,18,Good,Good,63,95,34,High,Low,High,Low,55,Medium
+V907,Tata Ultra,5,Diesel,Automatic,2.1,Highway,123,5,2579,64,2.8,Medium,93,47,4751,11,1,Minor,25355,95,3,2,Good,Good,79,83,26,High,Low,High,High,58,Low
+V908,Tata Ultra,9,Diesel,Automatic,5.0,Mixed,261,3,1519,63,0.8,Heavy,84,36,3901,14,0,Minor,15340,37,3,17,Poor,Poor,93,97,27,Medium,Medium,High,Medium,78,Medium
+V909,Tata Ultra,3,CNG,Manual,3.8,Mixed,106,9,1506,31,3.5,Low,75,22,5292,8,1,Major,9731,30,1,17,Poor,Medium,57,110,35,Low,Medium,Low,Low,88,Medium
+V910,Ashok Leyland,6,Diesel,Automatic,2.2,Highway,115,4,2905,49,3.9,Heavy,80,29,4172,8,-2,Minor,37474,35,4,19,Poor,Good,92,102,27,Medium,High,High,Medium,54,High
+V911,Eicher Pro,6,CNG,Manual,2.8,Highway,392,3,3279,62,3.6,Medium,72,39,5900,12,-8,Major,54861,90,0,28,Poor,Poor,83,106,34,Low,High,High,High,75,High
+V912,Mahindra Blazo,1,Diesel,Manual,3.6,Highway,134,6,1536,38,0.5,Low,64,46,4764,10,0,Minor,47433,111,1,8,Poor,Poor,85,81,26,High,Low,High,High,94,Low
+V913,BharatBenz,6,Diesel,Automatic,3.4,Urban,235,4,2435,45,3.3,Medium,82,38,4081,13,1,Major,59272,142,3,30,Good,Medium,71,96,36,Low,Medium,High,Medium,73,High
+V914,Eicher Pro,2,Petrol,Manual,3.7,Highway,252,10,1994,59,2.8,Low,82,43,3859,20,5,Minor,11614,131,2,29,Poor,Poor,92,85,26,High,Low,Low,High,57,High
+V915,BharatBenz,1,CNG,Automatic,2.6,Mixed,106,6,1755,33,1.4,Heavy,62,19,4252,15,-3,Minor,18387,136,0,27,Good,Good,60,96,28,Medium,High,Low,Low,62,High
+V916,Tata Ultra,6,Diesel,Automatic,2.4,Urban,437,3,1504,54,0.6,Heavy,81,40,2681,12,-11,Major,8874,44,1,6,Good,Medium,90,86,35,Low,High,Low,High,82,Low
+V917,Ashok Leyland,7,Petrol,Manual,2.6,Urban,250,4,3071,33,3.8,Low,60,32,5078,9,-2,Major,23051,26,4,26,Good,Poor,57,103,29,Medium,Low,High,Medium,92,High
+V918,Mahindra Blazo,9,CNG,Automatic,3.8,Mixed,341,4,2950,38,1.7,Heavy,85,19,5492,15,-5,Minor,36450,49,0,16,Poor,Poor,56,92,29,Medium,Medium,Medium,Low,70,Medium
+V919,Ashok Leyland,9,CNG,Manual,2.1,Mixed,186,6,1570,52,1.8,Low,77,40,3464,17,-6,Major,31818,123,2,4,Poor,Poor,65,87,34,Medium,Low,Medium,High,62,Low
+V920,Eicher Pro,6,Diesel,Automatic,4.2,Urban,300,7,2482,61,3.4,Medium,70,29,2063,14,-6,Major,23261,124,3,17,Poor,Medium,61,104,33,High,Medium,High,Medium,70,Medium
+V921,Eicher Pro,1,Petrol,Automatic,3.2,Mixed,164,10,2296,63,2.2,Medium,72,40,2595,17,5,Major,53847,82,2,26,Good,Good,89,92,26,Low,High,High,High,78,High
+V922,Eicher Pro,3,Diesel,Automatic,2.9,Highway,482,10,2583,45,3.8,Heavy,92,42,2537,8,-8,Minor,17487,82,2,8,Medium,Good,61,97,27,Low,Medium,Low,High,60,Low
+V923,BharatBenz,2,Petrol,Automatic,4.1,Urban,218,6,2650,60,0.7,Heavy,73,28,3014,20,-13,Minor,30259,26,1,15,Medium,Poor,61,110,28,Low,Low,Medium,Medium,75,Medium
+V924,Mahindra Blazo,1,Diesel,Automatic,2.7,Urban,440,8,1638,41,1.6,Medium,94,31,2687,15,-5,Major,25528,62,0,1,Medium,Medium,61,102,30,High,Medium,Medium,Medium,59,Low
+V925,Ashok Leyland,6,Petrol,Manual,3.0,Highway,296,8,2134,49,3.3,Medium,77,28,5953,15,-3,Minor,44036,58,5,15,Medium,Poor,71,81,26,Low,Medium,High,Medium,65,Medium
+V926,Eicher Pro,5,Diesel,Automatic,3.5,Urban,477,5,1698,47,2.7,Heavy,81,42,2318,9,-3,Minor,52863,147,2,27,Poor,Good,73,91,26,Low,High,High,High,72,High
+V927,Eicher Pro,7,Diesel,Manual,3.1,Mixed,312,9,1137,62,0.5,Heavy,92,22,3749,12,-14,Minor,21936,64,1,11,Poor,Good,67,81,27,Low,Medium,Medium,Low,61,Medium
+V928,Mahindra Blazo,1,Diesel,Manual,4.7,Mixed,491,5,3001,70,2.2,Medium,94,47,2983,13,2,Minor,11782,54,4,14,Poor,Poor,83,92,34,Medium,High,High,High,64,Medium
+V929,Mahindra Blazo,5,Petrol,Automatic,4.0,Mixed,134,6,3066,70,1.8,Medium,94,21,4267,17,-13,Major,29954,103,5,8,Medium,Poor,58,94,34,Medium,High,High,Low,64,Low
+V930,Ashok Leyland,1,Diesel,Manual,2.5,Urban,224,7,3490,34,2.0,Medium,91,45,2132,14,-3,Minor,37363,27,0,16,Medium,Medium,65,100,33,Low,High,Medium,High,66,Medium
+V931,Eicher Pro,7,Petrol,Manual,4.0,Highway,212,6,3217,52,2.6,Low,63,46,4096,9,4,Major,34219,125,2,11,Poor,Medium,80,106,26,High,Low,Medium,High,86,Medium
+V932,Eicher Pro,1,CNG,Automatic,2.3,Mixed,100,7,3453,59,2.5,Medium,77,25,4159,17,-12,Major,11184,45,2,5,Poor,Medium,61,89,31,Low,Medium,Low,Low,67,Low
+V933,Eicher Pro,2,CNG,Automatic,3.5,Urban,471,7,1750,63,2.5,Low,77,47,3513,13,-10,Major,50528,141,3,26,Good,Good,83,99,26,Medium,Low,High,High,85,High
+V934,Tata Ultra,7,Diesel,Automatic,4.7,Highway,229,8,2405,36,1.0,Low,85,42,5758,10,-14,Major,15482,78,1,30,Poor,Good,88,88,33,Low,Medium,Low,High,65,High
+V935,BharatBenz,5,CNG,Manual,4.0,Urban,350,7,1931,37,3.5,Heavy,84,26,5660,13,-9,Major,50476,10,5,2,Good,Medium,79,96,31,Low,Low,High,Medium,66,Low
+V936,BharatBenz,5,Petrol,Automatic,2.0,Mixed,235,8,3426,39,2.8,Low,95,28,4235,13,-3,Major,8486,83,1,12,Poor,Poor,58,81,35,High,High,Low,Medium,52,Medium
+V937,Ashok Leyland,5,Petrol,Automatic,3.0,Urban,428,5,3341,39,1.9,Low,90,43,3198,15,-11,Minor,10358,149,1,2,Medium,Medium,68,82,28,Medium,Low,Low,High,90,Low
+V938,Mahindra Blazo,7,Petrol,Automatic,3.9,Urban,156,8,2897,49,3.5,Low,63,21,2739,13,1,Major,56010,108,3,16,Good,Medium,55,81,26,Low,Medium,High,Low,91,Medium
+V939,Ashok Leyland,10,Diesel,Manual,4.1,Mixed,175,4,2069,62,0.6,Medium,88,33,5304,17,-6,Major,34504,78,3,30,Poor,Medium,75,110,26,Low,Low,High,Medium,55,High
+V940,BharatBenz,7,Petrol,Manual,2.1,Mixed,247,7,3183,42,3.0,Low,82,20,5299,14,-14,Minor,28675,22,4,20,Poor,Poor,65,99,31,High,Medium,High,Low,80,High
+V941,Mahindra Blazo,6,Diesel,Manual,4.4,Urban,368,8,3336,50,1.1,Medium,82,40,4409,19,-6,Minor,37672,17,3,23,Good,Poor,65,99,36,Medium,Low,High,High,84,High
+V942,Mahindra Blazo,7,CNG,Manual,3.8,Urban,207,4,3190,69,2.2,Low,79,44,3003,15,-6,Minor,49682,15,1,2,Medium,Medium,61,92,30,Medium,Medium,High,High,94,Low
+V943,Tata Ultra,5,Petrol,Manual,2.5,Highway,467,3,2478,70,3.6,Heavy,70,46,4013,11,-9,Minor,41091,70,1,26,Poor,Poor,60,90,31,Medium,Medium,High,High,53,High
+V944,Tata Ultra,4,Petrol,Manual,4.4,Mixed,381,7,2551,33,3.9,Medium,95,19,5211,13,-13,Minor,28667,49,2,28,Poor,Good,90,92,27,Medium,High,Medium,Low,51,High
+V945,Mahindra Blazo,3,Petrol,Automatic,2.3,Urban,142,10,1832,39,2.0,Low,87,18,3567,9,-8,Minor,44058,40,5,25,Good,Good,92,98,27,Low,High,High,Low,50,High
+V946,Ashok Leyland,5,CNG,Automatic,2.0,Highway,210,9,1910,67,2.9,Medium,73,28,3728,11,-9,Minor,37308,108,3,22,Poor,Medium,73,88,28,Low,Medium,High,Medium,51,High
+V947,Ashok Leyland,4,Petrol,Manual,3.9,Highway,125,8,1742,67,3.8,Heavy,73,36,2894,14,-10,Major,38028,87,0,16,Medium,Medium,89,92,31,High,Medium,Medium,Medium,60,Medium
+V948,Ashok Leyland,3,Diesel,Automatic,4.0,Urban,417,8,1397,49,1.8,Medium,71,27,4506,13,3,Major,28637,27,0,3,Good,Good,63,92,33,Medium,Low,Medium,Medium,76,Low
+V949,Eicher Pro,7,Diesel,Automatic,4.5,Mixed,484,8,2680,42,2.8,Medium,81,20,4121,19,1,Minor,10173,71,1,19,Poor,Medium,76,101,36,Medium,High,Low,Low,67,High
+V950,Eicher Pro,5,Diesel,Automatic,5.0,Mixed,249,9,2217,58,2.8,Heavy,88,23,5855,20,-12,Minor,43490,76,5,26,Poor,Medium,88,90,33,Low,Low,High,Low,58,High
+V951,Tata Ultra,5,Diesel,Automatic,4.7,Urban,210,9,3384,44,1.4,Heavy,67,28,3095,9,5,Minor,22583,110,2,21,Poor,Good,96,102,31,High,Low,Medium,Medium,92,High
+V952,Ashok Leyland,7,Petrol,Manual,3.0,Mixed,333,3,1859,47,3.3,Medium,79,39,5624,10,-3,Major,57020,91,2,6,Good,Medium,95,80,30,Low,High,High,High,62,Low
+V953,Tata Ultra,9,Diesel,Manual,4.4,Highway,104,5,1926,39,1.3,Medium,80,20,3984,19,-1,Major,43081,98,4,2,Poor,Medium,99,101,31,Low,Low,High,Low,67,Low
+V954,Mahindra Blazo,10,CNG,Manual,4.2,Highway,156,3,1779,45,1.9,Low,78,20,3843,12,-1,Major,11029,24,1,24,Poor,Medium,83,95,27,Medium,Medium,Low,Low,65,High
+V955,Ashok Leyland,9,Petrol,Manual,4.1,Urban,136,7,3360,33,1.3,Low,78,37,4479,9,-4,Major,30856,22,2,24,Poor,Medium,60,100,32,High,High,Medium,Medium,52,High
+V956,Tata Ultra,8,Petrol,Manual,5.0,Urban,127,4,2838,66,3.6,Low,84,40,5972,9,0,Minor,56437,77,2,29,Poor,Good,91,85,27,Medium,High,High,High,54,High
+V957,Eicher Pro,6,Petrol,Automatic,3.3,Highway,432,4,2345,48,3.7,Low,72,34,4615,16,1,Minor,31785,65,0,1,Good,Medium,74,84,27,Medium,High,Medium,Medium,87,Low
+V958,Mahindra Blazo,10,Petrol,Automatic,3.4,Urban,420,4,2177,63,0.7,Medium,76,44,2882,18,-2,Minor,33260,49,0,9,Medium,Medium,91,92,32,High,High,Medium,High,73,Medium
+V959,Mahindra Blazo,7,CNG,Automatic,2.2,Mixed,457,5,2303,64,3.7,Heavy,69,18,5205,10,2,Major,38061,146,4,26,Medium,Good,100,107,27,High,Medium,High,Low,82,High
+V960,Mahindra Blazo,4,Diesel,Manual,2.7,Urban,440,5,3430,48,1.1,Low,72,50,3652,12,-14,Minor,46806,150,0,18,Poor,Medium,66,98,29,High,Medium,High,High,84,Medium
+V961,Ashok Leyland,8,Diesel,Automatic,4.1,Mixed,331,3,1774,50,1.7,Heavy,92,20,3509,20,4,Major,16046,90,0,17,Medium,Good,95,101,26,Medium,Medium,Low,Low,67,Medium
+V962,Ashok Leyland,1,Diesel,Automatic,2.6,Urban,182,8,2839,44,0.9,Low,70,37,3927,11,-15,Major,41775,23,0,12,Good,Good,90,101,35,High,Medium,High,Medium,85,Medium
+V963,Tata Ultra,8,CNG,Automatic,5.0,Urban,199,3,2804,61,3.7,Heavy,95,38,3237,18,-14,Minor,25388,42,0,10,Good,Good,72,86,30,Low,High,Medium,Medium,77,Medium
+V964,BharatBenz,1,Petrol,Manual,3.2,Urban,151,9,2710,68,0.9,Heavy,81,40,2540,15,5,Minor,51670,118,3,23,Medium,Good,73,100,34,Medium,High,High,High,78,High
+V965,Tata Ultra,9,Diesel,Automatic,2.4,Urban,219,8,1254,62,2.3,Low,90,28,3744,13,-8,Major,27815,80,0,24,Good,Medium,73,106,26,Medium,Medium,Medium,Medium,89,High
+V966,Tata Ultra,5,Petrol,Manual,2.2,Mixed,400,10,2385,46,1.3,Heavy,91,28,4763,8,-5,Major,44901,23,1,2,Good,Poor,68,90,32,Low,High,High,Medium,73,Low
+V967,Mahindra Blazo,8,Diesel,Automatic,3.9,Urban,497,6,2671,49,3.3,Medium,85,49,2467,9,-5,Major,58864,36,4,26,Good,Poor,64,89,28,Low,Medium,High,High,74,High
+V968,Eicher Pro,2,CNG,Automatic,4.7,Highway,443,4,3259,64,3.4,Heavy,87,24,5137,12,-5,Minor,12028,93,1,14,Good,Medium,63,102,27,High,Medium,Low,Low,82,Medium
+V969,Ashok Leyland,8,Diesel,Manual,3.1,Highway,484,3,1482,64,2.9,Low,83,18,5021,9,-15,Major,12051,62,4,17,Medium,Poor,74,105,32,High,Low,High,Low,81,Medium
+V970,BharatBenz,2,CNG,Manual,4.7,Mixed,298,3,2947,69,1.1,Low,84,40,3117,16,-7,Major,14339,135,0,2,Poor,Good,90,102,32,Medium,High,Low,High,50,Low
+V971,Eicher Pro,6,CNG,Automatic,4.2,Mixed,143,3,1666,63,2.2,Heavy,71,39,5548,11,-2,Major,23746,58,1,30,Medium,Poor,63,97,36,Medium,High,Medium,High,82,High
+V972,Ashok Leyland,9,Diesel,Manual,4.0,Mixed,351,8,2442,67,3.3,Medium,83,30,3311,19,-15,Minor,22564,147,0,19,Poor,Good,57,103,28,Medium,Medium,Medium,Medium,90,High
+V973,BharatBenz,5,Diesel,Automatic,4.1,Urban,296,7,2368,62,2.6,Heavy,62,20,2115,17,-2,Major,59637,65,0,29,Good,Good,85,92,29,Low,Medium,High,Low,74,High
+V974,Eicher Pro,10,Petrol,Automatic,3.2,Urban,352,7,2502,40,2.3,Heavy,82,37,2341,8,4,Minor,14234,40,2,26,Poor,Medium,59,88,28,Medium,High,Low,Medium,88,High
+V975,Eicher Pro,10,CNG,Manual,4.2,Urban,231,6,1280,41,1.4,Heavy,72,29,2654,18,-3,Minor,57186,13,3,7,Poor,Poor,96,107,27,Low,Low,High,Medium,82,Low
+V976,Eicher Pro,1,Diesel,Manual,2.2,Mixed,463,7,2815,33,4.0,Low,67,44,4921,13,-2,Major,34074,39,4,16,Poor,Medium,59,85,29,Low,Low,High,High,94,Medium
+V977,Eicher Pro,7,Petrol,Automatic,4.2,Urban,465,10,3303,31,1.8,Low,61,30,5441,17,-2,Minor,53847,54,3,28,Good,Medium,66,89,33,Medium,Low,High,Medium,72,High
+V978,Mahindra Blazo,1,Diesel,Automatic,4.5,Highway,454,10,1634,54,0.6,Medium,64,35,5739,15,-3,Minor,49516,118,3,17,Poor,Poor,79,94,32,Medium,Low,High,Medium,51,Medium
+V979,Eicher Pro,10,Petrol,Automatic,4.4,Highway,233,7,1547,67,1.7,Medium,90,37,4643,20,-1,Major,37081,139,2,19,Medium,Good,64,92,31,Low,Low,Medium,Medium,51,High
+V980,Tata Ultra,7,Diesel,Manual,2.2,Highway,377,6,3430,40,3.5,Medium,62,28,4063,8,0,Minor,22242,42,1,17,Poor,Medium,72,104,36,Low,High,Medium,Medium,92,Medium
+V981,Eicher Pro,6,Diesel,Automatic,4.1,Highway,147,10,3228,33,3.1,Medium,75,24,3188,20,-6,Major,50263,114,4,4,Medium,Good,64,101,30,Medium,Low,High,Low,60,Low
+V982,Ashok Leyland,10,CNG,Automatic,3.5,Urban,121,9,2180,35,3.9,Low,89,36,3162,11,-7,Major,30462,53,2,21,Good,Medium,98,102,32,High,High,Medium,Medium,56,High
+V983,Eicher Pro,9,Petrol,Automatic,3.8,Urban,144,8,2428,35,2.6,Heavy,64,38,5045,16,-12,Major,55797,45,1,24,Good,Good,55,108,32,High,High,High,Medium,86,High
+V984,Eicher Pro,10,Diesel,Automatic,4.1,Urban,251,4,2305,61,2.8,Heavy,75,33,2315,17,1,Minor,18988,98,5,11,Medium,Medium,98,95,36,High,Low,High,Medium,64,Medium
+V985,Eicher Pro,9,Petrol,Automatic,2.8,Highway,363,8,3233,56,3.4,Medium,83,46,4344,14,-5,Major,42888,136,0,30,Medium,Poor,97,81,36,High,High,High,High,78,High
+V986,Eicher Pro,9,Petrol,Automatic,4.3,Mixed,419,10,3465,52,3.1,Medium,81,46,2816,8,4,Minor,59063,148,0,17,Good,Good,87,87,34,High,Low,High,High,80,Medium
+V987,Mahindra Blazo,4,CNG,Manual,2.5,Urban,338,5,2257,66,2.7,Low,83,27,3271,9,-11,Major,50791,80,0,25,Good,Poor,59,83,28,Medium,High,High,Medium,74,High
+V988,Mahindra Blazo,1,CNG,Automatic,4.5,Mixed,386,6,1332,67,3.4,Medium,93,43,4603,20,-10,Major,33504,66,0,27,Poor,Poor,64,84,26,Medium,Medium,Medium,High,67,High
+V989,BharatBenz,10,Diesel,Manual,3.2,Highway,145,9,1000,30,0.5,Low,68,32,4075,19,-13,Major,49364,129,0,9,Medium,Good,81,95,27,Low,Low,High,Medium,83,Medium
+V990,Mahindra Blazo,1,CNG,Manual,4.3,Highway,329,9,1099,64,0.9,Heavy,68,21,3064,20,-14,Major,53774,25,4,3,Good,Poor,85,90,31,Medium,Medium,High,Low,62,Low
+V991,Mahindra Blazo,7,CNG,Manual,4.6,Highway,369,7,1576,41,3.8,Heavy,85,24,3497,10,3,Major,33631,114,2,18,Poor,Poor,89,110,35,Medium,Low,Medium,Low,73,Medium
+V992,Tata Ultra,2,Petrol,Automatic,3.3,Mixed,429,10,3283,52,2.7,Heavy,80,41,2608,16,-5,Minor,15458,117,0,5,Medium,Poor,99,80,27,Low,High,Low,High,50,Low
+V993,Ashok Leyland,1,CNG,Automatic,4.8,Highway,489,5,2166,40,2.4,Medium,82,43,2212,13,-8,Minor,10165,140,0,14,Poor,Poor,100,107,34,Low,Low,Low,High,78,Medium
+V994,BharatBenz,3,Diesel,Automatic,2.8,Urban,349,10,1559,47,1.7,Medium,92,25,3487,16,-10,Minor,46927,133,1,2,Good,Good,95,103,31,Medium,High,High,Low,58,Low
+V995,BharatBenz,8,CNG,Manual,2.4,Highway,262,7,3280,45,2.8,Low,80,41,5785,20,-2,Major,47689,143,2,19,Poor,Medium,87,96,36,Low,Medium,High,High,69,High
+V996,Ashok Leyland,10,Diesel,Manual,4.3,Highway,172,5,2681,37,3.3,Heavy,68,40,2527,14,-12,Major,54067,47,1,16,Medium,Good,73,93,26,Medium,Low,High,High,90,Medium
+V997,Mahindra Blazo,6,CNG,Automatic,2.5,Mixed,327,9,1522,43,4.0,Low,70,18,5403,13,-14,Major,55012,103,4,27,Medium,Medium,89,108,31,High,Low,High,Low,95,High
+V998,Eicher Pro,1,Diesel,Automatic,4.4,Urban,362,4,2889,46,3.6,Medium,89,49,5301,14,-6,Minor,40609,46,1,26,Good,Poor,73,89,33,Low,Medium,High,High,70,High
+V999,BharatBenz,9,CNG,Manual,3.2,Mixed,466,6,3492,60,1.3,Heavy,84,19,3934,15,-4,Major,14030,43,3,29,Good,Medium,96,84,31,High,Medium,High,Low,65,High
+V1000,Mahindra Blazo,1,Petrol,Manual,3.0,Mixed,405,3,1711,58,2.6,Medium,63,43,5305,12,-14,Major,40745,131,1,21,Good,Medium,88,102,36,High,Medium,High,High,60,High
+V1001,Tata Ultra,4,Petrol,Manual,4.3,Mixed,310,9,2597,37,3.9,Medium,61,34,5344,20,-10,Major,54723,147,0,26,Medium,Poor,59,90,29,Medium,Low,High,Medium,83,High
+V1002,BharatBenz,10,Diesel,Automatic,3.1,Mixed,252,10,2123,58,3.7,Heavy,74,37,2869,9,-13,Major,28750,92,4,24,Poor,Medium,87,105,34,Low,Medium,High,Medium,64,High
+V1003,BharatBenz,2,CNG,Automatic,4.5,Highway,179,10,2929,35,2.9,Medium,65,23,3658,16,-8,Minor,11552,141,0,28,Medium,Good,62,102,32,Medium,High,Low,Low,86,High
+V1004,Eicher Pro,6,Petrol,Manual,4.8,Mixed,160,6,2749,36,0.7,Medium,93,26,5214,18,-11,Major,52604,68,5,2,Medium,Poor,90,88,32,Medium,Medium,High,Medium,56,Low
+V1005,Eicher Pro,4,Diesel,Manual,3.8,Highway,368,10,3317,43,1.9,Low,77,44,5092,11,-13,Major,23064,28,1,13,Medium,Poor,60,105,35,Low,High,Medium,High,56,Medium
+V1006,Eicher Pro,3,Diesel,Automatic,4.5,Mixed,437,4,1678,56,4.0,Medium,67,24,3524,18,-8,Minor,55426,113,2,10,Medium,Medium,96,83,33,Low,Low,High,Low,92,Medium
+V1007,Tata Ultra,5,Petrol,Manual,3.8,Urban,250,4,1306,49,3.8,Low,76,38,2144,14,-9,Major,37105,109,3,17,Poor,Poor,74,108,36,Medium,Low,High,Medium,89,Medium
+V1008,Ashok Leyland,8,Diesel,Automatic,3.5,Urban,136,10,2535,30,1.4,Heavy,83,33,2963,16,4,Major,39139,129,5,7,Medium,Good,94,90,35,Medium,Medium,High,Medium,61,Low
+V1009,Eicher Pro,1,Petrol,Automatic,4.4,Highway,297,8,3006,31,2.4,Low,71,34,5956,14,-13,Minor,34350,23,0,27,Poor,Medium,99,88,29,Medium,Medium,Medium,Medium,63,High
+V1010,Ashok Leyland,9,Diesel,Manual,4.2,Highway,193,6,1564,33,2.2,Low,86,29,4852,9,-3,Minor,58442,134,0,29,Poor,Good,78,84,31,Medium,Low,High,Medium,57,High
+V1011,Ashok Leyland,4,Diesel,Manual,3.4,Highway,311,5,1655,43,1.8,Low,60,20,2435,15,-13,Minor,22063,128,3,28,Medium,Medium,93,87,33,Medium,Medium,High,Low,76,High
+V1012,Mahindra Blazo,10,CNG,Automatic,4.0,Highway,209,7,2095,68,2.0,Low,82,40,3775,11,-12,Major,59583,125,0,5,Medium,Good,61,102,33,Medium,High,High,High,84,Low
+V1013,Eicher Pro,9,CNG,Automatic,3.1,Mixed,485,10,1932,56,2.4,Medium,85,36,3259,8,-7,Minor,36829,13,1,24,Poor,Good,80,85,28,High,High,Medium,Medium,75,High
+V1014,Mahindra Blazo,10,Petrol,Automatic,4.3,Mixed,329,7,1887,68,3.6,Low,83,49,4495,19,-7,Minor,26512,56,3,11,Medium,Medium,68,96,28,High,High,High,High,91,Medium
+V1015,Ashok Leyland,4,CNG,Automatic,2.4,Highway,250,7,1708,44,3.5,Medium,88,29,3449,9,-3,Minor,35314,104,0,19,Good,Medium,62,86,36,Medium,Low,Medium,Medium,81,High
+V1016,Mahindra Blazo,6,CNG,Automatic,4.3,Urban,128,4,2617,69,2.6,Low,94,20,4764,9,3,Minor,33532,114,2,27,Good,Medium,82,88,36,High,Low,Medium,Low,88,High
+V1017,BharatBenz,4,CNG,Manual,3.7,Mixed,497,6,2801,69,1.1,Medium,66,23,4751,15,-3,Minor,59406,30,2,6,Medium,Medium,74,110,29,Medium,Low,High,Low,76,Low
+V1018,BharatBenz,6,Diesel,Automatic,3.1,Urban,185,7,3106,41,1.8,Heavy,70,33,3323,12,4,Minor,49766,109,4,9,Medium,Poor,92,80,29,Low,Medium,High,Medium,72,Medium
+V1019,Eicher Pro,2,Petrol,Automatic,4.2,Highway,413,6,2223,69,0.9,Low,76,28,2870,15,1,Minor,27542,86,2,1,Good,Poor,79,90,32,Low,Low,Medium,Medium,91,Low
+V1020,Tata Ultra,4,CNG,Automatic,3.5,Highway,480,9,3473,49,1.9,Heavy,60,30,5385,18,-12,Minor,31437,12,4,6,Poor,Medium,91,110,35,Medium,Low,High,Medium,50,Low
+V1021,Mahindra Blazo,6,Diesel,Manual,5.0,Mixed,355,8,1549,64,3.1,Heavy,60,19,3023,11,4,Major,42174,132,3,28,Medium,Poor,63,84,36,High,High,High,Low,61,High
+V1022,Tata Ultra,4,Diesel,Automatic,3.8,Mixed,357,3,2586,44,1.7,Low,86,28,3234,20,-4,Minor,33670,52,2,22,Poor,Poor,86,102,28,High,Low,Medium,Medium,58,High
+V1023,Eicher Pro,5,Petrol,Automatic,2.3,Mixed,171,3,3204,50,1.7,Low,71,42,4790,18,-4,Minor,38856,46,2,18,Good,Poor,89,80,26,Low,High,Medium,High,66,Medium
+V1024,Tata Ultra,3,Diesel,Manual,4.6,Highway,252,8,1197,35,2.8,Low,63,23,5915,14,-11,Minor,27441,47,0,11,Medium,Medium,96,89,27,Low,High,Medium,Low,73,Medium
+V1025,BharatBenz,3,Diesel,Manual,5.0,Highway,199,10,1885,70,2.8,Medium,71,31,4745,20,-1,Major,51598,110,5,29,Medium,Medium,68,90,34,Low,Low,High,Medium,80,High
+V1026,BharatBenz,2,CNG,Automatic,3.5,Mixed,395,8,2340,69,1.4,Heavy,94,25,2478,16,-10,Minor,8978,69,0,15,Medium,Poor,85,84,28,Low,High,Low,Low,90,Medium
+V1027,Mahindra Blazo,8,Diesel,Manual,2.3,Highway,285,8,1079,69,0.9,Low,70,24,4488,18,-7,Major,33566,27,3,4,Poor,Poor,84,108,33,Low,Medium,High,Low,61,Low
+V1028,Eicher Pro,4,CNG,Automatic,5.0,Urban,142,7,3048,64,1.5,Heavy,60,49,2499,12,-8,Minor,41845,149,3,1,Good,Poor,84,92,33,Medium,High,High,High,91,Low
+V1029,Mahindra Blazo,5,Petrol,Manual,2.8,Mixed,168,8,2069,69,3.9,Low,94,43,4161,12,4,Major,38095,120,4,9,Good,Medium,100,94,36,Low,Low,High,High,59,Medium
+V1030,Tata Ultra,3,Petrol,Manual,3.2,Mixed,173,6,1724,50,3.0,Heavy,70,23,2907,15,1,Major,42299,99,3,22,Poor,Poor,57,95,29,Low,High,High,Low,77,High
+V1031,BharatBenz,2,Petrol,Automatic,3.2,Highway,156,3,1648,43,3.4,Low,60,24,2118,17,-15,Minor,29959,26,1,5,Good,Medium,77,85,33,Low,Medium,Medium,Low,80,Low
+V1032,Tata Ultra,2,CNG,Automatic,4.3,Highway,257,3,3006,44,0.5,Heavy,63,27,5543,12,1,Major,10822,66,1,2,Medium,Medium,62,97,26,Low,Medium,Low,Medium,58,Low
+V1033,Eicher Pro,1,Petrol,Manual,4.1,Mixed,403,5,1394,60,1.9,Low,90,22,3257,17,-8,Minor,59253,61,3,13,Good,Poor,86,87,31,High,Medium,High,Low,66,Medium
+V1034,BharatBenz,6,CNG,Manual,3.1,Mixed,108,8,1350,39,0.5,Heavy,82,27,2734,9,-10,Minor,40791,113,1,26,Good,Medium,71,93,30,High,Low,High,Medium,59,High
+V1035,Tata Ultra,10,CNG,Automatic,2.4,Mixed,157,8,2795,45,1.3,Low,60,33,4034,15,-9,Major,31850,107,0,24,Good,Medium,62,99,36,High,Medium,Medium,Medium,61,High
+V1036,BharatBenz,9,Diesel,Automatic,4.2,Highway,292,10,1873,42,0.8,Low,86,22,5089,9,-15,Major,46079,47,1,23,Medium,Poor,60,109,31,Low,Low,High,Low,89,High
+V1037,Eicher Pro,4,CNG,Manual,3.3,Mixed,162,9,1896,69,2.5,Heavy,84,43,4976,12,-2,Major,47792,21,1,3,Poor,Poor,67,109,34,Medium,High,High,High,80,Low
+V1038,Eicher Pro,10,Petrol,Manual,3.1,Mixed,456,9,2408,59,1.7,Heavy,84,40,5610,17,-2,Minor,23722,86,3,13,Good,Good,94,81,34,Low,Medium,High,High,93,Medium
+V1039,Eicher Pro,8,Petrol,Manual,2.9,Urban,138,3,2024,67,3.9,Low,88,35,3665,12,-9,Minor,28043,128,5,3,Poor,Medium,69,109,27,High,Medium,High,Medium,92,Low
+V1040,Tata Ultra,7,Diesel,Automatic,2.2,Urban,197,6,2366,69,2.7,Medium,95,50,5226,14,4,Minor,24788,101,3,30,Good,Good,99,82,36,High,High,High,High,92,High
+V1041,Mahindra Blazo,10,Petrol,Automatic,4.8,Urban,166,6,1667,49,3.7,Low,92,38,3356,14,3,Minor,41885,29,2,18,Medium,Poor,73,110,33,Low,High,High,Medium,95,Medium
+V1042,Eicher Pro,4,CNG,Manual,2.6,Urban,154,4,2323,39,3.9,Heavy,68,22,4918,10,4,Minor,43071,128,0,29,Good,Poor,64,89,26,Medium,Medium,High,Low,70,High
+V1043,Tata Ultra,7,CNG,Manual,3.2,Highway,256,6,2293,70,1.4,Low,75,38,2170,14,-1,Minor,22822,99,0,3,Good,Medium,59,88,31,Medium,Medium,Medium,Medium,94,Low
+V1044,Tata Ultra,7,Petrol,Manual,4.8,Highway,423,10,2876,64,3.4,Medium,67,37,4817,14,4,Major,32791,64,0,9,Good,Poor,78,104,30,Low,High,Medium,Medium,69,Medium
+V1045,Tata Ultra,4,Petrol,Manual,3.5,Urban,380,3,2254,65,2.5,Medium,85,49,3449,17,-5,Minor,38406,35,1,17,Medium,Poor,56,105,28,Low,Low,Medium,High,85,Medium
+V1046,Ashok Leyland,1,Petrol,Automatic,2.1,Highway,340,8,1747,50,1.4,Low,75,24,2033,10,-9,Minor,56999,91,0,21,Good,Medium,73,100,32,Medium,Medium,High,Low,92,High
+V1047,BharatBenz,2,CNG,Manual,3.7,Mixed,239,5,2021,60,1.8,Heavy,81,30,4493,17,-3,Major,58289,27,3,16,Medium,Medium,76,94,35,High,Medium,High,Medium,89,Medium
+V1048,Mahindra Blazo,1,Diesel,Manual,3.6,Highway,296,6,2139,39,1.7,Heavy,85,31,4873,16,-13,Minor,58290,32,4,19,Medium,Medium,62,80,30,Medium,Medium,High,Medium,84,High
+V1049,Mahindra Blazo,8,Petrol,Manual,4.8,Highway,304,4,3413,63,1.9,Low,88,39,3788,20,-2,Minor,50659,38,1,1,Poor,Good,72,108,32,Low,High,High,High,57,Low
+V1050,Eicher Pro,4,CNG,Manual,4.1,Mixed,113,8,1024,54,3.0,Heavy,83,38,2869,20,-5,Minor,20411,103,3,6,Medium,Good,75,109,33,Medium,High,High,Medium,60,Low
+V1051,BharatBenz,4,Petrol,Manual,2.8,Urban,276,4,1181,35,2.0,Medium,81,39,5874,20,-15,Major,34004,83,2,2,Poor,Good,84,85,32,Medium,Low,Medium,High,79,Low
+V1052,Mahindra Blazo,2,CNG,Automatic,2.0,Highway,429,8,1894,35,3.1,Low,65,49,3223,9,-4,Minor,44231,76,5,11,Poor,Poor,89,99,27,Medium,High,High,High,80,Medium
+V1053,Ashok Leyland,1,CNG,Automatic,3.2,Mixed,236,8,2624,69,3.8,Heavy,95,27,2420,19,0,Minor,41211,30,4,15,Medium,Good,77,108,34,Low,High,High,Medium,64,Medium
+V1054,BharatBenz,7,CNG,Manual,3.9,Urban,430,3,2906,31,3.8,Medium,85,33,2858,10,-5,Major,26685,79,4,26,Poor,Good,79,83,33,High,High,High,Medium,55,High
+V1055,BharatBenz,2,Petrol,Automatic,4.6,Highway,274,8,3215,65,2.0,Heavy,84,37,4702,13,4,Major,31013,91,0,2,Poor,Medium,92,96,36,Medium,High,Medium,Medium,77,Low
+V1056,BharatBenz,6,Diesel,Manual,2.5,Mixed,289,5,1223,41,3.7,Medium,65,42,3071,11,4,Major,12388,102,4,11,Poor,Good,87,89,26,Medium,Low,High,High,78,Medium
+V1057,Mahindra Blazo,6,CNG,Manual,2.7,Highway,250,10,2666,39,0.8,Medium,81,22,2391,9,-6,Major,10078,106,1,11,Medium,Poor,67,83,36,Medium,High,Low,Low,72,Medium
+V1058,BharatBenz,6,CNG,Manual,3.7,Urban,148,8,2090,30,1.4,Low,77,39,2452,12,-1,Minor,31070,82,0,7,Medium,Medium,93,84,28,Low,Medium,Medium,High,94,Low
+V1059,BharatBenz,9,CNG,Manual,3.3,Highway,426,8,3434,68,0.8,Medium,89,33,2165,15,5,Major,12780,49,3,2,Medium,Good,87,106,27,Low,Low,High,Medium,55,Low
+V1060,Mahindra Blazo,7,Diesel,Manual,3.9,Urban,367,7,3011,57,2.7,Heavy,74,30,3519,16,-8,Minor,31278,140,4,21,Medium,Poor,57,89,26,High,Low,High,Medium,86,High
+V1061,Tata Ultra,2,CNG,Manual,4.2,Highway,155,3,2603,53,1.2,Heavy,65,19,3148,17,4,Minor,54172,130,2,11,Poor,Poor,80,99,33,High,High,High,Low,78,Medium
+V1062,BharatBenz,8,Petrol,Automatic,4.6,Mixed,408,7,1029,39,3.7,Low,76,23,2105,16,4,Major,37718,36,2,15,Medium,Medium,63,106,27,Low,High,Medium,Low,80,Medium
+V1063,Ashok Leyland,9,Diesel,Automatic,4.7,Urban,317,10,3283,42,3.5,Heavy,69,32,2300,13,-11,Minor,17074,97,0,10,Medium,Good,69,109,29,Low,High,Low,Medium,69,Medium
+V1064,Ashok Leyland,6,Petrol,Manual,3.5,Highway,185,7,3071,34,3.9,Heavy,92,45,4031,19,-7,Major,38085,62,1,21,Good,Good,82,89,29,Medium,Medium,Medium,High,76,High
+V1065,Mahindra Blazo,6,Petrol,Automatic,3.2,Urban,498,8,2838,54,3.0,Low,60,23,2652,14,-13,Major,54306,42,1,17,Medium,Medium,99,109,36,Low,Low,High,Low,68,Medium
+V1066,Ashok Leyland,5,Diesel,Automatic,3.0,Mixed,488,10,1682,54,3.3,Medium,86,42,3764,15,-8,Major,27154,34,3,29,Medium,Good,70,86,34,Low,Low,High,High,77,High
+V1067,Mahindra Blazo,6,Diesel,Manual,3.7,Mixed,176,4,1306,44,1.4,Low,87,34,2817,14,1,Minor,54910,72,2,8,Poor,Medium,86,83,27,Low,Low,High,Medium,59,Low
+V1068,Eicher Pro,9,CNG,Manual,4.8,Mixed,379,4,1336,54,2.7,Medium,95,49,2670,20,-1,Major,46844,38,1,9,Good,Poor,90,95,36,Low,High,High,High,61,Medium
+V1069,BharatBenz,5,Diesel,Automatic,4.4,Highway,226,10,2584,40,3.4,Medium,83,35,4203,18,-4,Major,24116,46,0,12,Poor,Good,97,104,36,High,High,Medium,Medium,94,Medium
+V1070,Tata Ultra,4,Diesel,Automatic,2.7,Urban,118,4,2987,63,3.0,Low,84,32,3393,19,-6,Minor,15933,14,0,3,Poor,Poor,94,81,34,Medium,Medium,Low,Medium,71,Low
+V1071,Ashok Leyland,4,Diesel,Manual,4.3,Urban,443,4,1986,50,3.3,Medium,94,36,5704,10,-14,Major,59380,20,5,5,Medium,Good,56,106,30,High,Medium,High,Medium,77,Low
+V1072,Ashok Leyland,2,Diesel,Manual,4.5,Highway,303,8,2953,45,3.9,Low,68,36,4252,15,-13,Minor,24223,21,0,26,Medium,Poor,62,97,30,Low,Medium,Medium,Medium,90,High
+V1073,Ashok Leyland,2,Petrol,Automatic,4.5,Mixed,399,6,2705,51,1.6,Medium,68,47,2285,9,5,Major,48580,136,0,27,Poor,Poor,74,101,26,High,Low,High,High,87,High
+V1074,BharatBenz,5,Diesel,Automatic,3.0,Urban,445,7,3422,40,2.7,Heavy,95,27,5529,15,-6,Major,24373,18,1,14,Good,Good,56,92,29,Medium,High,Medium,Medium,62,Medium
+V1075,BharatBenz,7,Petrol,Automatic,3.8,Highway,155,4,3496,55,2.6,Medium,72,27,5518,12,1,Major,10973,21,4,13,Medium,Poor,58,91,36,Medium,Medium,High,Medium,76,Medium
+V1076,Tata Ultra,2,Diesel,Automatic,3.4,Urban,444,10,1027,60,2.5,Low,85,40,2527,18,1,Major,31788,40,2,18,Good,Medium,58,97,26,Low,Low,Medium,High,95,Medium
+V1077,Tata Ultra,2,CNG,Manual,2.9,Urban,135,6,1716,46,1.5,Medium,73,29,5972,11,4,Major,39886,26,2,18,Good,Medium,97,89,34,Medium,High,Medium,Medium,85,Medium
+V1078,Tata Ultra,2,Petrol,Automatic,2.1,Urban,208,6,1067,32,0.9,Low,65,22,3008,15,-3,Minor,31135,29,5,6,Medium,Poor,65,80,27,High,High,High,Low,53,Low
+V1079,BharatBenz,6,CNG,Manual,3.6,Highway,125,10,1614,34,1.8,Heavy,90,49,4388,16,-6,Minor,31036,39,2,28,Good,Poor,87,98,31,Medium,Medium,Medium,High,90,High
+V1080,Ashok Leyland,1,Diesel,Automatic,2.8,Urban,273,6,1766,47,2.3,Medium,83,42,3239,10,-6,Major,37814,30,1,28,Poor,Poor,63,97,29,High,Medium,Medium,High,70,High
+V1081,Ashok Leyland,6,Petrol,Automatic,3.1,Mixed,320,5,1274,56,0.7,Medium,90,30,5660,12,-1,Minor,36090,120,4,1,Poor,Good,59,100,34,High,High,High,Medium,74,Low
+V1082,Eicher Pro,6,CNG,Automatic,4.1,Highway,177,7,1271,66,1.2,Low,69,27,4333,9,-9,Major,33480,64,5,29,Good,Good,76,93,28,Low,Low,High,Medium,78,High
+V1083,BharatBenz,1,Petrol,Manual,3.0,Urban,433,6,1618,67,3.6,Low,91,43,4911,12,-12,Major,36020,63,0,9,Medium,Medium,71,93,27,Medium,Low,Medium,High,59,Medium
+V1084,Mahindra Blazo,9,CNG,Automatic,3.3,Mixed,260,5,1863,33,1.1,Heavy,72,26,3743,18,5,Minor,11404,26,2,27,Medium,Good,81,101,33,High,High,Low,Medium,57,High
+V1085,Eicher Pro,3,Diesel,Automatic,4.6,Mixed,151,10,3190,62,1.2,Heavy,83,38,4880,14,2,Minor,53996,136,5,14,Medium,Good,72,107,27,Low,Medium,High,Medium,86,Medium
+V1086,BharatBenz,7,Petrol,Manual,4.9,Mixed,487,9,1881,45,1.4,Medium,72,31,5630,10,4,Major,24795,134,1,29,Medium,Good,56,89,31,Low,High,Medium,Medium,63,High
+V1087,BharatBenz,5,CNG,Manual,4.3,Urban,278,7,3197,66,2.6,Medium,75,26,3971,14,1,Major,36945,20,1,29,Good,Poor,76,99,27,Medium,High,Medium,Medium,55,High
+V1088,Eicher Pro,9,Petrol,Manual,2.5,Highway,476,6,3322,49,1.0,Low,81,25,4389,16,5,Major,36361,27,3,1,Medium,Medium,86,103,30,Low,High,High,Low,72,Low
+V1089,BharatBenz,7,Diesel,Manual,4.7,Mixed,180,5,2232,49,3.5,Medium,86,33,4993,11,-7,Minor,20715,43,3,5,Poor,Medium,97,101,26,Low,Medium,High,Medium,70,Low
+V1090,Tata Ultra,10,CNG,Automatic,3.0,Urban,359,5,2180,37,2.2,Heavy,86,26,2095,13,-2,Major,55633,49,0,8,Good,Poor,75,102,32,Low,Medium,High,Medium,87,Low
+V1091,Eicher Pro,5,Petrol,Manual,3.6,Highway,355,7,1149,33,0.5,Heavy,95,37,2697,9,-13,Major,25292,125,5,20,Medium,Poor,93,86,31,Low,Low,High,Medium,65,High
+V1092,BharatBenz,6,Diesel,Manual,3.0,Mixed,324,3,3453,58,1.0,Heavy,73,40,4164,17,-4,Minor,20358,110,3,19,Medium,Medium,95,82,29,High,Low,High,High,66,High
+V1093,Mahindra Blazo,4,CNG,Automatic,3.7,Mixed,410,3,2519,46,0.9,Heavy,95,28,2689,17,-8,Major,15252,117,4,25,Good,Medium,99,80,27,Low,Low,High,Medium,91,High
+V1094,Eicher Pro,2,CNG,Manual,4.8,Urban,333,8,2043,39,0.5,Heavy,71,23,3975,20,-15,Minor,40985,120,2,10,Poor,Medium,96,87,26,Medium,High,High,Low,69,Medium
+V1095,Mahindra Blazo,8,Diesel,Automatic,4.9,Urban,374,4,3138,42,3.7,Heavy,86,30,4007,8,-4,Minor,10410,105,3,30,Good,Good,72,90,28,High,High,High,Medium,71,High
+V1096,Ashok Leyland,4,CNG,Manual,4.4,Mixed,203,8,2461,65,3.4,Heavy,86,40,3274,11,-11,Minor,49488,73,2,27,Poor,Poor,59,97,31,Medium,Low,High,High,95,High
+V1097,Mahindra Blazo,2,Diesel,Automatic,4.1,Urban,317,5,1314,32,1.6,Heavy,87,39,2927,14,-1,Minor,44819,64,4,21,Medium,Medium,100,108,31,Low,Low,High,High,68,High
+V1098,Ashok Leyland,4,Diesel,Automatic,3.0,Highway,424,7,2447,37,2.4,Heavy,71,49,3684,12,-10,Minor,46391,44,3,23,Poor,Poor,76,81,33,Low,Low,High,High,87,High
+V1099,Mahindra Blazo,2,Petrol,Automatic,4.5,Mixed,155,4,1885,42,2.6,Low,66,28,5890,13,-1,Minor,17363,60,1,24,Medium,Poor,87,102,31,Low,High,Low,Medium,56,High
+V1100,Mahindra Blazo,3,Diesel,Manual,3.1,Urban,418,4,1409,39,2.8,Heavy,72,22,3911,8,-3,Minor,28465,71,2,29,Good,Good,89,87,31,Medium,Medium,Medium,Low,80,High
