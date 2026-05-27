@@ -4,4 +4,4 @@ numpy
 scikit-learn
 matplotlib
 joblib
-plotly
+plotly==6.7.0
